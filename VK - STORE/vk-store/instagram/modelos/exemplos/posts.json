@@ -1,0 +1,692 @@
+[
+ {
+  "id": "m01-dica",
+  "modelo": "dica",
+  "titulo": "Vai comprar\niPhone usado?",
+  "itens": [
+   "Conta do antigo dono removida",
+   "IMEI consultado na Anatel",
+   "Histórico de peças conferido"
+  ],
+  "precisa": "3 itens confirmados da dica"
+ },
+ {
+  "id": "m02-produto",
+  "modelo": "produto",
+  "foto": "tom/airpods-preto.jpg",
+  "zoom": 175,
+  "x": 50,
+  "y": 30,
+  "titulo": "Menos barulho.\nMais música.",
+  "apoio": "AirPods Pro [geração] · [condição]",
+  "preco": "R$ [preço]",
+  "sombra": 820,
+  "precisa": "produto, geração, condição, preço"
+ },
+ {
+  "id": "m03-novidade",
+  "modelo": "novidade",
+  "foto": "tom/watch-claro.jpg",
+  "y": 60,
+  "titulo": "[O que mudou,\nem duas linhas]",
+  "apoio": "[O que isso muda para quem usa. Fonte.]",
+  "precisa": "a novidade e a fonte oficial"
+ },
+ {
+  "id": "m04-duvida",
+  "modelo": "duvida",
+  "foto": "tom/iphone-airpods-preto.jpg",
+  "y": 90,
+  "titulo": "Lacrado ou\nseminovo?",
+  "apoio": "Diga no WhatsApp quanto quer investir. A gente mostra as opções.",
+  "precisa": "a dúvida mais comum e a resposta da loja"
+ },
+ {
+  "id": "m05-promocao",
+  "modelo": "promocao",
+  "foto": "marca-17pro-laranja.jpg",
+  "y": 25,
+  "titulo": "iPhone [modelo, memória, cor]",
+  "preco": "R$ [preço]",
+  "apoio": "De R$ [antigo] · só até [data]",
+  "acao": "Chame no WhatsApp",
+  "subir": 200,
+  "sombra": 720,
+  "precisa": "produto, memória, cor, preço antigo, preço novo, validade"
+ },
+ {
+  "id": "m06-curiosidade",
+  "modelo": "curiosidade",
+  "foto": "claro-pro-branco.jpg",
+  "titulo": "VK tem\nsignificado.",
+  "apoio": "Vision & Knowledge: visão e conhecimento.",
+  "precisa": "um fato da loja confirmado"
+ },
+ {
+  "id": "m07-seminovo",
+  "modelo": "seminovo",
+  "foto": "tom/iphone-teclado-claro.jpg",
+  "zoom": 150,
+  "x": 72,
+  "y": 40,
+  "titulo": "iPhone [modelo]",
+  "preco": "R$ [preço]",
+  "itens": [
+   [
+    "[00]%",
+    "bateria"
+   ],
+   [
+    "[000] GB",
+    "memória"
+   ],
+   [
+    "[00] dias",
+    "garantia"
+   ]
+  ],
+  "precisa": "modelo, preço, bateria, memória, garantia"
+ },
+ {
+  "id": "m08-comparacao",
+  "modelo": "comparacao",
+  "itens": [
+   [
+    "Comprar\nsozinho",
+    [
+     "Pesquisa modelo por modelo",
+     "Tira dúvida em fórum",
+     "[ponto 3]"
+    ]
+   ],
+   [
+    "Comprar\nna VK",
+    [
+     "Conta o que precisa",
+     "Pergunta no WhatsApp",
+     "[ponto 3]"
+    ]
+   ]
+  ],
+  "precisa": "3 pontos confirmados de cada lado"
+ },
+ {
+  "id": "m09-indique",
+  "modelo": "indique",
+  "titulo": "Indicou,\ncomprou,\nganhou.",
+  "apoio": "[Prêmio e regra em até duas linhas.]",
+  "acao": "Marque quem precisa",
+  "precisa": "prêmio e regra da indicação"
+ },
+ {
+  "id": "m10-dica-foto",
+  "modelo": "dicafoto",
+  "foto": "tom/iphone-dupla-preto.jpg",
+  "y": 0,
+  "titulo": "Esquentou?\nTire a capa.",
+  "apoio": "Se o iPhone aquece na tomada, a capa pode estar segurando o calor.",
+  "x": 62,
+  "zoom": 205,
+  "precisa": "nada (dica verificada)"
+ },
+ {
+  "id": "m11-mito",
+  "modelo": "mito",
+  "titulo": "Precisa fechar\nos apps para\npoupar bateria?",
+  "preco": "Mito.",
+  "apoio": "Feche só quando o app travar. Abrir tudo do zero não ajuda.",
+  "precisa": "nada (mito verificado em fonte)"
+ },
+ {
+  "id": "m12-qual",
+  "modelo": "qual",
+  "foto": "38017143.jpg",
+  "x": 40,
+  "y": 22,
+  "titulo": "Qual combina\ncom você?",
+  "itens": [
+   [
+    "[Modelo A]",
+    [
+     "[tela]",
+     "[câmera]",
+     "R$ [preço]"
+    ]
+   ],
+   [
+    "[Modelo B]",
+    [
+     "[tela]",
+     "[câmera]",
+     "R$ [preço]"
+    ]
+   ]
+  ],
+  "precisa": "2 modelos, tela, câmera e preço"
+ },
+ {
+  "id": "m13-numero",
+  "modelo": "numero",
+  "foto": "tom/ipad-preto.jpg",
+  "y": 85,
+  "preco": "[00] h",
+  "titulo": "[O que o número\nsignifica]",
+  "apoio": "[Fonte do dado.]",
+  "precisa": "o número e a fonte"
+ },
+ {
+  "id": "m14-enquete",
+  "modelo": "enquete",
+  "foto": "tom/airpods-claro.jpg",
+  "y": 25,
+  "titulo": "Música ou\nsilêncio?",
+  "itens": [
+   "Música",
+   "Silêncio"
+  ],
+  "acao": "Responda nos comentários",
+  "precisa": "nada"
+ },
+ {
+  "id": "m15-depoimento",
+  "modelo": "depoimento",
+  "titulo": "[Frase real do cliente, com autorização.]",
+  "apoio": "[Nome]",
+  "preco": "[Aparelho que comprou]",
+  "precisa": "frase real, nome, aparelho e autorização"
+ },
+ {
+  "id": "m16-chegou",
+  "modelo": "chegou",
+  "foto": "tom/macbook-preto.jpg",
+  "zoom": 150,
+  "x": 12,
+  "y": 62,
+  "titulo": "Chegou.",
+  "apoio": "MacBook [modelo]",
+  "preco": "[memória e cor] · R$ [preço]",
+  "acao": "Chame no WhatsApp",
+  "precisa": "modelo, memória, cor, preço"
+ },
+ {
+  "id": "m17-troca",
+  "modelo": "troca",
+  "foto": "tom/iphone-preto-brilho.jpg",
+  "x": 50,
+  "y": 10,
+  "titulo": "Seu usado vale\n[na troca].",
+  "apoio": "Mande modelo, memória e fotos. [Regra]",
+  "acao": "Quero avaliar",
+  "precisa": "como funciona a troca"
+ },
+ {
+  "id": "m18-lista",
+  "modelo": "lista",
+  "titulo": "Para levar\nhoje.",
+  "itens": [
+   [
+    "iPhone [modelo]",
+    "[memória] · [cor]",
+    "R$ [preço]"
+   ],
+   [
+    "iPhone [modelo]",
+    "[memória] · [cor]",
+    "R$ [preço]"
+   ],
+   [
+    "AirPods [modelo]",
+    "[condição]",
+    "R$ [preço]"
+   ]
+  ],
+  "apoio": "Preços até [data].",
+  "precisa": "3 produtos com memória, cor, preço e validade"
+ },
+ {
+  "id": "m19-frase",
+  "modelo": "frase",
+  "titulo": "Seu próximo\niPhone está\na uma\nmensagem.",
+  "apoio": "Atendimento pelo WhatsApp, de Sinop.",
+  "acao": "Chame pelo link da bio",
+  "precisa": "nada"
+ },
+ {
+  "id": "m20-topo",
+  "modelo": "topo",
+  "foto": "tom/airpods-estojo-preto.jpg",
+  "y": 50,
+  "x": 50,
+  "titulo": "Cabe no bolso.\nSome o barulho.",
+  "apoio": "AirPods Pro [geração] · [condição]",
+  "preco": "R$ [preço]",
+  "precisa": "produto, geração, condição, preço"
+ },
+ {
+  "id": "m21-preco-grande",
+  "modelo": "precao",
+  "foto": "tom/iphone-preto.jpg",
+  "zoom": 190,
+  "x": 45,
+  "y": 55,
+  "titulo": "iPhone [modelo]",
+  "apoio": "[memória] · [cor] · [condição]",
+  "rotulo_preco": "Por",
+  "preco": "R$ [preço]",
+  "acao": "Chame no WhatsApp",
+  "precisa": "modelo, memória, cor, condição, preço"
+ },
+ {
+  "id": "m22-ficha",
+  "modelo": "ficha",
+  "foto": "31059294.jpg",
+  "y": 0,
+  "tema": "preto",
+  "titulo": "iPhone [modelo]",
+  "itens": [
+   [
+    "[0,0]\"",
+    "tela"
+   ],
+   [
+    "[000] GB",
+    "memória"
+   ],
+   [
+    "[00] MP",
+    "câmera"
+   ],
+   [
+    "[00] h",
+    "de vídeo"
+   ]
+  ],
+  "preco": "R$ [preço]",
+  "subir": 220,
+  "sombra": 900,
+  "precisa": "modelo e preço (ficha conferida na Apple)"
+ },
+ {
+  "id": "m23-combo",
+  "modelo": "combo",
+  "foto": "38017143.jpg",
+  "tema": "claro",
+  "x": 30,
+  "y": 0,
+  "titulo": "Leve os dois.",
+  "itens": [
+   "iPhone [modelo]",
+   "AirPods [modelo]"
+  ],
+  "preco": "R$ [preço]",
+  "apoio": "Os dois juntos, até [data].",
+  "precisa": "2 produtos, preço junto e validade"
+ },
+ {
+  "id": "m24-como-comprar",
+  "modelo": "passos",
+  "foto": "tom/iphone-airpods-preto.jpg",
+  "y": 30,
+  "titulo": "Comprar na VK\né simples.",
+  "itens": [
+   "Chame no WhatsApp",
+   "Conte o que procura",
+   "Escolha seu aparelho"
+  ],
+  "acao": "O link está na bio",
+  "subir": 200,
+  "sombra": 940,
+  "precisa": "nada"
+ },
+ {
+  "id": "m25-horario",
+  "modelo": "horario",
+  "apoio": "Segunda a sábado",
+  "titulo": "9h às\n19h",
+  "acao": "Chame no WhatsApp",
+  "precisa": "confirmar se o horário mudou"
+ },
+ {
+  "id": "m26-contato",
+  "modelo": "contato",
+  "foto": "tom/iphone-preto-brilho.jpg",
+  "y": 0,
+  "apoio": "Salve o nosso WhatsApp",
+  "titulo": "(66)\n99215-8231",
+  "acao": "Salve este post",
+  "precisa": "confirmar se o número mudou"
+ },
+ {
+  "id": "m27-pergunta",
+  "modelo": "qa",
+  "titulo": "Vocês têm\nloja física?",
+  "apoio": "Não. O atendimento é pelo WhatsApp, direto de Sinop.",
+  "rotulo": "Dúvida",
+  "precisa": "pergunta e resposta confirmada"
+ },
+ {
+  "id": "m28-checklist",
+  "modelo": "checklist",
+  "foto": "tom/iphone-teclado-claro.jpg",
+  "x": 72,
+  "y": 40,
+  "titulo": "Seminovo\nconferido.",
+  "itens": [
+   "[item conferido 1]",
+   "[item conferido 2]",
+   "[item conferido 3]"
+  ],
+  "apoio": "Cada aparelho é conferido por inteiro antes da entrega.",
+  "sombra": 860,
+  "zoom": 150,
+  "precisa": "itens que a loja confere no seminovo"
+ },
+ {
+  "id": "m29-palavra",
+  "modelo": "palavra",
+  "foto": "11216318.jpg",
+  "y": 20,
+  "titulo": "Lacrado.",
+  "apoio": "iPhone [modelo] · [cor]",
+  "acao": "Chame no WhatsApp",
+  "precisa": "modelo e cor lacrados disponíveis"
+ },
+ {
+  "id": "m30-duelo",
+  "modelo": "duelo",
+  "foto": "34624326.jpg",
+  "y": 50,
+  "foto2": "31059294.jpg",
+  "x2": 50,
+  "y2": 60,
+  "titulo": "Qual é o seu?",
+  "itens": [
+   [
+    "[Modelo A]",
+    "[cor e preço]"
+   ],
+   [
+    "[Modelo B]",
+    "[cor e preço]"
+   ]
+  ],
+  "x": 20,
+  "precisa": "2 modelos, cor e preço"
+ },
+ {
+  "id": "m31-lado-a-lado",
+  "modelo": "lados",
+  "foto": "tom/iphone-preto-brilho.jpg",
+  "x": 35,
+  "y": 0,
+  "foto2": "tom/iphone-airpods-preto.jpg",
+  "x2": 55,
+  "y2": 30,
+  "titulo": "Qual vale mais\npara você?",
+  "itens": [
+   [
+    "[Modelo A]",
+    [
+     "[ponto 1]",
+     "[ponto 2]",
+     "R$ [preço]"
+    ]
+   ],
+   [
+    "[Modelo B]",
+    [
+     "[ponto 1]",
+     "[ponto 2]",
+     "R$ [preço]"
+    ]
+   ]
+  ],
+  "precisa": "2 modelos, 2 pontos e preço de cada"
+ },
+ {
+  "id": "m32-natal",
+  "modelo": "data",
+  "foto": "tom/watch-milanes-claro.jpg",
+  "tema": "claro",
+  "y": 20,
+  "titulo": "Presente\nde Natal.",
+  "apoio": "[Produto ou faixa de preço]",
+  "acao": "Peça pelo WhatsApp",
+  "subir": 200,
+  "sombra": 700,
+  "precisa": "produto ou faixa de preço"
+ },
+ {
+  "id": "m33-black-friday",
+  "modelo": "blackfriday",
+  "foto": "34624327.jpg",
+  "y": 75,
+  "titulo": "iPhone [modelo, memória, cor]",
+  "preco": "R$ [preço]",
+  "apoio": "De R$ [antigo] · até [data] · [quantidade] unidades",
+  "precisa": "produto, preço antigo, preço novo, validade, quantidade"
+ },
+ {
+  "id": "m34-contagem",
+  "modelo": "contagem",
+  "preco": "[0]",
+  "titulo": "dias para\n[o evento].",
+  "apoio": "[O que vai acontecer, em uma linha.]",
+  "precisa": "evento, data e o que acontece"
+ },
+ {
+  "id": "m35-revista",
+  "modelo": "revista",
+  "foto": "tom/watch-claro.jpg",
+  "y": 55,
+  "titulo": "Apple Watch [modelo]",
+  "apoio": "[tamanho] · [cor] · [condição]",
+  "preco": "R$ [preço]",
+  "precisa": "modelo, tamanho, cor, condição, preço"
+ },
+ {
+  "id": "m36-destaque",
+  "modelo": "bloco",
+  "foto": "34624326.jpg",
+  "x": 22,
+  "y": 50,
+  "titulo": "Os mais\nprocurados.",
+  "apoio": "17 Pro Max e 18 Pro Max.",
+  "acao": "Pergunte pelo seu",
+  "precisa": "quais são os mais procurados"
+ },
+ {
+  "id": "m37-vertical",
+  "modelo": "vertical",
+  "foto": "marca-17pro-laranja.jpg",
+  "y": 40,
+  "titulo": "17 PRO",
+  "apoio": "[memória e cor]",
+  "preco": "R$ [preço]",
+  "acao": "Chame no WhatsApp",
+  "precisa": "modelo, memória, cor e preço (título curto, até 7 letras)"
+ },
+ {
+  "id": "m38-metade",
+  "modelo": "metade",
+  "foto": "tom/airpods-claro.jpg",
+  "x": 10,
+  "titulo": "Um\npresente\nque se\nouve.",
+  "apoio": "AirPods",
+  "preco": "R$ [preço]",
+  "acao": "Chame no WhatsApp",
+  "precisa": "modelo do AirPods e preço"
+ },
+ {
+  "id": "m39-trio",
+  "modelo": "trio",
+  "foto": "tom/iphone-dupla-preto.jpg",
+  "foto2": "tom/airpods-preto.jpg",
+  "foto3": "tom/macbook-preto.jpg",
+  "y3": 45,
+  "itens": [
+   [
+    "iPhone",
+    "a partir de R$ [preço]"
+   ],
+   [
+    "AirPods",
+    "a partir de R$ [preço]"
+   ],
+   [
+    "MacBook",
+    "a partir de R$ [preço]"
+   ]
+  ],
+  "precisa": "3 produtos e o menor preço de cada"
+ },
+ {
+  "id": "m40-para-quem",
+  "modelo": "paraquem",
+  "titulo": "Um presente\npara cada um.",
+  "itens": [
+   [
+    "Quem estuda",
+    "iPad"
+   ],
+   [
+    "Quem treina",
+    "Apple Watch"
+   ],
+   [
+    "Quem trabalha",
+    "MacBook"
+   ]
+  ],
+  "acao": "Chame no WhatsApp",
+  "precisa": "nada"
+ },
+ {
+  "id": "m41-agenda",
+  "modelo": "agenda",
+  "titulo": "Horário\nde fim\nde ano.",
+  "itens": [
+   [
+    "24/12",
+    "[horário]"
+   ],
+   [
+    "25/12",
+    "[horário]"
+   ],
+   [
+    "31/12",
+    "[horário]"
+   ],
+   [
+    "01/01",
+    "[horário]"
+   ]
+  ],
+  "apoio": "Pelo WhatsApp, de Sinop.",
+  "precisa": "horário em cada data"
+ },
+ {
+  "id": "m42-obrigado",
+  "modelo": "obrigado",
+  "foto": "tom/iphone-preto-brilho.jpg",
+  "titulo": "Obrigado,\nSinop.",
+  "corpo": 128,
+  "apoio": "Por chamar a VK.",
+  "acao": "Conte aqui o que quer ver",
+  "precisa": "nada"
+ },
+ {
+  "id": "m43-festas",
+  "modelo": "festas",
+  "titulo": "Feliz\nNatal.",
+  "apoio": "Um abraço da VK.",
+  "precisa": "nada"
+ },
+ {
+  "id": "m44-atalho",
+  "modelo": "atalho",
+  "titulo": "Seu iPhone já\ntrocou peça?",
+  "apoio": "Em aparelho reparado, o histórico aparece aqui.",
+  "itens": [
+   "Ajustes",
+   "Geral",
+   "Sobre"
+  ],
+  "acao": "Salve este post",
+  "precisa": "caminho conferido no suporte da Apple"
+ },
+ {
+  "id": "m45-cores",
+  "modelo": "cores",
+  "foto": "claro-pro-branco.jpg",
+  "subir": 96,
+  "titulo": "iPhone 18 Pro, quatro cores",
+  "itens": [
+   [
+    "Preto",
+    "#0B0B0C"
+   ],
+   [
+    "Prateado",
+    "#6B7076"
+   ],
+   [
+    "Glacial",
+    "#45718F"
+   ],
+   [
+    "Bordô",
+    "#6E1F32"
+   ]
+  ],
+  "acao": "Qual é a sua?",
+  "precisa": "cores do modelo conferidas na Apple e foto do modelo certo",
+  "sombra": 1100
+ },
+ {
+  "id": "m46-recorte",
+  "modelo": "recorte",
+  "foto": "34624326.jpg",
+  "x": 30,
+  "preco": "2026",
+  "titulo": "Os mais procurados na VK",
+  "itens": [
+   "17 Pro Max prateado",
+   "18 Pro Max"
+  ],
+  "acao": "Qual foi o seu?",
+  "precisa": "confirmar os mais procurados",
+  "corpo": 280
+ },
+ {
+  "id": "m47-mosaico",
+  "modelo": "mosaico",
+  "foto": "tom/iphone-airpods-preto.jpg",
+  "foto2": "tom/ipad-preto.jpg",
+  "foto3": "tom/airpods-estojo-preto.jpg",
+  "foto4": "tom/iphone-preto-brilho.jpg",
+  "titulo": "iPhone, Mac,\niPad e AirPods",
+  "apoio": "Novos e seminovos",
+  "acao": "Chame no WhatsApp",
+  "precisa": "nada"
+ },
+ {
+  "id": "m48-de-para",
+  "modelo": "depara",
+  "foto": "tom/iphone-airpods-preto.jpg",
+  "subir": 280,
+  "itens": [
+   [
+    "De",
+    "você."
+   ],
+   [
+    "Para",
+    "quem merece."
+   ]
+  ],
+  "acao": "Escolha pelo WhatsApp",
+  "precisa": "nada"
+ }
+]

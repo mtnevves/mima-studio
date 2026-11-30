@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>VK · Modelos de post</title>
+<!-- Modelos de post 360x450 (exportar a 3x = 1080x1350). Cada <section> é um post. -->
+<style>
+@font-face{font-family:"Unbounded";font-weight:600;src:url("../marca/fontes/unbounded-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Unbounded";font-weight:700;src:url("../marca/fontes/unbounded-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Unbounded";font-weight:800;src:url("../marca/fontes/unbounded-latin-800-normal.woff2") format("woff2")}
+:root{
+  --or:#FF7A1A; --or-text:#C2410C; --bk:#0B0B0C; --ink:#18181B; --g1:#F4F4F5; --g2:#E4E4E7; --g5:#71717A; --g6:#52525B; --g7:#3F3F46; --g8:#27272A; --g9:#18181B; --gd:#A1A1AA;
+}
+@page{size:1280px 720px;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#fff}
+body{font-family:"Inter",sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:1280px;height:720px;position:relative;overflow:hidden;padding:64px 72px;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto}
+.dark{background:var(--bk);color:#F4F4F5}
+.light{background:var(--g1);color:var(--ink)}
+.kicker{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--or)}
+.light .kicker{color:var(--or-text)}
+h1,h2,h3{margin:0}
+.h2{font-family:"Unbounded";font-weight:700;font-size:38px;letter-spacing:-.03em;line-height:1.15;margin-top:12px}
+.lead{font-size:18px;line-height:1.55;max-width:860px;margin:14px 0 0}
+.dark .lead{color:#D4D4D8}.light .lead{color:var(--g7)}
+.foot{position:absolute;left:72px;right:72px;bottom:32px;display:flex;justify-content:space-between;align-items:center;font-size:12px}
+.dark .foot{color:var(--g5)}.light .foot{color:var(--g6)}
+.vk{font-family:"Unbounded";font-weight:800;letter-spacing:-.045em;line-height:1}
+.mark{border-radius:50%;background:var(--bk);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.mark .vk{color:var(--or);padding-bottom:.08em}
+.ph{background:repeating-linear-gradient(135deg,#1f1f22 0 10px,#232327 10px 20px);border:1px dashed #3f3f46;display:flex;align-items:center;justify-content:center;color:#a1a1aa;font-size:12px;text-align:center}
+.ph.l{background:repeating-linear-gradient(135deg,#ececee 0 10px,#e4e4e7 10px 20px);border-color:#d4d4d8;color:#52525b}
+
+.post{width:360px;height:450px;position:relative;overflow:hidden;font-family:Inter,sans-serif;flex-shrink:0}
+.post .abs{position:absolute}
+.glow{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,122,26,.85) 0%,rgba(255,122,26,.25) 38%,rgba(255,122,26,0) 70%)}
+.glow.soft{background:radial-gradient(circle,rgba(255,122,26,.45) 0%,rgba(255,122,26,0) 68%)}
+.drop{filter:drop-shadow(0 28px 36px rgba(0,0,0,.55))}
+.drop-l{filter:drop-shadow(0 22px 28px rgba(0,0,0,.28))}
+.ptop{position:absolute;top:18px;left:20px;right:20px;display:flex;justify-content:space-between;align-items:center;z-index:3}
+.pill{font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:5px 9px;border-radius:99px}
+.ttl{font-family:Unbounded;font-weight:700;letter-spacing:-.035em}
+.btn{font-size:10px;font-weight:700;padding:7px 11px;border-radius:99px;white-space:nowrap}
+.cell{width:135px;height:168.75px;overflow:hidden;position:relative}
+.cell>.post{transform:scale(.375);transform-origin:0 0}
+.phone{width:300px;height:612px;background:#0B0B0C;border-radius:48px;padding:10px;box-shadow:0 30px 60px rgba(0,0,0,.35),inset 0 0 0 2px #2a2a2e;flex-shrink:0;position:relative}
+.phone .scr{width:280px;height:592px;border-radius:38px;overflow:hidden;background:#fff;color:#18181B;position:relative}
+.phone .isl{position:absolute;top:20px;left:50%;transform:translateX(-50%);width:84px;height:24px;border-radius:12px;background:#000;z-index:5}
+
+body{background:#27272A;padding:40px;display:flex;flex-wrap:wrap;gap:40px}
+section{display:flex;flex-direction:column;gap:10px} section h2{font:500 13px Inter,sans-serif;color:#A1A1AA;margin:0}
+</style></head><body>
+<section id="01-produto-iphone18pro-burgundy">
+<h2>01-produto-iphone18pro-burgundy</h2>
+<div class="post" style="background:#0B0B0C">
+<div class="abs ttl" style="top:44px;left:-6px;font-size:190px;font-weight:800;color:transparent;-webkit-text-stroke:1.4px rgba(255,255,255,.13);line-height:1">PRO</div>
+<div class="glow" style="width:380px;height:380px;left:-10px;top:-10px"></div>
+<img class="abs drop" src="../renders/burg-back.png" style="height:282px;left:108px;top:44px">
+<div class="ptop"><span class="vk" style="color:#FF7A1A;font-size:18px">vk</span><span class="pill" style="color:#fff;border:1px solid rgba(255,255,255,.3)">Novo · lacrado</span></div>
+<div class="abs" style="left:20px;right:20px;bottom:20px">
+<div class="ttl" style="font-size:27px;color:#fff">iPhone 18 Pro</div>
+<div style="font-size:12px;color:#A1A1AA;margin-top:4px">Burgundy · 256 GB · garantia Apple</div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px"><span class="ttl" style="font-size:21px;color:#FF7A1A">R$ 8.899,90</span><span class="btn" style="background:#FF7A1A;color:#0B0B0C">Chame no WhatsApp</span></div>
+</div></div>
+</section>
+<section id="02-seminovo-iphone17pro-EXEMPLO">
+<h2>02-seminovo-iphone17pro-EXEMPLO</h2>
+<div class="post" style="background:#F4F4F5;color:#18181B">
+<div class="glow soft" style="width:360px;height:360px;left:20px;top:-30px"></div>
+<img class="abs drop-l" src="../renders/glacial-back.png" style="height:236px;left:150px;top:44px">
+<img class="abs drop-l" src="../renders/glacial-front.png" style="height:226px;left:62px;top:62px">
+<div class="ptop"><span class="vk" style="color:#0B0B0C;font-size:18px">vk</span></div>
+<div class="abs" style="top:26px;right:20px;width:86px;height:86px;border-radius:50%;background:#FF7A1A;transform:rotate(-12deg);display:flex;align-items:center;justify-content:center;text-align:center;z-index:3;box-shadow:0 10px 20px rgba(194,65,12,.3)"><span class="ttl" style="font-size:11px;line-height:1.15;color:#0B0B0C">SEMINOVO<br>REVISADO</span></div>
+<div class="abs" style="left:14px;right:14px;bottom:14px;background:#fff;border-radius:18px;padding:14px 16px;box-shadow:0 10px 30px rgba(0,0,0,.08)">
+<div class="ttl" style="font-size:18px">iPhone 17 Pro · 256 GB</div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px">
+<div style="background:#F4F4F5;border-radius:10px;padding:7px 9px"><div class="ttl" style="font-size:14px">96%</div><div style="font-size:10px;color:#52525B">bateria</div></div>
+<div style="background:#F4F4F5;border-radius:10px;padding:7px 9px"><div class="ttl" style="font-size:14px">Ótimo</div><div style="font-size:10px;color:#52525B">estado</div></div>
+<div style="background:#F4F4F5;border-radius:10px;padding:7px 9px"><div class="ttl" style="font-size:14px">90 dias</div><div style="font-size:10px;color:#52525B">garantia</div></div>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px"><span class="ttl" style="font-size:18px;color:#C2410C">R$ 6.199,90</span><span style="font-size:11px;font-weight:600;color:#52525B">Ver no catálogo →</span></div>
+</div></div>
+</section>
+<section id="03-conteudo-bateria-80">
+<h2>03-conteudo-bateria-80</h2>
+<div class="post" style="background:#FF7A1A;color:#0B0B0C">
+<div class="ptop"><span class="vk" style="color:#0B0B0C;font-size:18px">vk</span><span style="font-size:11px;font-weight:700">1/5</span></div>
+<div class="abs" style="left:20px;top:64px;width:172px;z-index:2">
+<div class="pill" style="display:inline-block;background:#0B0B0C;color:#FF7A1A">Você sabia?</div>
+<div class="ttl" style="font-size:22px;line-height:1.14;margin-top:12px">Seu iPhone parou de carregar em 80%?</div>
+<div style="font-size:13px;font-weight:600;line-height:1.4;margin-top:10px">É de propósito. E faz a bateria durar mais.</div>
+</div>
+<img class="abs" src="../renders/black-battery.png" style="height:310px;left:196px;top:104px;transform:rotate(4deg);filter:drop-shadow(0 26px 30px rgba(80,25,0,.45))">
+<div class="abs" style="left:20px;bottom:20px;z-index:2"><span class="btn" style="background:#0B0B0C;color:#fff">Arraste para entender →</span></div>
+</div>
+</section>
+<section id="04-como-comprar">
+<h2>04-como-comprar</h2>
+<div class="post" style="background:#0B0B0C;color:#fff">
+<div class="ptop"><span class="vk" style="color:#FF7A1A;font-size:18px">vk</span><span class="pill" style="color:#fff;border:1px solid rgba(255,255,255,.3)">Passo a passo</span></div>
+<div class="abs" style="left:20px;right:20px;top:62px;z-index:2">
+<div class="ttl" style="font-size:27px;line-height:1.1">Como comprar<br>na VK</div>
+<div style="display:flex;flex-direction:column;gap:12px;margin-top:22px;width:210px">
+<div style="display:flex;gap:12px;align-items:flex-start"><span class="ttl" style="font-size:22px;color:#FF7A1A;width:22px">1</span><span style="font-size:13px;line-height:1.4">Escolha o aparelho no catálogo do site</span></div>
+<div style="display:flex;gap:12px;align-items:flex-start"><span class="ttl" style="font-size:22px;color:#FF7A1A;width:22px">2</span><span style="font-size:13px;line-height:1.4">Toque em “Quero este”</span></div>
+<div style="display:flex;gap:12px;align-items:flex-start"><span class="ttl" style="font-size:22px;color:#FF7A1A;width:22px">3</span><span style="font-size:13px;line-height:1.4">Combine pagamento e entrega no WhatsApp</span></div>
+</div></div>
+<div class="glow soft" style="width:300px;height:300px;left:170px;top:190px"></div>
+<img class="abs drop" src="../renders/burg-front.png" style="height:300px;left:226px;top:196px;transform:rotate(-8deg)">
+<div class="abs" style="left:20px;bottom:20px;z-index:2"><span class="btn" style="background:#FF7A1A;color:#0B0B0C">Link na bio</span></div>
+</div>
+</section>
+<section id="05-produto-airpods-pro-3">
+<h2>05-produto-airpods-pro-3</h2>
+<div class="post" style="background:#F4F4F5;color:#18181B">
+<div class="glow soft" style="width:380px;height:380px;left:-10px;top:-20px"></div>
+<img class="abs drop-l" src="../renders/case.png" style="width:220px;left:70px;top:84px">
+<div class="ptop"><span class="vk" style="color:#0B0B0C;font-size:18px">vk</span><span class="pill" style="color:#0B0B0C;border:1px solid rgba(0,0,0,.2)">Novo</span></div>
+<div class="abs" style="left:20px;right:20px;bottom:20px">
+<div class="ttl" style="font-size:25px">AirPods Pro 3</div>
+<div style="font-size:12px;color:#52525B;margin-top:4px">Cancelamento de ruído · garantia Apple</div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px"><span class="ttl" style="font-size:21px;color:#C2410C">R$ 2.249,90</span><span class="btn" style="background:#0B0B0C;color:#fff">Chame no WhatsApp</span></div>
+</div></div>
+</section>
+<section id="06-garantia">
+<h2>06-garantia</h2>
+<div class="post" style="background:#FF7A1A;color:#0B0B0C">
+<div class="ptop"><span class="vk" style="color:#0B0B0C;font-size:18px">vk</span><span class="pill" style="background:#0B0B0C;color:#FF7A1A">Garantia</span></div>
+<div class="abs" style="left:20px;top:62px;width:200px;z-index:2">
+<div class="ttl" style="font-size:25px;line-height:1.12">Comprou na VK, está coberto.</div>
+<div style="display:flex;flex-direction:column;gap:9px;margin-top:18px;font-size:12px;font-weight:600;line-height:1.35">
+<div style="display:flex;gap:8px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Novos: garantia oficial Apple</span></div>
+<div style="display:flex;gap:8px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Seminovos: 90 dias da loja</span></div>
+<div style="display:flex;gap:8px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Troca em até 7 dias</span></div>
+</div></div>
+<img class="abs" src="../renders/glacial-front.png" style="height:300px;left:200px;top:120px;transform:rotate(7deg);filter:drop-shadow(0 26px 30px rgba(80,25,0,.4))">
+</div>
+</section>
+<section id="07-produto-macbook-air-m5">
+<h2>07-produto-macbook-air-m5</h2>
+<div class="post" style="background:#0B0B0C">
+<div class="glow" style="width:420px;height:420px;left:-30px;top:-40px"></div>
+<img class="abs drop" src="../renders/laptop.png" style="width:330px;left:16px;top:64px">
+<div class="ptop"><span class="vk" style="color:#FF7A1A;font-size:18px">vk</span><span class="pill" style="color:#fff;border:1px solid rgba(255,255,255,.3)">Novo</span></div>
+<div class="abs" style="left:20px;right:20px;bottom:20px">
+<div class="ttl" style="font-size:25px;color:#fff">MacBook Air M5</div>
+<div style="font-size:12px;color:#A1A1AA;margin-top:4px">13,6” · 16 GB · 512 GB</div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px"><span class="ttl" style="font-size:21px;color:#FF7A1A">R$ 8.999,90</span><span class="btn" style="background:#FF7A1A;color:#0B0B0C">Chame no WhatsApp</span></div>
+</div></div>
+</section>
+<section id="08-depoimento-MODELO">
+<h2>08-depoimento-MODELO</h2>
+<div class="post" style="background:#F4F4F5;color:#18181B">
+<div class="ptop"><span class="vk" style="color:#0B0B0C;font-size:18px">vk</span><span class="pill" style="color:#0B0B0C;border:1px solid rgba(0,0,0,.2)">Cliente VK</span></div>
+<div class="abs ttl" style="left:16px;top:44px;font-size:120px;color:#FF7A1A;line-height:1">“</div>
+<div class="abs" style="left:24px;right:24px;top:150px">
+<div class="ttl" style="font-size:19px;line-height:1.25">[Frase real de um cliente sobre a compra]</div>
+<div style="display:flex;align-items:center;gap:10px;margin-top:22px"><div style="width:38px;height:38px;border-radius:50%;background:#D4D4D8"></div><div><div style="font-size:13px;font-weight:600">[Nome do cliente]</div><div style="font-size:11px;color:#52525B">comprou um iPhone · Sinop-MT</div></div></div>
+</div>
+<div class="abs" style="left:24px;right:24px;bottom:22px;display:flex;gap:4px">
+<span style="color:#FF7A1A;font-size:16px">★★★★★</span></div>
+</div>
+</section>
+<section id="09-produto-iphone18pro-black">
+<h2>09-produto-iphone18pro-black</h2>
+<div class="post" style="background:#141416">
+<div class="abs ttl" style="top:60px;right:-10px;font-size:170px;font-weight:800;color:transparent;-webkit-text-stroke:1.4px rgba(255,122,26,.35);line-height:1">18</div>
+<div class="glow" style="width:300px;height:300px;left:30px;top:40px;opacity:.7"></div>
+<img class="abs drop" src="../renders/black-back.png" style="height:282px;left:100px;top:44px">
+<div class="ptop"><span class="vk" style="color:#FF7A1A;font-size:18px">vk</span><span class="pill" style="color:#fff;border:1px solid rgba(255,255,255,.3)">Novo · lacrado</span></div>
+<div class="abs" style="left:20px;right:20px;bottom:20px">
+<div class="ttl" style="font-size:27px;color:#fff">iPhone 18 Pro</div>
+<div style="font-size:12px;color:#A1A1AA;margin-top:4px">Black · 256 GB · garantia Apple</div>
+<div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px"><span class="ttl" style="font-size:21px;color:#FF7A1A">R$ 8.899,90</span><span class="btn" style="background:#FF7A1A;color:#0B0B0C">Chame no WhatsApp</span></div>
+</div></div>
+</section>
+</body></html>

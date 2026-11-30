@@ -1,0 +1,132 @@
+[
+ {
+  "id": "story-1-bom-dia",
+  "foto": "9667336.jpg",
+  "titulo": "Bom dia.",
+  "apoio": "Já estamos atendendo.",
+  "quadro": [
+   0,
+   340,
+   1080,
+   1988,
+   50,
+   50
+  ],
+  "sombra": [
+   880,
+   860
+  ]
+ },
+ {
+  "id": "story-2-atendimento-aberto",
+  "foto": "29020349.jpg",
+  "claro": 1,
+  "titulo": "Atendimento\naberto.",
+  "apoio": "Chame e conte o que você procura.",
+  "quadro": [
+   0,
+   500,
+   1080,
+   1620,
+   50,
+   52
+  ],
+  "sombra": [
+   840,
+   720
+  ],
+  "corpo": 108
+ },
+ {
+  "id": "story-3-bom-dia-sinop",
+  "foto": "40130630.jpg",
+  "titulo": "Bom dia,\nSinop.",
+  "apoio": "A VK já está atendendo.",
+  "quadro": [
+   -200,
+   360,
+   1280,
+   1707,
+   45,
+   55
+  ],
+  "sombra": [
+   820,
+   780
+  ]
+ },
+ {
+  "id": "story-4-boa-tarde",
+  "foto": "40876618.jpg",
+  "titulo": "Boa tarde.",
+  "apoio": "Seguimos atendendo no WhatsApp.",
+  "quadro": [
+   0,
+   260,
+   1080,
+   1620,
+   50,
+   52
+  ],
+  "sombra": [
+   820,
+   800
+  ]
+ },
+ {
+  "id": "story-5-seu-iphone",
+  "foto": "34018284.jpg",
+  "claro": 1,
+  "titulo": "Bom dia.",
+  "apoio": "Seu próximo iPhone está a uma mensagem.",
+  "quadro": [
+   0,
+   150,
+   1080,
+   1920,
+   50,
+   50
+  ],
+  "sombra": [
+   800,
+   760
+  ]
+ },
+ {
+  "id": "story-6-sabado",
+  "foto": "16150336.jpg",
+  "titulo": "Sábado\ntambém.",
+  "apoio": "Hoje tem atendimento, das 9h às 19h.",
+  "quadro": [
+   0,
+   520,
+   1080,
+   1380,
+   50,
+   55
+  ],
+  "sombra": [
+   860,
+   760
+  ]
+ },
+ {
+  "id": "story-7-estamos-on",
+  "foto": "38017143.jpg",
+  "titulo": "Estamos\non.",
+  "apoio": "iPhone, Mac, iPad e AirPods.",
+  "quadro": [
+   0,
+   560,
+   1080,
+   1620,
+   50,
+   50
+  ],
+  "sombra": [
+   820,
+   700
+  ],
+  "claro": 1
+ }
+]

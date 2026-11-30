@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Bella Donna – Proposta de presença digital</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+:root{--ink:#111;--gold:#B8935A;--gold2:#E7D6BC;--sand:#F6F1EA;--muted:#6B655E;--line:#E6DED2;--red:#B5483E;--redbg:#F8E7E3}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;background:#FDFBF8}
+.page:last-child{page-break-after:auto}
+.pad{padding:18mm 17mm 0}
+.serif{font-family:"Cormorant Garamond",serif}
+.eyebrow{font-size:7.5pt;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:700}
+h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:31pt;line-height:1;margin:3mm 0 3mm}
+.lead{font-size:10.4pt;line-height:1.55;color:var(--muted);max-width:155mm}
+.foot{position:absolute;left:17mm;right:17mm;bottom:9mm;display:flex;justify-content:space-between;font-size:7pt;letter-spacing:.18em;text-transform:uppercase;color:#B2A898;border-top:.3mm solid var(--line);padding-top:3mm}
+.sub{font-size:8pt;letter-spacing:.2em;text-transform:uppercase;font-weight:700;margin:8mm 0 4mm;display:flex;align-items:center;gap:3mm}
+.sub:after{content:"";flex:1;height:.3mm;background:var(--line)}
+
+/* CAPA */
+.cover{background:var(--ink);color:#fff}
+.cover .frame{position:absolute;inset:12mm;border:.3mm solid rgba(231,214,188,.35)}
+.cover .mark{position:absolute;top:30mm;left:0;right:0;text-align:center}
+.cover .mark .bd{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:46pt;letter-spacing:.01em;color:#fff;line-height:1}
+.cover .mark .mf{font-size:7.5pt;letter-spacing:.42em;text-transform:uppercase;color:var(--gold2);margin-top:3mm}
+.cover .stores{position:absolute;top:92mm;left:30mm;right:30mm;display:grid;grid-template-columns:repeat(4,1fr);gap:3mm}
+.cover .stores div{border:.3mm solid rgba(231,214,188,.4);padding:5mm 2mm;text-align:center;font-size:7.4pt;letter-spacing:.06em;color:#E9E2D8;line-height:1.35}
+.cover .stores b{display:block;font-family:"Cormorant Garamond",serif;font-size:15pt;color:var(--gold2);font-weight:500;margin-bottom:1mm}
+.cover .txt{position:absolute;left:30mm;right:30mm;bottom:40mm}
+.cover .eyebrow{color:var(--gold2)}
+.cover h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:38pt;line-height:1.02;margin:4mm 0 5mm}
+.cover h1 em{color:var(--gold2)}
+.cover p{font-size:10.4pt;line-height:1.6;color:#D9D2C8;max-width:135mm}
+.cover .meta{margin-top:9mm;font-size:8.4pt;letter-spacing:.08em;color:var(--gold2)}
+
+/* DIAGNÓSTICO */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm;margin-top:7mm}
+.stat{background:#fff;border:.3mm solid var(--line);border-radius:2.5mm;padding:5mm 4.5mm}
+.stat b{display:block;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:26pt;line-height:1}
+.stat span{display:block;font-size:8.2pt;color:var(--muted);margin-top:2mm;line-height:1.4}
+.prob{display:grid;grid-template-columns:9mm 1fr 58mm;gap:5mm;align-items:center;background:#fff;border:.3mm solid var(--line);border-radius:2.5mm;padding:6mm 5mm;margin-bottom:4mm}
+.prob.hl{border-color:#E3B8B0;background:#FFFCFB}
+.prob .n{width:9mm;height:9mm;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;font-size:10pt;display:flex;align-items:center;justify-content:center;align-self:start}
+.prob.hl .n{background:var(--red)}
+.prob h3{font-size:11.6pt;font-weight:700;margin-bottom:1.6mm}
+.prob p{font-size:9pt;line-height:1.5;color:var(--muted)}
+.ev{margin-top:2.2mm;font-size:7.6pt;color:#968C80}
+.ev b{color:var(--gold);letter-spacing:.12em;font-size:6.8pt;margin-right:1.5mm}
+.prob.hl .ev b{color:var(--red)}
+.vis{border-radius:2mm;background:var(--sand);padding:3.2mm;font-size:6.6pt;color:var(--muted);min-height:34mm}
+.flowm{display:flex;align-items:center;gap:1.6mm}
+.mbox{flex:1;background:#fff;border-radius:1.6mm;padding:2.2mm;text-align:center;font-size:6.2pt;line-height:1.3;color:var(--ink)}
+.mbox small{display:block;color:var(--muted);font-size:5.4pt;margin-top:.6mm}
+.mbox.bad{background:var(--redbg);color:var(--red)}
+.arrow{color:var(--gold);font-size:9pt}
+.rv{display:flex;align-items:center;gap:1.4mm;margin-bottom:1.3mm;font-size:6.2pt}
+.rv .bar{flex:1;height:2mm;background:#fff;border-radius:1mm;overflow:hidden}
+.rv .bar i{display:block;height:100%;background:var(--gold)}
+.rv .bar i.r{background:var(--red)}
+.pinlist{display:grid;grid-template-columns:1fr 1fr;gap:1.4mm}
+.pin{background:#fff;border-radius:1.4mm;padding:1.8mm 2mm;font-size:6pt;color:var(--ink)}
+.pin small{display:block;color:var(--muted);font-size:5.2pt}
+
+/* PROPOSTA */
+.cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm;margin-top:7mm}
+.card{background:#fff;border:.3mm solid var(--line);border-radius:3mm;overflow:hidden;display:flex;flex-direction:column}
+.card .top{height:62mm;background:var(--sand);display:flex;align-items:flex-end;justify-content:center;padding-top:6mm;position:relative}
+.card .lab{position:absolute;top:3.5mm;left:4mm;font-size:6.6pt;letter-spacing:.2em;color:var(--gold);font-weight:700}
+.card .body{padding:5mm 4.5mm 5.5mm}
+.card h3{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:17pt;line-height:1.05;margin-bottom:2mm}
+.card p{font-size:8.4pt;line-height:1.5;color:var(--muted);margin-bottom:3mm}
+.card ul{list-style:none}
+.card li{font-size:8pt;line-height:1.4;padding:1.5mm 0 1.5mm 4mm;border-top:.25mm solid var(--line);position:relative}
+.card li:before{content:"";position:absolute;left:0;top:2.9mm;width:1.5mm;height:1.5mm;background:var(--gold);border-radius:50%}
+.ph{width:40mm;height:56mm;background:#151413;border-radius:6mm 6mm 0 0;padding:1.8mm 1.8mm 0}
+.sc{width:100%;height:100%;background:#fff;border-radius:4.6mm 4.6mm 0 0;overflow:hidden;font-size:4.6pt}
+.ig-h{display:flex;align-items:center;gap:1.8mm;padding:4mm 2.4mm 1.6mm}
+.av{width:8mm;height:8mm;border-radius:50%;background:var(--ink);color:#fff;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:7pt;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.ig-h b{font-size:5.4pt;display:block}
+.ig-h span{color:var(--muted)}
+.hls{display:flex;gap:1.2mm;padding:1mm 2.4mm 1.6mm}
+.hls i{font-style:normal;flex:1;text-align:center;font-size:3.8pt;color:var(--muted)}
+.hls i:before{content:"";display:block;width:4.6mm;height:4.6mm;margin:0 auto .6mm;border-radius:50%;border:.3mm solid var(--gold);background:var(--sand)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:.4mm}
+.grid3 div{aspect-ratio:1;background:#E9E1D5}
+.grid3 div:nth-child(2n){background:#D9CCBA}.grid3 div:nth-child(3n){background:#2A2826}
+.site-h{background:var(--ink);color:#fff;text-align:center;padding:4mm 0 2mm;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:9pt}
+.site-hero{height:12mm;background:linear-gradient(135deg,#2A2826,#6B5A44);margin:0 0 1.6mm}
+.site-st{margin:0 2.2mm 1.1mm;border:.25mm solid var(--line);border-radius:1mm;padding:1.2mm 1.6mm;display:flex;justify-content:space-between;align-items:center}
+.site-st b{font-size:4.8pt}
+.site-st em{font-style:normal;background:var(--ink);color:#fff;padding:.5mm 1.2mm;border-radius:.6mm;font-size:3.8pt}
+.g-card{width:44mm;background:#fff;border-radius:2mm 2mm 0 0;box-shadow:0 1mm 3mm rgba(0,0,0,.08);padding:3mm 3mm 2mm;font-size:5.6pt}
+.g-card .nm{font-weight:700;font-size:6.6pt}
+.g-card .st{color:var(--gold);letter-spacing:.06em;margin:.6mm 0 1.6mm}
+.g-rev{background:var(--sand);border-radius:1.2mm;padding:1.6mm;margin-bottom:1.4mm;line-height:1.35;color:var(--muted)}
+.g-rep{border-left:.6mm solid var(--gold);padding:.4mm 0 .4mm 1.6mm;color:var(--ink);line-height:1.35}
+
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:7mm}
+.why div{border-top:.5mm solid var(--ink);padding-top:3mm}
+.why b{display:block;font-size:9.6pt;margin-bottom:1mm}
+.why span{font-size:8.4pt;line-height:1.5;color:var(--muted)}
+.next{margin-top:8mm;background:var(--ink);color:#fff;border-radius:3mm;padding:7.5mm 9mm;display:grid;grid-template-columns:1fr auto;gap:8mm;align-items:center}
+.next .eyebrow{color:var(--gold2)}
+.next h3{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:21pt;line-height:1.1;margin-top:2mm}
+.next p{font-size:8.8pt;color:#CFC8BE;margin-top:2mm;line-height:1.5}
+.pill{border:.4mm solid var(--gold2);color:var(--gold2);font-weight:600;font-size:8.6pt;padding:3.2mm 6mm;border-radius:10mm;white-space:nowrap;letter-spacing:.04em}
+.note{margin-top:4mm;font-size:7.4pt;color:#A39A8E}
+</style>
+</head>
+<body>
+
+<!-- CAPA -->
+<section class="page cover">
+  <div class="frame"></div>
+  <div class="mark"><div class="bd">Bella Donna</div><div class="mf">Moda Feminina</div></div>
+  <div class="stores">
+    <div><b>01</b>Mascarenhas<br>de Moraes</div>
+    <div><b>02</b>Guaicurus</div>
+    <div><b>03</b>Aero<br>Rancho</div>
+    <div><b>04</b>Júlio de<br>Castilho</div>
+  </div>
+  <div class="txt">
+    <div class="eyebrow">Proposta de presença digital</div>
+    <h1>Quatro lojas.<br><em>Um endereço online.</em></h1>
+    <p>Um plano para que quem procura a Bella Donna na internet encontre o Instagram certo, as quatro lojas e as novidades num só lugar.</p>
+    <div class="meta">Campo Grande – MS · Novembro de 2026</div>
+  </div>
+</section>
+
+<!-- DIAGNÓSTICO -->
+<section class="page">
+  <div class="pad">
+    <div class="eyebrow">Diagnóstico</div>
+    <h2>Onde a Bella Donna está hoje</h2>
+    <p class="lead">A rede já tem o que muita loja não tem: quatro pontos de venda na cidade e um Linktree com o caminho para cada um. Mas três pontos estão afastando quem chega pela internet.</p>
+
+    <div class="stats">
+      <div class="stat"><b>4</b><span>lojas em Campo Grande, cada uma com seu link de "Como chegar"</span></div>
+      <div class="stat"><b>29</b><span>fotos no Google da loja da Mascarenhas de Moraes</span></div>
+      <div class="stat"><b>3,5</b><span>nota no Google dessa loja, com 21 avaliações</span></div>
+    </div>
+
+    <div class="sub">O que pode melhorar</div>
+
+    <div class="prob hl">
+      <div class="n">1</div>
+      <div>
+        <h3>O Instagram do Linktree leva a outra loja</h3>
+        <p>O botão "Instagram" do Linktree abre o perfil @belladonna.cg, que hoje se apresenta como uma loja de moda fitness de Campina Grande (PB), com 5 posts. A cliente procura a Bella Donna e encontra outra marca.</p>
+        <div class="ev"><b>EVIDÊNCIA</b>linktr.ee/lojasbelladonna → instagram.com/belladonna.cg</div>
+      </div>
+      <div class="vis">
+        <div class="flowm">
+          <div class="mbox">Google<small>Bella Donna CG</small></div><span class="arrow">→</span>
+          <div class="mbox">Linktree<small>botão Instagram</small></div><span class="arrow">→</span>
+          <div class="mbox bad">Moda Fit<small>Campina Grande PB</small></div>
+        </div>
+        <div style="margin-top:3mm;line-height:1.45">5 posts · 51 seguidores<br>"Campina Grande PB" na bio</div>
+      </div>
+    </div>
+
+    <div class="prob">
+      <div class="n">2</div>
+      <div>
+        <h3>Não existe um lugar com as quatro lojas e as peças</h3>
+        <p>O Google leva ao Linktree, que tem só botões. Não há fotos das peças, horário de cada loja nem novidades. Quem quer saber o que tem precisa ir até lá ou chamar no WhatsApp.</p>
+        <div class="ev"><b>EVIDÊNCIA</b>Site no Google: linktr.ee · sem catálogo nem horários</div>
+      </div>
+      <div class="vis">
+        <div class="pinlist">
+          <div class="pin">Mascarenhas<small>só "Como chegar"</small></div>
+          <div class="pin">Guaicurus<small>só "Como chegar"</small></div>
+          <div class="pin">Aero Rancho<small>só "Como chegar"</small></div>
+          <div class="pin">Júlio de Castilho<small>só "Como chegar"</small></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="prob">
+      <div class="n">3</div>
+      <div>
+        <h3>Avaliações sem resposta no Google</h3>
+        <p>A loja da Mascarenhas de Moraes tem 21 avaliações: 11 com 5 estrelas, mas 6 com 1 estrela, e as que aparecem não têm resposta da loja. Uma resposta educada mostra cuidado para quem está decidindo.</p>
+        <div class="ev"><b>EVIDÊNCIA</b>Google: 11 × 5★ · 4 × 3★ · 6 × 1★</div>
+      </div>
+      <div class="vis">
+        <div class="rv">5★<span class="bar"><i style="width:100%"></i></span>11</div>
+        <div class="rv">4★<span class="bar"><i style="width:0"></i></span>0</div>
+        <div class="rv">3★<span class="bar"><i style="width:36%"></i></span>4</div>
+        <div class="rv">2★<span class="bar"><i style="width:0"></i></span>0</div>
+        <div class="rv">1★<span class="bar"><i class="r" style="width:55%"></i></span>6</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Bella Donna · Moda Feminina</span><span>2 / 3</span></div>
+</section>
+
+<!-- PROPOSTA -->
+<section class="page">
+  <div class="pad">
+    <div class="eyebrow">O que propomos</div>
+    <h2>Três frentes, um só caminho</h2>
+    <p class="lead">Organizar o caminho completo: a cliente encontra a Bella Donna no Google ou no Instagram, vê as novidades e escolhe a loja mais perto.</p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="top"><span class="lab">01</span>
+          <div class="ph"><div class="sc">
+            <div class="ig-h"><div class="av">BD</div><div><b>Bella Donna Moda Feminina</b><span>4 lojas · Campo Grande MS</span></div></div>
+            <div class="hls"><i>Novidades</i><i>Lojas</i><i>Looks</i><i>Clientes</i></div>
+            <div class="grid3"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+          </div></div>
+        </div>
+        <div class="body">
+          <h3>Instagram da rede</h3>
+          <p>Um perfil que seja da Bella Donna de Campo Grande, para o Linktree e o Google apontarem para o lugar certo.</p>
+          <ul><li>Nome, foto e bio com as 4 lojas</li><li>Destaques: novidades, lojas, looks</li><li>Conteúdo com as peças que chegam</li></ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="top"><span class="lab">02</span>
+          <div class="ph"><div class="sc">
+            <div class="site-h">Bella Donna</div>
+            <div class="site-hero"></div>
+            <div class="site-st"><b>Mascarenhas de Moraes</b><em>Como chegar</em></div>
+            <div class="site-st"><b>Guaicurus</b><em>Como chegar</em></div>
+            <div class="site-st"><b>Aero Rancho</b><em>Como chegar</em></div>
+            <div class="site-st"><b>Júlio de Castilho</b><em>Como chegar</em></div>
+          </div></div>
+        </div>
+        <div class="body">
+          <h3>Site com as 4 lojas</h3>
+          <p>Um endereço próprio, no lugar do Linktree, com o que a cliente precisa antes de sair de casa.</p>
+          <ul><li>Endereço, mapa e horário de cada loja</li><li>Vitrine de novidades por categoria</li><li>WhatsApp com mensagem pronta</li></ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="top"><span class="lab">03</span>
+          <div class="g-card">
+            <div class="nm">Bella Donna Moda Feminina</div>
+            <div class="st">★★★★★ · avaliações</div>
+            <div class="g-rev">Avaliação de uma cliente</div>
+            <div class="g-rep">Resposta da Bella Donna</div>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Google das 4 lojas</h3>
+          <p>Cada loja com perfil completo no Google e acompanhamento das avaliações.</p>
+          <ul><li>Fotos, horários e site certos</li><li>Respostas às avaliações</li><li>Mesmas informações nas 4 lojas</li></ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="why">
+      <div><b>A cliente encontra a marca certa</b><span>Instagram, Google e site falando a mesma coisa, com o mesmo nome.</span></div>
+      <div><b>Escolhe a loja mais perto</b><span>Quatro endereços, horários e rotas num só lugar.</span></div>
+      <div><b>Chega sabendo o que procura</b><span>As novidades aparecem antes da visita.</span></div>
+    </div>
+
+    <div class="next">
+      <div>
+        <div class="eyebrow">Próximo passo</div>
+        <h3>Uma prévia do site e do perfil da Bella Donna</h3>
+        <p>Montamos uma demonstração com as quatro lojas, sem compromisso.</p>
+      </div>
+      <span class="pill">Vamos conversar</span>
+    </div>
+    <p class="note">As telas desta proposta são ilustrações.</p>
+  </div>
+  <div class="foot"><span>MIMA Studio</span><span>3 / 3</span></div>
+</section>
+
+</body>
+</html>

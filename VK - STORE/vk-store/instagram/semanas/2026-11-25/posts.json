@@ -1,0 +1,28 @@
+[
+ {
+  "id": "1-quinta-visual-novo",
+  "modelo": "parceria",
+  "foto": "marca-17pro-laranja.jpg",
+  "y": 25,
+  "subir": 220,
+  "sombra": 820,
+  "titulo": "Visual\nnovo.",
+  "apoio": "Em parceria com"
+ },
+ {
+  "id": "2-sexta-curiosidade-nome",
+  "modelo": "curiosidade",
+  "foto": "claro-pro-branco.jpg",
+  "sombra": 720,
+  "titulo": "O que quer\ndizer VK?",
+  "apoio": "Vision & Knowledge: visão e conhecimento."
+ },
+ {
+  "id": "opcao-sexta-primeiro-iphone",
+  "modelo": "frase",
+  "tema": "claro",
+  "rotulo": "Curiosidade",
+  "titulo": "O primeiro\nfoi um\niPhone XR\nbranco.",
+  "apoio": "Foi o primeiro aparelho que a VK vendeu."
+ }
+]

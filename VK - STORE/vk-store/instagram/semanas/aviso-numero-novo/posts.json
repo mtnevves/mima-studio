@@ -1,0 +1,12 @@
+[
+ {
+  "id": "numero-novo",
+  "modelo": "contato",
+  "rotulo": "Novo número",
+  "foto": "tom/iphone-preto-brilho.jpg",
+  "y": 0,
+  "apoio": "Salve o nosso novo WhatsApp",
+  "titulo": "(66)\n99215-8231",
+  "acao": "Chame no WhatsApp"
+ }
+]

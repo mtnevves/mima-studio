@@ -1,0 +1,97 @@
+[
+ {
+  "id": "1-seg-usado",
+  "modelo": "e_dica",
+  "rotulo": "Dica",
+  "foto": "tom/iphone-preto.jpg",
+  "titulo": "Vai comprar\niPhone usado?",
+  "apoio": "Confira antes de pagar.",
+  "itens": [
+   "Conta do antigo dono removida",
+   "IMEI consultado na Anatel",
+   "Histórico de peças conferido"
+  ]
+ },
+ {
+  "id": "2-seg-cyber",
+  "modelo": "e_oferta",
+  "rotulo": "Oferta",
+  "foto": "36503100.jpg",
+  "titulo": "Cyber\nMonday",
+  "apoio": "iPhone 18 Pro Max",
+  "preco": "R$ 9.599,90",
+  "acao": "Chame no WhatsApp",
+  "quadro": [
+   -190,
+   370,
+   1370,
+   913,
+   0,
+   14
+  ]
+ },
+ {
+  "id": "3-qua-como-comprar",
+  "modelo": "e_passos",
+  "rotulo": "Como comprar",
+  "foto": "tom/iphone-airpods-preto.jpg",
+  "titulo": "Seu próximo\niPhone começa\nnuma conversa.",
+  "itens": [
+   "Chame no WhatsApp",
+   "Conte o que você procura",
+   "Escolha o seu aparelho"
+  ]
+ },
+ {
+  "id": "4-qua-comparacao",
+  "modelo": "e_duelo",
+  "rotulo": "Comparação",
+  "foto": "40130630.jpg",
+  "itens": [
+   [
+    "18 Pro",
+    "6,3″",
+    "Até 34 h"
+   ],
+   [
+    "18 Pro Max",
+    "6,9″",
+    "Até 43 h"
+   ]
+  ],
+  "apoio": "O chip é o mesmo nos dois: A20 Pro.",
+  "quadro": [
+   0,
+   -180,
+   1080,
+   1440,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5-sex-lista",
+  "modelo": "e_lista",
+  "rotulo": "Qual é o seu?",
+  "foto": "6427919.jpg",
+  "titulo": "Qual está na\nsua lista?",
+  "apoio": "iPhone, iPad, MacBook ou AirPods?",
+  "acao": "Responda nos comentários",
+  "quadro": [
+   0,
+   448,
+   1080,
+   720,
+   0,
+   10
+  ]
+ },
+ {
+  "id": "6-sex-primeiro",
+  "modelo": "e_historia",
+  "rotulo": "Nossa história",
+  "foto": "11216318.jpg",
+  "titulo": "Toda\nhistória\ntem um\nprimeiro.",
+  "apoio": "O nosso foi um\niPhone XR branco."
+ }
+]

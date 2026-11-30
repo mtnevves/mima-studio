@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Proposta de presença digital | Abrace Malwee CG</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+:root{
+  --green:#0B5430;
+  --green-dk:#083D23;
+  --green-lt:#E4EEE7;
+  --green-xl:#F0F5F1;
+  --paper:#F8F7F2;
+  --ink:#16221B;
+  --muted:#5D6B63;
+  --line:#D9DED9;
+  --grey:#E9ECE9;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:'Inter','Helvetica Neue',Arial,sans-serif;color:var(--ink);font-size:11.5px;line-height:1.55}
+.page{position:relative;width:210mm;height:297mm;overflow:hidden;page-break-after:always;break-after:page;background:var(--paper)}
+.page:last-child{page-break-after:auto;break-after:auto}
+.pad{position:absolute;inset:0;padding:56px 60px 70px}
+.foot{position:absolute;left:60px;right:60px;bottom:30px;display:flex;justify-content:space-between;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+.eyebrow{font-size:9.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--green)}
+h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.1}
+h2{font-size:30px;margin:10px 0 0}
+h3{font-size:15px;letter-spacing:-.01em}
+p{color:var(--muted)}
+
+/* CAPA */
+.cover{background:var(--green);color:#fff}
+.cover .circle{position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.14)}
+.cover .c1{width:640px;height:640px;right:-250px;top:-170px}
+.cover .c2{width:420px;height:420px;right:-140px;top:-60px;border-color:rgba(255,255,255,.1)}
+.cover .c3{width:200px;height:200px;right:-30px;top:50px;background:rgba(255,255,255,.04);border:0}
+.cover .pad{display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:110px}
+.cover .eyebrow{color:rgba(255,255,255,.7)}
+.cover h1{font-size:56px;font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:18px 0 38px;max-width:520px}
+.cover .rule{width:56px;height:3px;background:#fff;margin-bottom:26px}
+.cover .name{font-size:26px;font-weight:600;letter-spacing:-.01em}
+.cover .meta{margin-top:8px;font-size:13px;color:rgba(255,255,255,.72)}
+.cover .foot{border-color:rgba(255,255,255,.2);color:rgba(255,255,255,.6)}
+
+/* PÁGINA 2 */
+.lead{margin-top:12px;max-width:470px;font-size:14px;line-height:1.6}
+h2{font-size:36px}
+.sub{margin:44px 0 18px;display:flex;align-items:center;gap:12px;font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--green)}
+.sub::after{content:"";flex:1;height:1px;background:var(--line)}
+.ok-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ok{background:var(--green-lt);border-radius:12px;padding:26px 26px;min-height:172px}
+.ok .big{font-size:50px;font-weight:800;letter-spacing:-.04em;color:var(--green);line-height:1}
+.ok .big small{font-size:13px;font-weight:600;letter-spacing:0;margin-left:6px;color:var(--muted)}
+.ok h3{margin:12px 0 5px;font-size:16px}
+.ok p{font-size:11.5px;line-height:1.5}
+.ok .stars{display:flex;gap:2px;margin-top:8px}
+.ok .stars i{width:11px;height:11px;background:var(--green);clip-path:polygon(50% 0,62% 36%,100% 38%,70% 60%,80% 100%,50% 76%,20% 100%,30% 60%,0 38%,38% 36%)}
+.ok .stars i:last-child{background:linear-gradient(90deg,var(--green) 60%,#B9CFC0 60%)}
+.ok .url{font-size:9.5px;font-weight:600;color:var(--green);margin-top:10px;word-break:break-all}
+.prob{display:grid;grid-template-columns:1fr 210px;gap:30px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:28px 28px;margin-bottom:18px}
+.prob h3{font-size:17px}
+.prob .num{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;font-size:11px;font-weight:700;margin-bottom:10px}
+.prob p{font-size:12px;margin-top:7px}
+.evi{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:9.5px;color:var(--muted)}
+.evi b{color:var(--green);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:8.5px;margin-right:6px}
+/* mini ilustrações */
+.mini{border:1px solid var(--line);border-radius:10px;background:var(--green-xl);padding:14px;height:172px;position:relative;overflow:hidden}
+.mini .av{width:34px;height:34px;border-radius:50%;background:#CDD3CE}
+.mini .row{display:flex;gap:10px;align-items:center}
+.mini .st{display:flex;gap:10px;font-size:7px;color:var(--muted);line-height:1.2}
+.mini .st b{display:block;font-size:10px;color:var(--ink)}
+.mini .ln{height:5px;border-radius:3px;background:#D3D9D4;margin-top:6px}
+.mini .empty{margin-top:12px;height:58px;border:1px dashed #AEB7B0;border-radius:6px;display:grid;place-items:center;font-size:7.5px;color:var(--muted);background:#fff}
+.mini .tag{position:absolute;right:8px;bottom:6px;font-size:7px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.mini.site .bar{height:16px;background:var(--green);border-radius:4px;margin:-2px 0 8px;display:flex;align-items:center;padding-left:8px;color:#fff;font-size:7.5px;font-weight:700}
+.mini.site .blk{height:34px;background:#D3D9D4;border-radius:4px;margin-bottom:6px}
+.mini.site .bot{position:absolute;left:12px;right:12px;bottom:22px;border-top:1px solid #C2CAC4;padding-top:5px;font-size:6.5px;color:var(--muted)}
+.mini.site .bot b{color:var(--green)}
+
+/* PÁGINA 3 */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:22px}
+.col h3{font-size:16px;margin:6px 0 10px}
+.col .tagline{font-size:9.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--green)}
+.col ul{list-style:none;margin-bottom:16px;min-height:112px}
+.phone{zoom:1.18}
+.col li{position:relative;padding:3px 0 3px 15px;font-size:11.5px;color:var(--muted);line-height:1.45}
+.col li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--green)}
+.col li b{color:var(--ink);font-weight:600}
+.phone-wrap{display:flex;justify-content:center}
+.phone{width:200px;height:396px;border-radius:32px;background:#17211B;padding:8px;box-shadow:0 14px 28px -14px rgba(11,84,48,.5)}
+.screen{position:relative;width:100%;height:100%;background:#fff;border-radius:25px;overflow:hidden;font-size:8px;line-height:1.3;color:var(--ink)}
+.notch{position:absolute;top:6px;left:50%;transform:translateX(-50%);width:54px;height:12px;border-radius:8px;background:#17211B;z-index:3}
+/* instagram */
+.ig-top{padding:24px 12px 6px;font-weight:700;font-size:9.5px;display:flex;justify-content:space-between;align-items:center}
+.ig-top span:last-child{font-weight:400;color:var(--muted);letter-spacing:.2em}
+.ig-head{display:flex;align-items:center;gap:12px;padding:4px 12px}
+.ig-av{flex:none;width:50px;height:50px;border-radius:50%;background:var(--green);display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px;letter-spacing:-.04em;border:2px solid #fff;box-shadow:0 0 0 1.5px var(--green)}
+.ig-st{display:flex;flex:1;justify-content:space-between;text-align:center;font-size:6.5px;color:var(--muted)}
+.ig-st b{display:block;font-size:9.5px;color:var(--ink)}
+.ig-bio{padding:7px 12px 0}
+.ig-bio b{font-size:8.5px}
+.ig-bio .cat{color:var(--muted);font-size:7px}
+.ig-bio p{font-size:7.3px;color:var(--ink);line-height:1.4}
+.ig-bio .lk{color:var(--green);font-weight:600;font-size:7px;word-break:break-all;margin-top:2px}
+.ig-btn{display:flex;gap:5px;padding:7px 12px 0}
+.ig-btn span{flex:1;text-align:center;padding:4px 0;border-radius:5px;font-weight:700;font-size:7.5px;background:var(--grey)}
+.ig-btn span:first-child{background:var(--green);color:#fff}
+.ig-hl{display:flex;gap:7px;padding:9px 12px 0;justify-content:space-between}
+.ig-hl div{text-align:center;font-size:5.8px;color:var(--ink);width:30px}
+.ig-hl i{display:block;width:28px;height:28px;border-radius:50%;margin:0 auto 3px;border:1.5px solid var(--green);background:var(--green-lt);box-shadow:inset 0 0 0 2px #fff}
+.ig-grid{position:absolute;left:0;right:0;bottom:0;height:100px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:1.5px;border-top:1px solid var(--line)}
+.ig-grid i{display:block}
+/* site */
+.st-bar{background:var(--green);color:#fff;padding:20px 12px 7px;font-weight:700;font-size:8.5px;display:flex;justify-content:space-between;align-items:center}
+.st-bar em{font-style:normal;letter-spacing:.2em;font-weight:400}
+.st-hero{height:84px;background:linear-gradient(135deg,#CBD8CF,#B4C7BA);position:relative;display:flex;align-items:flex-end;padding:10px 12px}
+.st-hero span{position:absolute;top:7px;right:9px;font-size:6px;letter-spacing:.14em;text-transform:uppercase;color:#456252}
+.st-hero b{font-size:11.5px;line-height:1.1;color:var(--green-dk);letter-spacing:-.02em}
+.st-info{padding:9px 12px 0}
+.st-info small{display:block;font-size:5.8px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--green)}
+.st-info p{font-size:7.3px;color:var(--ink);margin-bottom:5px;line-height:1.35}
+.st-map{margin:2px 12px 0;height:60px;border-radius:6px;background:
+  linear-gradient(90deg,transparent 48%,#fff 48% 52%,transparent 52%),
+  linear-gradient(0deg,transparent 38%,#fff 38% 43%,transparent 43%),
+  #D8E3DB;position:relative;overflow:hidden}
+.st-map::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:10px;margin:-9px 0 0 -5px;background:var(--green);border-radius:50% 50% 50% 0;transform:rotate(-45deg)}
+.st-cta{padding:8px 12px 0;display:grid;gap:5px}
+.st-cta span{text-align:center;padding:6px 0;border-radius:5px;font-weight:700;font-size:7.5px;background:var(--green);color:#fff}
+.st-cta span+span{background:#fff;color:var(--green);border:1px solid var(--green)}
+.cap{text-align:center;font-size:8px;color:var(--muted);margin-top:9px}
+.note{margin-top:22px;display:flex;align-items:center;gap:12px;border-left:3px solid var(--green);padding:6px 0 6px 14px;font-size:11px;color:var(--ink);font-weight:500}
+.next{position:absolute;left:60px;right:60px;bottom:78px;background:var(--green);color:#fff;border-radius:14px;padding:22px 28px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.next .eyebrow{color:rgba(255,255,255,.7)}
+.next h3{font-size:20px;font-weight:700;margin-top:6px;max-width:520px;line-height:1.25}
+.next span.pill{flex:none;border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:8px 16px;font-size:10px;font-weight:600;letter-spacing:.06em}
+</style>
+</head>
+<body>
+
+<!-- PÁGINA 1: CAPA -->
+<section class="page cover">
+  <div class="circle c1"></div><div class="circle c2"></div><div class="circle c3"></div>
+  <div class="pad">
+    <span class="eyebrow">Proposta</span>
+    <h1>Proposta de presença digital</h1>
+    <div class="rule"></div>
+    <div class="name">Abrace Malwee CG</div>
+    <div class="meta">Campo Grande-MS · novembro de 2026</div>
+  </div>
+  <div class="foot"><span>MIMA Studio</span><span></span></div>
+</section>
+
+<!-- PÁGINA 2: ONDE A LOJA ESTÁ HOJE -->
+<section class="page">
+  <div class="pad">
+    <span class="eyebrow">Diagnóstico</span>
+    <h2>Onde a loja está hoje</h2>
+    <p class="lead">A loja já tem uma boa base: clientes satisfeitos e um catálogo online. Dois pontos deixam a loja menos visível para quem chega pela internet.</p>
+
+    <div class="sub">O que já funciona</div>
+    <div class="ok-grid">
+      <div class="ok">
+        <div class="big">4,6<small>no Google</small></div>
+        <div class="stars"><i></i><i></i><i></i><i></i><i></i></div>
+        <h3>Clientes bem atendidos</h3>
+        <p>Nota 4,6 com 172 avaliações. É um ponto forte e dá confiança a quem pesquisa a loja.</p>
+      </div>
+      <div class="ok">
+        <div class="big" style="font-size:22px;letter-spacing:-.02em;line-height:1.1">Loja online</div>
+        <h3>Catálogo no ar</h3>
+        <p>Plataforma padrão da Malwee, com catálogo, tamanhos e WhatsApp.</p>
+        <div class="url">abraceespacomalwee.lojamalwee.com.br</div>
+      </div>
+    </div>
+
+    <div class="sub">O que pode melhorar</div>
+    <div class="prob">
+      <div>
+        <span class="num">1</span>
+        <h3>O Instagram ainda está vazio</h3>
+        <p>O site da loja liga ao perfil @espacomalwee. Quem clica no ícone chega a um perfil sem foto, sem bio e sem publicações.</p>
+        <div class="evi"><b>Evidência</b>@espacomalwee: 0 posts, 7 seguidores, sem foto e sem bio.</div>
+      </div>
+      <div class="mini">
+        <div class="row"><div class="av"></div><div class="st"><div><b>0</b>posts</div><div><b>7</b>seguidores</div></div></div>
+        <div class="ln" style="width:44%"></div>
+        <div class="empty">Nenhuma publicação ainda</div>
+        <span class="tag">Hoje</span>
+      </div>
+    </div>
+    <div class="prob">
+      <div>
+        <span class="num">2</span>
+        <h3>A página da loja não mostra a loja</h3>
+        <p>O texto da página é institucional da Malwee. Endereço e contato só aparecem no rodapé. Não há nada sobre o espaço, a equipe ou as novidades que chegaram.</p>
+        <div class="evi"><b>Evidência</b>Página inicial da loja online: endereço e contato apenas no rodapé.</div>
+      </div>
+      <div class="mini site">
+        <div class="bar">Malwee</div>
+        <div class="blk"></div>
+        <div class="ln" style="width:90%"></div><div class="ln" style="width:70%"></div>
+        <div class="bot"><b>Rodapé:</b> endereço e contato</div>
+        <span class="tag">Hoje</span>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>MIMA Studio</span><span>2 / 3</span></div>
+</section>
+
+<!-- PÁGINA 3: O QUE PROPOMOS -->
+<section class="page">
+  <div class="pad">
+    <span class="eyebrow">Proposta</span>
+    <h2>O que propomos</h2>
+
+    <div class="two">
+      <div class="col">
+        <span class="tagline">A</span>
+        <h3>Instagram organizado</h3>
+        <ul>
+          <li>Foto de perfil e <b>bio com endereço e horário</b></li>
+          <li>Destaques: Novidades, Feminino, Masculino, Infantil e Como chegar</li>
+          <li><b>Link para a loja online</b></li>
+          <li>Conteúdo mostrando a loja e as peças que chegam</li>
+        </ul>
+        <div class="phone-wrap">
+          <div class="phone"><div class="screen"><div class="notch"></div>
+            <div class="ig-top"><span>espacomalwee</span><span>•••</span></div>
+            <div class="ig-head"><div class="ig-av">AM</div><div class="ig-st"><div><b>–</b>posts</div><div><b>–</b>seguidores</div><div><b>–</b>seguindo</div></div></div>
+            <div class="ig-bio"><b>Abrace Malwee CG</b><div class="cat">Loja de roupas</div>
+              <p>Loja autorizada Malwee<br>R. Enoch Vieira de Almeida, 54, Campo Grande-MS<br>Seg a sex 8h-18h · Sáb 8h-12h</p>
+              <div class="lk">abraceespacomalwee.lojamalwee.com.br</div></div>
+            <div class="ig-btn"><span>Seguir</span><span>Mensagem</span></div>
+            <div class="ig-hl"><div><i></i>Novidades</div><div><i></i>Feminino</div><div><i></i>Masculino</div><div><i></i>Infantil</div><div><i></i>Como chegar</div></div>
+            <div class="ig-grid">
+              <i style="background:#C9D8CD"></i><i style="background:#E4EEE7"></i><i style="background:#9DB8A6"></i>
+              <i style="background:#DDE6DF"></i><i style="background:#B7CCBD"></i><i style="background:#EDF2EE"></i>
+            </div>
+          </div></div>
+        </div>
+        <div class="cap">Ilustração. As fotos reais virão da loja.</div>
+      </div>
+
+      <div class="col">
+        <span class="tagline">B</span>
+        <h3>Página própria da loja</h3>
+        <ul>
+          <li><b>O espaço da loja</b> e a equipe</li>
+          <li>Endereço com <b>mapa</b> e horário</li>
+          <li>WhatsApp e <b>botão direto para o catálogo</b> da Malwee</li>
+          <li>Complementa a loja online, não substitui</li>
+        </ul>
+        <div class="phone-wrap">
+          <div class="phone"><div class="screen"><div class="notch"></div>
+            <div class="st-bar"><span>Abrace Malwee CG</span><em>≡</em></div>
+            <div class="st-hero"><span>Foto da loja</span><b>Abrace Malwee CG<br>Campo Grande-MS</b></div>
+            <div class="st-info">
+              <small>Endereço</small><p>R. Enoch Vieira de Almeida, 54</p>
+              <small>Horário</small><p>Seg a sex 8h-18h · Sáb 8h-12h</p>
+            </div>
+            <div class="st-map"></div>
+            <div class="st-cta"><span>Falar no WhatsApp</span><span>Ver catálogo Malwee</span></div>
+          </div></div>
+        </div>
+        <div class="cap">Ilustração. O conteúdo final será validado com a loja.</div>
+      </div>
+    </div>
+
+    <div class="note">Tudo respeitando a identidade da marca Malwee.</div>
+  </div>
+
+  <div class="next">
+    <div>
+      <span class="eyebrow">Próximo passo</span>
+      <h3>Apresentar uma prévia do perfil e da página, sem compromisso.</h3>
+    </div>
+  </div>
+  <div class="foot"><span>MIMA Studio</span><span>3 / 3</span></div>
+</section>
+
+</body>
+</html>

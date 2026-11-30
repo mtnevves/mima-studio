@@ -1,0 +1,74 @@
+[
+ {
+  "id": "1-seg-usado",
+  "modelo": "e_dica",
+  "rotulo": "Dica",
+  "foto": "tom/iphone-preto.jpg",
+  "titulo": "Vai comprar\niPhone usado?",
+  "apoio": "Confira antes de pagar.",
+  "itens": [
+   "Conta do antigo dono removida",
+   "IMEI consultado na Anatel",
+   "Histórico de peças conferido"
+  ]
+ },
+ {
+  "id": "2-seg-cyber",
+  "modelo": "e_oferta",
+  "rotulo": "Oferta",
+  "foto": "marca-17pro-laranja.jpg",
+  "titulo": "Cyber\nMonday",
+  "apoio": "iPhone [modelo, memória, cor]",
+  "preco": "R$ [preço]",
+  "validade": "De R$ [antigo] · só até [data]",
+  "acao": "Chame no WhatsApp"
+ },
+ {
+  "id": "3-qua-como-comprar",
+  "modelo": "e_passos",
+  "rotulo": "Como comprar",
+  "foto": "tom/iphone-airpods-preto.jpg",
+  "titulo": "Seu próximo\niPhone começa\nnuma conversa.",
+  "itens": [
+   "Chame no WhatsApp",
+   "Conte o que você procura",
+   "Escolha o seu aparelho"
+  ]
+ },
+ {
+  "id": "4-qua-comparacao",
+  "modelo": "e_duelo",
+  "rotulo": "Comparação",
+  "foto": "claro-pro-branco.jpg",
+  "itens": [
+   [
+    "18 Pro",
+    "6,3″",
+    "Até 34 h"
+   ],
+   [
+    "18 Pro Max",
+    "6,9″",
+    "Até 43 h"
+   ]
+  ],
+  "apoio": "O chip é o mesmo nos dois: A20 Pro."
+ },
+ {
+  "id": "5-sex-indique",
+  "modelo": "e_par",
+  "rotulo": "Indique e ganhe",
+  "foto": "tom/airpods-preto.jpg",
+  "titulo": "Indicou,\ncomprou,\nganhou.",
+  "apoio": "[Prêmio e regra da indicação]",
+  "acao": "Marque quem precisa"
+ },
+ {
+  "id": "6-sex-primeiro",
+  "modelo": "e_historia",
+  "rotulo": "Nossa história",
+  "foto": "11216318.jpg",
+  "titulo": "Toda\nhistória\ntem um\nprimeiro.",
+  "apoio": "O nosso foi um\niPhone XR branco."
+ }
+]

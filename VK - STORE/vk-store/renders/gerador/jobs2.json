@@ -1,0 +1,10 @@
+{
+"burg-back":"model=phone&color=%236B1E2E&rx=0.2&ry=-0.6&rz=0.18&dist=3.5&w=1200&h=1400",
+"burg-front":"model=phone&color=%236B1E2E&front=1&screen=brand&rx=0.12&ry=0.45&rz=-0.1&dist=3.5&w=1200&h=1400",
+"black-back":"model=phone&color=%232B2B2E&rx=0.2&ry=-0.6&rz=0.18&dist=3.5&w=1200&h=1400",
+"glacial-back":"model=phone&color=%23AFC0CE&rx=0.15&ry=0.55&rz=-0.15&dist=3.5&w=1200&h=1400",
+"glacial-front":"model=phone&color=%23AFC0CE&front=1&screen=brand&rx=0.1&ry=-0.4&rz=0.1&dist=3.5&w=1200&h=1400",
+"black-battery":"model=phone&color=%232B2B2E&front=1&screen=battery&rx=0.1&ry=-0.35&rz=0.12&dist=3.4&w=1200&h=1400",
+"laptop":"model=laptop&color=%23CDD0D4&rx=0.42&ry=-0.55&rz=0&dist=6.2&w=1400&h=1100",
+"case":"model=case&rx=0.35&ry=-0.5&rz=0.1&dist=2.6&w=1000&h=1000"
+}

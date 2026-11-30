@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Lorenccini e Loren – Vitrine online com estoque</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+:root{--coral:#E46A6E;--coral2:#F3B7B4;--blush:#FBEDEA;--ink:#1B1718;--muted:#6E6466;--line:#EADFDC;--paper:#FFFBFA;--ok:#3E8E63;--warn:#C9822B}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;background:var(--paper)}
+.page:last-child{page-break-after:auto}
+.pad{padding:18mm 17mm 0}
+.serif{font-family:"DM Serif Display",serif;font-weight:400}
+.eyebrow{font-size:7.5pt;letter-spacing:.22em;text-transform:uppercase;color:var(--coral);font-weight:700}
+h2{font-family:"DM Serif Display",serif;font-weight:400;font-size:27pt;line-height:1.05;margin:3mm 0 3mm;letter-spacing:-.2px}
+.lead{font-size:10.5pt;line-height:1.55;color:var(--muted);max-width:150mm}
+.foot{position:absolute;left:17mm;right:17mm;bottom:9mm;display:flex;justify-content:space-between;font-size:7pt;letter-spacing:.18em;text-transform:uppercase;color:#B3A6A8;border-top:.3mm solid var(--line);padding-top:3mm}
+
+/* CAPA */
+.cover{background:var(--coral);color:#fff}
+.cover .mosaic{position:absolute;right:0;top:0;width:96mm;height:100%;display:grid;grid-template-rows:1fr 1fr 1fr;gap:2.5mm;padding:0}
+.cover .mosaic div{background-size:cover;background-position:center}
+.cover .txt{position:absolute;left:17mm;bottom:30mm;width:92mm}
+.cover .logos{position:absolute;left:17mm;top:20mm;display:flex;gap:4mm;align-items:center}
+.lg{width:15mm;height:15mm;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.lg.l1{background:#fff}
+.lg.l1 i{display:block;width:6.5mm;height:6.5mm;border:1.6mm solid var(--coral);border-top:0;border-right:0;position:relative}
+.lg.l1 i:after{content:"";position:absolute;right:-1.6mm;top:-1.6mm;width:2.6mm;height:2.6mm;border:1.1mm solid var(--coral)}
+.lg.l2{background:#fff;color:var(--ink);font-family:"DM Serif Display",serif;font-size:7.5pt;letter-spacing:.06em;border:.4mm solid #fff}
+.lg.l2 span{border:.3mm solid var(--ink);padding:.6mm 1.2mm}
+.cover .eyebrow{color:#FFE3E1}
+.cover h1{font-family:"DM Serif Display",serif;font-weight:400;font-size:40pt;line-height:1.02;margin:4mm 0 5mm}
+.cover h1 em{font-style:italic;color:#FFE3E1}
+.cover p{font-size:10.5pt;line-height:1.55;color:#FFF1EF}
+.cover .meta{margin-top:10mm;font-size:8.5pt;letter-spacing:.06em;color:#FFE3E1;border-top:.3mm solid rgba(255,255,255,.45);padding-top:4mm;line-height:1.7}
+.cover .meta b{color:#fff;font-weight:600}
+
+/* HOJE */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin-top:7mm}
+.stat{background:#fff;border:.3mm solid var(--line);border-radius:3mm;padding:4.5mm 4mm}
+.stat b{display:block;font-family:"DM Serif Display",serif;font-weight:400;font-size:21pt;line-height:1;color:var(--coral)}
+.stat span{display:block;font-size:8pt;color:var(--muted);margin-top:2mm;line-height:1.35}
+.sub{font-size:8pt;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--ink);margin:9mm 0 4mm;display:flex;align-items:center;gap:3mm}
+.sub:after{content:"";flex:1;height:.3mm;background:var(--line)}
+.prob{display:grid;grid-template-columns:9mm 1fr 54mm;gap:5mm;align-items:center;background:#fff;border:.3mm solid var(--line);border-radius:3mm;padding:6mm 5mm;margin-bottom:4.5mm}
+.prob .n{width:9mm;height:9mm;border-radius:50%;background:var(--blush);color:var(--coral);font-weight:700;font-size:10pt;display:flex;align-items:center;justify-content:center;align-self:start}
+.prob h3{font-size:11.5pt;font-weight:700;margin-bottom:1.5mm}
+.prob p{font-size:9pt;line-height:1.5;color:var(--muted)}
+.prob .ev{margin-top:2mm;font-size:7.6pt;color:#9A8E90}
+.prob .ev b{color:var(--coral);letter-spacing:.12em;font-size:6.8pt;margin-right:1.5mm}
+.vis{height:34mm;border-radius:2mm;background:var(--blush);padding:3mm;font-size:6.4pt;color:var(--muted);position:relative;overflow:hidden}
+.chip{display:inline-block;background:#fff;border:.25mm solid var(--line);border-radius:5mm;padding:.8mm 2.2mm;margin:0 .8mm 1.2mm 0;font-size:6.2pt;color:var(--ink)}
+.bub{background:#fff;border-radius:2mm;padding:1.6mm 2.2mm;margin-bottom:1.4mm;width:max-content;max-width:100%;font-size:6.6pt;color:var(--ink)}
+.bub.r{margin-left:auto;background:#DCF3E4}
+.mini-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1mm}
+.mini-grid div{aspect-ratio:1;background-size:cover;background-position:center;border-radius:.6mm}
+
+/* PROPOSTA */
+.split{display:grid;grid-template-columns:72mm 1fr;gap:9mm;margin-top:6mm;align-items:start}
+.phone{width:72mm;height:156mm;background:#151213;border-radius:9mm;padding:2.2mm;box-shadow:0 3mm 8mm rgba(80,30,30,.15)}
+.scr{width:100%;height:100%;background:#fff;border-radius:7mm;overflow:hidden;position:relative}
+.notch{position:absolute;top:2mm;left:50%;transform:translateX(-50%);width:16mm;height:3.6mm;background:#151213;border-radius:2mm;z-index:2}
+.sh{padding:8mm 3.5mm 2.5mm;display:flex;justify-content:space-between;align-items:center;border-bottom:.25mm solid var(--line)}
+.sh .brand{font-family:"DM Serif Display",serif;font-size:10pt}
+.sh .bag{width:4.5mm;height:4.5mm;border:.4mm solid var(--ink);border-radius:.8mm}
+.tabs{display:flex;gap:1.2mm;padding:2.4mm 3.5mm 1mm;overflow:hidden}
+.tab{font-size:5.6pt;padding:1mm 2.2mm;border-radius:3mm;border:.25mm solid var(--line);white-space:nowrap;color:var(--muted)}
+.tab.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.sizes{display:flex;gap:1mm;padding:1mm 3.5mm 2mm;align-items:center;font-size:5.4pt;color:var(--muted)}
+.sizes i{font-style:normal;width:4.6mm;height:4.6mm;border:.25mm solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.sizes i.on{background:var(--coral);border-color:var(--coral);color:#fff}
+.prods{display:grid;grid-template-columns:1fr 1fr;gap:2.2mm;padding:0 3.5mm}
+.pc .img{aspect-ratio:4/5;border-radius:1.6mm;background-size:cover;background-position:center;position:relative}
+.badge{position:absolute;left:1.2mm;top:1.2mm;background:#fff;font-size:4.8pt;font-weight:700;padding:.6mm 1.4mm;border-radius:2mm;color:var(--ok)}
+.badge.w{color:var(--warn)}
+.pc .nm{font-size:6pt;font-weight:600;margin-top:1.2mm;line-height:1.25}
+.pc .sz{font-size:5.2pt;color:var(--muted);margin-top:.4mm}
+.pc .sz s{color:#C9BEC0}
+.pc .bt{margin-top:1.2mm;display:flex;gap:1mm}
+.pc .bt span{flex:1;text-align:center;font-size:5pt;font-weight:600;padding:1mm 0;border-radius:1mm}
+.b1{background:var(--ink);color:#fff}.b2{border:.25mm solid var(--ink);color:var(--ink)}
+.feat h3{font-family:"DM Serif Display",serif;font-weight:400;font-size:17pt;line-height:1.1;margin-bottom:2mm}
+.feat > p{font-size:9.6pt;line-height:1.55;color:var(--muted);margin-bottom:5mm}
+.fl{display:grid;gap:3mm}
+.fi{display:grid;grid-template-columns:8mm 1fr;gap:3.5mm;align-items:start;background:#fff;border:.3mm solid var(--line);border-radius:2.5mm;padding:3.6mm}
+.ic{width:8mm;height:8mm;border-radius:2mm;background:var(--blush);display:flex;align-items:center;justify-content:center}
+.ic svg{width:4.6mm;height:4.6mm;stroke:var(--coral);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fi b{display:block;font-size:9.6pt;margin-bottom:.8mm}
+.fi span{font-size:8.4pt;line-height:1.45;color:var(--muted)}
+
+/* PAINEL */
+.panel{margin-top:6mm;background:#fff;border:.3mm solid var(--line);border-radius:3.5mm;overflow:hidden;box-shadow:0 3mm 8mm rgba(80,30,30,.08)}
+.ptop{display:flex;align-items:center;gap:1.4mm;padding:2.6mm 4mm;background:#F6EFED;border-bottom:.3mm solid var(--line)}
+.ptop i{width:2.2mm;height:2.2mm;border-radius:50%;background:#E3D5D2}
+.ptop span{margin-left:3mm;font-size:6.6pt;color:var(--muted)}
+.pbody{display:grid;grid-template-columns:36mm 1fr;min-height:76mm}
+.side{background:var(--ink);color:#fff;padding:4.5mm 4mm;font-size:7pt}
+.side .t{font-family:"DM Serif Display",serif;font-size:11pt;margin-bottom:5mm}
+.side div{padding:1.8mm 2.2mm;border-radius:1.4mm;margin-bottom:1mm;color:#CFC5C6}
+.side div.on{background:rgba(255,255,255,.12);color:#fff}
+.main{padding:4.5mm 5mm}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5mm;margin-bottom:4mm}
+.kpi{border:.3mm solid var(--line);border-radius:2mm;padding:2.6mm 3mm}
+.kpi small{display:block;font-size:6pt;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.kpi b{font-size:8.6pt}
+table{width:100%;border-collapse:collapse;font-size:7pt}
+th{text-align:left;font-size:5.8pt;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;padding:0 1.5mm 1.8mm;border-bottom:.3mm solid var(--line)}
+td{padding:2mm 1.5mm;border-bottom:.3mm solid #F3ECEA;vertical-align:middle}
+td .th{width:7mm;height:8.5mm;border-radius:.8mm;background-size:cover;background-position:center;display:inline-block;vertical-align:middle;margin-right:2mm}
+td.q{text-align:center;font-weight:600;width:9mm}
+th.c{text-align:center}
+.q0{color:#C9BEC0}.q1{color:var(--warn)}
+.act{font-size:6pt;font-weight:700;padding:1mm 2mm;border-radius:1mm;background:var(--coral);color:#fff;white-space:nowrap}
+.tag{font-size:5.6pt;font-weight:700;padding:.6mm 1.6mm;border-radius:2mm}
+.tg-o{background:#E5F3EA;color:var(--ok)}.tg-w{background:#FBEFDD;color:var(--warn)}.tg-r{background:var(--blush);color:var(--coral)}
+
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin-top:7mm}
+.st{position:relative;background:#fff;border:.3mm solid var(--line);border-radius:3mm;padding:4.5mm 4mm 4mm}
+.st .k{font-family:"DM Serif Display",serif;font-size:20pt;color:var(--coral2);line-height:1}
+.st b{display:block;font-size:9.4pt;margin:2mm 0 1mm}
+.st span{font-size:8pt;line-height:1.45;color:var(--muted)}
+.st:not(:last-child):after{content:"";position:absolute;right:-2.6mm;top:50%;width:2.2mm;height:2.2mm;border-top:.5mm solid var(--coral);border-right:.5mm solid var(--coral);transform:translateY(-50%) rotate(45deg);z-index:2;background:transparent}
+
+/* FINAL */
+.gains{display:grid;grid-template-columns:1fr 1fr;gap:3.5mm;margin-top:6mm}
+.gain{background:#fff;border:.3mm solid var(--line);border-radius:3mm;padding:5mm;display:grid;grid-template-columns:9mm 1fr;gap:4mm}
+.gain b{display:block;font-size:10.4pt;margin-bottom:1mm}
+.gain span{font-size:8.8pt;line-height:1.5;color:var(--muted)}
+.strip{display:grid;grid-template-columns:repeat(6,1fr);gap:2mm;margin-top:8mm;height:36mm}
+.strip div{background-size:cover;background-position:center;border-radius:2mm}
+.next{margin-top:8mm;background:var(--ink);color:#fff;border-radius:4mm;padding:8mm 9mm;display:grid;grid-template-columns:1fr auto;gap:8mm;align-items:center}
+.next .eyebrow{color:var(--coral2)}
+.next h3{font-family:"DM Serif Display",serif;font-weight:400;font-size:19pt;line-height:1.15;margin-top:2mm}
+.next p{font-size:9pt;color:#CFC5C6;margin-top:2mm;line-height:1.5}
+.next .pill{background:var(--coral);color:#fff;font-weight:700;font-size:9pt;padding:3.5mm 6mm;border-radius:10mm;white-space:nowrap}
+.note{margin-top:5mm;font-size:7.6pt;color:#A3979A;line-height:1.5}
+</style>
+</head>
+<body>
+
+<!-- 1. CAPA -->
+<section class="page cover">
+  <div class="mosaic">
+    <div style="background-image:url(fotos/blusas-cetim.jpg)"></div>
+    <div style="background-image:url(fotos/body-renda.jpg)"></div>
+    <div style="background-image:url(fotos/saias.jpg)"></div>
+  </div>
+  <div class="logos">
+    <div class="lg l1"><i></i></div>
+    <div class="lg l2"><span>LOREN</span></div>
+  </div>
+  <div class="txt">
+    <div class="eyebrow">Proposta</div>
+    <h1>Uma vitrine online <em>com o estoque</em> das duas lojas</h1>
+    <p>Para a cliente ver o que tem disponível, em qual tamanho, e reservar antes de chamar no WhatsApp. Para a loja, um painel simples para dar baixa em cada venda.</p>
+    <div class="meta"><b>Lorenccini Moda · Loren Fashion Brand</b><br>Campo Grande – MS · Novembro de 2026</div>
+  </div>
+</section>
+
+<!-- 2. HOJE -->
+<section class="page">
+  <div class="pad">
+    <div class="eyebrow">Diagnóstico</div>
+    <h2>Onde as lojas estão hoje</h2>
+    <p class="lead">As duas marcas já têm o mais difícil: público engajado, conteúdo frequente e clientes satisfeitas. O que falta é um lugar onde as peças fiquem organizadas e visíveis.</p>
+
+    <div class="stats">
+      <div class="stat"><b>5.591</b><span>seguidores na<br>@lorenccinimoda</span></div>
+      <div class="stat"><b>7.221</b><span>seguidores na<br>@lorenfashionbrand</span></div>
+      <div class="stat"><b>5,0</b><span>no Google, com<br>18 avaliações</span></div>
+      <div class="stat"><b>Brasil</b><span>as duas lojas enviam<br>para todo o país</span></div>
+    </div>
+
+    <div class="sub">O que pode melhorar</div>
+
+    <div class="prob">
+      <div class="n">1</div>
+      <div>
+        <h3>Não existe um lugar com as peças disponíveis</h3>
+        <p>O link da bio leva a uma página com os dois perfis, dois WhatsApp e o endereço. Para saber se uma peça ainda tem, e em qual tamanho, a cliente precisa perguntar.</p>
+        <div class="ev"><b>EVIDÊNCIA</b>linkme.bio/lorenccini: sem catálogo, só links</div>
+      </div>
+      <div class="vis">
+        <div class="bub">Oi! Ainda tem a blusa de cetim azul?</div>
+        <div class="bub">Tem no M?</div>
+        <div class="bub r">Vou verificar e já te falo!</div>
+      </div>
+    </div>
+
+    <div class="prob">
+      <div class="n">2</div>
+      <div>
+        <h3>As peças ficam perdidas no feed</h3>
+        <p>São mais de 2.000 publicações somando os dois perfis. Preço e tamanho aparecem dentro do post, e uma peça lançada há semanas some no meio das novas.</p>
+        <div class="ev"><b>EVIDÊNCIA</b>1.166 + 853 posts · ex.: "Calça Alfaiataria, R$ 99,99, do P ao G"</div>
+      </div>
+      <div class="vis" style="padding:2.4mm">
+        <div class="mini-grid">
+          <div style="background-image:url(fotos/calca-alfaiataria.jpg)"></div><div style="background-image:url(fotos/blusas-textura.jpg)"></div><div style="background-image:url(fotos/macacao-poa.jpg)"></div><div style="background-image:url(fotos/saias.jpg)"></div>
+          <div style="background-image:url(fotos/body-renda.jpg)"></div><div style="background-image:url(fotos/blusas-cetim.jpg)"></div><div style="background-image:url(fotos/blusas-textura.jpg)"></div><div style="background-image:url(fotos/calca-alfaiataria.jpg)"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="prob">
+      <div class="n">3</div>
+      <div>
+        <h3>Informações diferentes em cada canal</h3>
+        <p>Há três números de WhatsApp entre a bio, o Google e o linkme. O Google mistura os nomes das duas lojas e mostra um horário de sábado diferente do Instagram.</p>
+        <div class="ev"><b>EVIDÊNCIA</b>Sábado: 9h–12h30 no Google · 9h–13h no Instagram</div>
+      </div>
+      <div class="vis">
+        <span class="chip">(67) 98448-7773</span><span class="chip">(67) 98200-9968</span><span class="chip">(67) 99166-2689</span>
+        <div style="margin-top:1.6mm"><span class="chip">Sáb 9h–12h30</span><span class="chip">Sáb 9h–13h</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Lorenccini · Loren Fashion Brand</span><span>2 / 4</span></div>
+</section>
+
+<!-- 3. PROPOSTA: VITRINE -->
+<section class="page">
+  <div class="pad">
+    <div class="eyebrow">A proposta · parte 1</div>
+    <h2>A vitrine online</h2>
+    <p class="lead">Um site com as peças das duas lojas, organizado por categoria e tamanho, mostrando só o que tem em estoque.</p>
+
+    <div class="split">
+      <div class="phone"><div class="scr">
+        <div class="notch"></div>
+        <div class="sh"><span class="brand">Lorenccini</span><span class="bag"></span></div>
+        <div class="tabs"><span class="tab on">Novidades</span><span class="tab">Blusas</span><span class="tab">Calças</span><span class="tab">Saias</span><span class="tab">Loren</span></div>
+        <div class="sizes">Tamanho <i>P</i><i class="on">M</i><i>G</i><i>GG</i></div>
+        <div class="prods">
+          <div class="pc"><div class="img" style="background-image:url(fotos/blusas-cetim.jpg)"><span class="badge">Disponível</span></div><div class="nm">Blusa Drapeada de Cetim</div><div class="sz">P · M · G · 6 cores</div><div class="bt"><span class="b1">Reservar</span><span class="b2">WhatsApp</span></div></div>
+          <div class="pc"><div class="img" style="background-image:url(fotos/calca-alfaiataria.jpg)"><span class="badge w">Últimas unid.</span></div><div class="nm">Calça Alfaiataria</div><div class="sz">P · <s>M</s> · G</div><div class="bt"><span class="b1">Reservar</span><span class="b2">WhatsApp</span></div></div>
+          <div class="pc"><div class="img" style="background-image:url(fotos/body-renda.jpg)"><span class="badge">Disponível</span></div><div class="nm">Blusa de Renda</div><div class="sz">P · M · G</div></div>
+          <div class="pc"><div class="img" style="background-image:url(fotos/saias.jpg)"><span class="badge">Disponível</span></div><div class="nm">Saia em Camadas</div><div class="sz">Único</div></div>
+          <div class="pc"><div class="img" style="background-image:url(fotos/blusas-textura.jpg)"><span class="badge">Disponível</span></div><div class="nm">Blusa Texturizada</div><div class="sz">P · M · G · 5 cores</div></div>
+          <div class="pc"><div class="img" style="background-image:url(fotos/macacao-poa.jpg)"><span class="badge w">Últimas unid.</span></div><div class="nm">Macacão Poá</div><div class="sz">P · M</div></div>
+        </div>
+      </div></div>
+
+      <div class="feat">
+        <h3>A cliente vê, escolhe o tamanho e reserva</h3>
+        <p>Tudo pelo celular, a partir do link da bio. A venda é fechada pelo WhatsApp da loja, já com a peça e o tamanho escolhidos.</p>
+        <div class="fl">
+          <div class="fi"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></div><div><b>Peças por categoria e tamanho</b><span>Blusas, calças, saias, vestidos… com filtro de tamanho. Só aparece o que tem.</span></div></div>
+          <div class="fi"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h12"/></svg></div><div><b>As duas lojas no mesmo lugar</b><span>Lorenccini e Loren Fashion Brand, cada uma com a sua vitrine, um único link para a bio.</span></div></div>
+          <div class="fi"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>Reserva com prazo</b><span>A cliente reserva e a peça fica separada pelo tempo que a loja definir.</span></div></div>
+          <div class="fi"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-5A8 8 0 1 1 21 12z"/></svg></div><div><b>WhatsApp com a peça certa</b><span>A mensagem chega pronta: nome da peça, cor e tamanho. Menos idas e vindas.</span></div></div>
+          <div class="fi"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><b>Para quem é de fora</b><span>Como as lojas enviam para todo o Brasil, a vitrine mostra o que está disponível para qualquer cidade.</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Ilustração · fotos das peças retiradas do Instagram da loja</span><span>3 / 4</span></div>
+</section>
+
+<!-- 4. PROPOSTA: ESTOQUE + PRÓXIMO PASSO -->
+<section class="page">
+  <div class="pad">
+    <div class="eyebrow">A proposta · parte 2</div>
+    <h2>O painel de estoque</h2>
+    <p class="lead">Uma tela só para a equipe: cadastrar as peças, ver o que tem por tamanho e dar baixa em cada venda, seja na loja ou pelo WhatsApp. A vitrine se atualiza sozinha.</p>
+
+    <div class="panel">
+      <div class="ptop"><i></i><i></i><i></i><span>Painel · Estoque</span></div>
+      <div class="pbody">
+        <div class="side">
+          <div class="t">Lorenccini</div>
+          <div class="on">Estoque</div><div>Reservas</div><div>Vendas</div><div>Cadastrar peça</div>
+        </div>
+        <div class="main">
+          <div class="kpis">
+            <div class="kpi"><small>Reservas abertas</small><b>Separadas no provador</b></div>
+            <div class="kpi"><small>Últimas unidades</small><b>Avisos por tamanho</b></div>
+            <div class="kpi"><small>Vendas do dia</small><b>Loja + WhatsApp</b></div>
+          </div>
+          <table>
+            <tr><th>Peça</th><th class="c">P</th><th class="c">M</th><th class="c">G</th><th>Situação</th><th></th></tr>
+            <tr><td><span class="th" style="background-image:url(fotos/blusas-cetim.jpg)"></span>Blusa Drapeada de Cetim</td><td class="q">4</td><td class="q">6</td><td class="q">3</td><td><span class="tag tg-o">Disponível</span></td><td><span class="act">Dar baixa</span></td></tr>
+            <tr><td><span class="th" style="background-image:url(fotos/calca-alfaiataria.jpg)"></span>Calça Alfaiataria</td><td class="q">2</td><td class="q q0">0</td><td class="q q1">1</td><td><span class="tag tg-w">Últimas unid.</span></td><td><span class="act">Dar baixa</span></td></tr>
+            <tr><td><span class="th" style="background-image:url(fotos/body-renda.jpg)"></span>Blusa de Renda</td><td class="q">2</td><td class="q">3</td><td class="q">2</td><td><span class="tag tg-r">1 reserva</span></td><td><span class="act">Dar baixa</span></td></tr>
+            <tr><td><span class="th" style="background-image:url(fotos/macacao-poa.jpg)"></span>Macacão Poá</td><td class="q">1</td><td class="q">2</td><td class="q">2</td><td><span class="tag tg-o">Disponível</span></td><td><span class="act">Dar baixa</span></td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow">
+      <div class="st"><div class="k">01</div><b>Cadastra</b><span>Foto, nome, preço e quantidade por tamanho, pelo celular.</span></div>
+      <div class="st"><div class="k">02</div><b>Aparece</b><span>A peça entra na vitrine na hora, na categoria certa.</span></div>
+      <div class="st"><div class="k">03</div><b>Reserva ou vende</b><span>A cliente reserva pelo site ou compra na loja.</span></div>
+      <div class="st"><div class="k">04</div><b>Dá baixa</b><span>Um toque desconta do estoque e a vitrine se ajusta.</span></div>
+    </div>
+
+    <div class="next">
+      <div>
+        <div class="eyebrow">Próximo passo</div>
+        <h3>Uma demonstração com as peças reais das duas lojas</h3>
+        <p>Montamos uma prévia da vitrine e do painel para vocês testarem, sem compromisso.</p>
+      </div>
+      <span class="pill">Vamos conversar</span>
+    </div>
+    <p class="note">As telas desta proposta são ilustrações. Os números do painel são apenas exemplo de layout, não refletem o estoque real da loja.</p>
+  </div>
+  <div class="foot"><span>MIMA Studio</span><span>4 / 4</span></div>
+</section>
+
+</body>
+</html>

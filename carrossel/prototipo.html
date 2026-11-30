@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>MIMA — Protótipo e o que mexer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#111315;--card:#1b1e21;--ink:#f4f4f0;--mut:#a9adb1;--lime:#b7f34a;--line:#2c3034}
+  @media (prefers-color-scheme: light){:root{--bg:#f4f4f0;--card:#fff;--ink:#111315;--mut:#555a5f;--line:#dcdcd4}}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.5;padding:0 16px 80px}
+  main{max-width:1100px;margin:0 auto}
+  header{padding:48px 0 24px}
+  h1{font-size:clamp(28px,5vw,44px);letter-spacing:-.03em;line-height:1.1}
+  header p{color:var(--mut);margin-top:12px;max-width:62ch}
+  .tag{display:inline-block;background:var(--lime);color:#111315;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:99px;margin-bottom:14px}
+  .global{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:24px 0 40px}
+  .global h2{font-size:18px;margin-bottom:10px}
+  .global ul{padding-left:20px;color:var(--mut)} .global li{margin:6px 0} .global b{color:var(--ink)}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:20px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;margin-bottom:24px}
+  .row h3{grid-column:1/-1;font-size:18px}
+  .row h3 span{color:var(--lime);margin-right:8px}
+  figure{position:relative;aspect-ratio:1080/1350;border-radius:12px;overflow:hidden;background:#000}
+  figure img,figure iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  figure iframe{width:1080px;height:1350px;transform-origin:0 0}
+  figcaption{position:absolute;right:10px;bottom:10px;z-index:2;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:rgba(17,19,21,.85);color:#f4f4f0;padding:4px 10px;border-radius:99px}
+  .new figcaption{background:var(--lime);color:#111315}
+  .notes{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:8px 20px}
+  .notes div{font-size:14px;color:var(--mut);padding-left:16px;position:relative}
+  .notes div::before{content:"→";position:absolute;left:0;color:var(--lime)}
+  .notes b{color:var(--ink)}
+  @media(max-width:700px){.row{grid-template-columns:1fr}.notes{grid-template-columns:1fr}}
+  .todo{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+  .todo h2{margin-bottom:10px}.todo ol{padding-left:22px;color:var(--mut)}.todo li{margin:8px 0}.todo b{color:var(--ink)}
+  code{background:rgba(128,128,128,.2);padding:1px 6px;border-radius:6px;font-size:.9em}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <span class="tag">Protótipo</span>
+  <h1>Carrossel “5 sinais de redesign” — o que muda</h1>
+  <p>À esquerda, o slide atual. À direita, o novo, ao vivo (vem de <code>index.html</code>). Os quadros listrados são as áreas das fotos reais.</p>
+</header>
+
+<div class="global">
+  <h2>Mudanças que valem para todos os slides</h2>
+  <ul>
+    <li><b>Foto real no lugar do ícone:</b> os círculos com ícone viraram um quadro grande de foto (888 px de largura). O ícone e o balão cinza foram removidos: a imagem usa o mesmo fundo liso do slide.</li>
+    <li><b>Número não encosta mais no logo:</b> antes ficava a ~30 px da assinatura; agora tem respiro.</li>
+    <li><b>Contador “1/5” trocado por barra de progresso:</b> mais legível e já passa a ideia de deslizar.</li>
+    <li><b>Texto de apoio maior e mais contrastado:</b> 42 px (antes ~36 px), cinza mais claro no fundo escuro.</li>
+    <li><b>Espaço vazio embaixo aproveitado:</b> o conteúdo agora preenche até a margem inferior.</li>
+  </ul>
+</div>
+
+<div id="rows"></div>
+
+<div class="todo">
+  <h2>O que você precisa fazer</h2>
+  <ol>
+    <li>As imagens dos quadros são <b>mockups de exemplo</b> (marca fictícia “Café Brasa”), geradas por <code>mockups.html</code>. Para usar prints reais, salve-os em <code>carrossel/fotos/</code> como <code>slide_01.jpg</code> … <code>slide_07.jpg</code> (jpg, jpeg ou webp têm prioridade sobre o png de exemplo).</li>
+    <li>Se usar prints de perfis de terceiros, <b>esconder nome/@</b> de quem não autorizou.</li>
+    <li>Rodar <code>./exportar.sh</code> — gera os PNGs 1080×1350 em <code>carrossel/export/</code>, prontos para o Instagram.</li>
+  </ol>
+</div>
+</main>
+
+<script>
+const ROWS = [
+  ["Capa", 1, ["<b>Título em 3 linhas</b> sem apertar a pergunta", "<b>Foto grande</b> (antes × depois) no lugar do triângulo solto", "Pergunta mais perto do título, sem “Deslize →”", "Logo alinhado à mesma margem do texto"]],
+  ["Sinal 1 — Foto ilegível", 2, ["Número abaixo do logo com respiro", "<b>Foto:</b> print do perfil com avatar minúsculo", "Barra de progresso 1/5"]],
+  ["Sinal 2 — Bio confusa", 3, ["Número à direita mantido (alternância claro/escuro)", "<b>Foto:</b> print de bio longa e confusa", "Subtítulo mais claro e maior", "Barra de progresso 2/5"]],
+  ["Sinal 3 — Feed sem padrão", 4, ["<b>Foto:</b> grid do feed com estilos misturados", "Imagem ocupa o espaço vazio, sem moldura", "Barra de progresso 3/5"]],
+  ["Sinal 4 — Link perdido", 5, ["<b>Foto:</b> link da bio confuso", "Subtítulo com melhor contraste", "Barra de progresso 4/5"]],
+  ["Sinal 5 — Visual antigo", 6, ["<b>Foto:</b> perfil datado × atual", "Fecha a sequência de 5 com barra completa", "Imagem com fundo igual ao do slide"]],
+  ["Fecho — CTA", 7, ["<b>Foto real</b> da equipe ou de um projeto entregue (prova social)", "Botão “Chame a MIMA” e @ removidos (já aparecem no perfil do post)", "Imagem maior, direto sobre o verde", "“Salve este post” com ícone de salvar"]]
+];
+const wrap = document.getElementById("rows");
+ROWS.forEach(([t,n,notes])=>{
+  wrap.insertAdjacentHTML("beforeend", `<section class="row"><h3><span>${n}.</span>${t}</h3>
+    <figure><figcaption>Atual</figcaption><img src="../Foto/slide_0${n}.png" alt=""></figure>
+    <figure class="new"><figcaption>Novo</figcaption><iframe src="index.html?slide=${n}" title="slide ${n}" scrolling="no"></iframe></figure>
+    <div class="notes">${notes.map(x=>`<div>${x}</div>`).join("")}</div></section>`);
+});
+function fit(){ document.querySelectorAll("figure iframe").forEach(f=>{ f.style.transform = "scale("+(f.parentElement.clientWidth/1080)+")"; }); }
+addEventListener("resize",fit); fit(); new ResizeObserver(fit).observe(document.body);
+</script>
+</body>
+</html>

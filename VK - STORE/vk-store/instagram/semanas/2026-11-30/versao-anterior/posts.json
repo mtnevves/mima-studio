@@ -1,0 +1,78 @@
+[
+ {
+  "id": "1-seg-usado",
+  "modelo": "dica",
+  "titulo": "Vai comprar\niPhone usado?",
+  "itens": [
+   "Conta do antigo dono removida",
+   "IMEI consultado na Anatel",
+   "Histórico de peças conferido"
+  ],
+  "tema": "claro"
+ },
+ {
+  "id": "2-seg-cyber",
+  "modelo": "promocao",
+  "foto": "marca-17pro-laranja.jpg",
+  "y": 25,
+  "titulo": "iPhone [modelo, memória, cor]",
+  "preco": "R$ [preço]",
+  "apoio": "De R$ [antigo] · só até [data]",
+  "acao": "Chame no WhatsApp",
+  "subir": 200,
+  "sombra": 720,
+  "rotulo": "Cyber Monday"
+ },
+ {
+  "id": "3-qua-como-comprar",
+  "modelo": "passos",
+  "foto": "tom/iphone-airpods-preto.jpg",
+  "y": 30,
+  "titulo": "Comprar na VK\né simples.",
+  "itens": [
+   "Chame no WhatsApp",
+   "Conte o que procura",
+   "Escolha seu aparelho"
+  ],
+  "acao": "O link está na bio",
+  "subir": 200,
+  "sombra": 940
+ },
+ {
+  "id": "4-qua-comparacao",
+  "modelo": "comparacao",
+  "itens": [
+   [
+    "18 Pro",
+    [
+     "Tela de 6,3\"",
+     "Até 34 h de vídeo",
+     "Chip A20 Pro"
+    ]
+   ],
+   [
+    "18 Pro\nMax",
+    [
+     "Tela de 6,9\"",
+     "Até 43 h de vídeo",
+     "Chip A20 Pro"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "5-sex-indique",
+  "modelo": "indique",
+  "titulo": "Indicou,\ncomprou,\nganhou.",
+  "apoio": "[Prêmio e regra em até duas linhas.]",
+  "acao": "Marque quem precisa"
+ },
+ {
+  "id": "6-sex-primeiro",
+  "modelo": "frase",
+  "titulo": "O primeiro\nfoi um\niPhone XR\nbranco.",
+  "apoio": "Foi o primeiro aparelho que a VK vendeu.",
+  "tema": "claro",
+  "rotulo": "Curiosidade"
+ }
+]

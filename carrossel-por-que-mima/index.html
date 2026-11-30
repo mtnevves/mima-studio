@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>MIMA — Carrossel: por que escolher a MIMA</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@1,8..60,500;1,8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111315;--paper:#f4f4f0;--lime:#b7f34a;--serif:"Source Serif 4",Georgia,serif;--sans:"Inter",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#2a2d30;font-family:var(--sans);-webkit-font-smoothing:antialiased}
+.stage{display:flex;flex-direction:column;gap:40px;align-items:center;padding:40px 0}
+body.solo{background:none}body.solo .stage{padding:0;gap:0;display:block}
+
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;flex:none}
+.dark{background:var(--ink);color:var(--paper);--muted:#a9adb1;--line:rgba(244,244,240,.16);--card:#1b1e21;--acc:var(--lime)}
+.light{background:var(--paper);color:var(--ink);--muted:#4a4e52;--line:rgba(17,19,21,.16);--card:#fff;--acc:var(--ink)}
+.lime{background:var(--lime);color:var(--ink);--muted:#2b3a12;--line:rgba(17,19,21,.22);--card:#c9f77a;--acc:var(--ink)}
+
+.logo{position:absolute;left:88px;top:56px;width:348px;height:90px;background:no-repeat left center/contain}
+.progress{position:absolute;right:96px;top:84px;display:flex;gap:10px}
+.progress i{display:block;width:34px;height:6px;border-radius:3px;background:var(--line)}
+.progress i.on{background:var(--acc)}
+.dark .progress i.on{background:var(--lime)}
+
+h1,h2{font-weight:800;letter-spacing:-.035em;line-height:1.02}
+h1 em,h2 em{font-family:var(--serif);font-weight:600;font-style:italic;letter-spacing:-.02em}
+.dark h1 em,.dark h2 em{color:var(--lime)}
+
+/* capa */
+.cover h1{position:absolute;left:96px;right:80px;top:230px;font-size:128px}
+.cover .lead{position:absolute;left:96px;right:200px;top:660px;font-size:42px;line-height:1.3;font-weight:500;color:var(--muted)}
+.index{position:absolute;left:96px;right:96px;bottom:110px;border-top:2px solid var(--line)}
+.index div{display:flex;align-items:baseline;gap:28px;padding:26px 0;border-bottom:2px solid var(--line);font-size:38px;font-weight:600}
+.index b{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--lime);font-size:40px;width:40px}
+
+/* motivos */
+.num{position:absolute;top:196px;left:96px;font-family:var(--serif);font-style:italic;font-weight:600;font-size:200px;line-height:1;color:var(--acc)}
+.dark .num{color:var(--lime)}
+.point h2{position:absolute;left:96px;right:96px;top:440px;font-size:108px}
+.point .sub{position:absolute;left:96px;right:120px;top:690px;font-size:40px;line-height:1.32;font-weight:500;color:var(--muted)}
+.vis{position:absolute;left:96px;right:96px;bottom:96px}
+
+/* visual 1: diagnóstico */
+.diag{background:var(--card);border:2px solid var(--line);border-radius:24px;padding:34px 40px}
+.diag .hd{display:flex;justify-content:space-between;font-size:24px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.row{display:flex;align-items:center;gap:24px;padding:20px 0;border-top:2px solid var(--line);font-size:32px;font-weight:600}
+.row:first-of-type{border-top:0}
+.row span{flex:1}
+.row small{font-size:26px;font-weight:500;color:var(--muted)}
+.mk{width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center}
+.mk svg{width:24px;height:24px;fill:none;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.mk.ok{background:var(--ink)}.mk.ok svg{stroke:var(--lime)}
+.mk.no{border:3px solid var(--ink)}.mk.no svg{stroke:var(--ink)}
+
+/* visual 2: proposta */
+.prop{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.box{border-radius:24px;padding:34px 36px;border:2px solid var(--line)}
+.box h4{font-size:24px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:22px;color:var(--muted)}
+.box p{font-size:31px;font-weight:600;line-height:1.25;padding:13px 0;border-top:2px solid var(--line)}
+.box p:first-of-type{border-top:0}
+.box.off p{color:#5d6268;text-decoration:line-through;text-decoration-thickness:3px}
+.box.on{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.box.on h4{color:#2b3a12}
+.box.on p{border-color:rgba(17,19,21,.2)}
+
+/* visual 3: sócios */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.who{background:var(--card);border:2px solid var(--line);border-radius:24px;padding:36px 40px}
+.av{width:112px;height:112px;border-radius:50%;background:var(--ink);color:var(--lime);display:grid;place-items:center;font-size:44px;font-weight:800;letter-spacing:-.03em;margin-bottom:24px}
+.who b{display:block;font-size:40px;font-weight:700;letter-spacing:-.02em}
+.who span{display:block;font-size:28px;color:var(--muted);margin-top:8px}
+.who i{display:block;font-style:normal;font-size:26px;font-weight:600;margin-top:24px;padding-top:20px;border-top:2px solid var(--line)}
+
+/* visual 4: linha do tempo */
+.tl{padding-top:10px}
+.tl:before{content:"";position:absolute;left:0;right:0;top:41px;height:4px;background:linear-gradient(90deg,var(--lime) 0 22%,rgba(183,243,74,.35) 22%)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);position:relative}
+.st .dot{width:64px;height:64px;border-radius:50%;background:var(--ink);border:4px solid var(--lime);margin-bottom:28px}
+.st:first-child .dot{background:var(--lime)}
+.st b{display:block;font-size:34px;font-weight:700;letter-spacing:-.01em}
+.st span{display:block;font-size:26px;line-height:1.3;color:var(--muted);margin-top:8px;padding-right:20px}
+
+/* fecho */
+.end h1{position:absolute;left:96px;right:96px;top:250px;font-size:132px}
+.end .sub{position:absolute;left:96px;right:140px;top:690px;font-size:42px;line-height:1.3;font-weight:600}
+.cta{position:absolute;left:96px;right:96px;bottom:110px;display:flex;flex-direction:column;gap:20px}
+.cta div{display:flex;justify-content:space-between;align-items:center;background:var(--ink);color:var(--paper);border-radius:999px;padding:34px 46px;font-size:36px;font-weight:700}
+.cta div.alt{background:none;color:var(--ink);border:3px solid var(--ink)}
+.cta svg{width:40px;height:40px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.cta div:first-child svg{stroke:var(--lime)}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+
+<!-- 1. CAPA -->
+<section class="slide dark cover" id="s1">
+  <div class="logo" style="background-image:url(assets/logo_claro.png)"></div>
+  <h1>Por que escolher a <em>MIMA?</em></h1>
+  <p class="lead">Quatro motivos para deixar o digital do seu negócio com a gente.</p>
+  <div class="index">
+    <div><b>1</b>Cada cliente, um estudo</div>
+    <div><b>2</b>Proposta sob medida</div>
+    <div><b>3</b>Você fala com quem faz</div>
+    <div><b>4</b>Suporte depois da entrega</div>
+  </div>
+</section>
+
+<!-- 2. ESTUDO -->
+<section class="slide light point" id="s2">
+  <div class="logo" style="background-image:url(assets/logo_escuro.png)"></div>
+  <div class="progress"><i class="on"></i><i></i><i></i><i></i></div>
+  <div class="num">1</div>
+  <h2>Cada cliente, <em>um estudo.</em></h2>
+  <p class="sub">Antes de propor qualquer coisa, olhamos o seu Instagram, site e Google. Você sabe o que funciona e o que está faltando.</p>
+  <div class="vis diag">
+    <div class="hd"><span>Diagnóstico</span><span>Exemplo</span></div>
+    <div class="row"><div class="mk ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><span>Nota no Google</span><small>ponto forte</small></div>
+    <div class="row"><div class="mk no"><svg viewBox="0 0 24 24"><path d="M12 6v8M12 18v.5"/></svg></div><span>Horário diferente em cada canal</span><small>corrigir</small></div>
+    <div class="row"><div class="mk no"><svg viewBox="0 0 24 24"><path d="M12 6v8M12 18v.5"/></svg></div><span>Link da bio sem produtos</span><small>corrigir</small></div>
+  </div>
+</section>
+
+<!-- 3. SOB MEDIDA -->
+<section class="slide dark point" id="s3">
+  <div class="logo" style="background-image:url(assets/logo_claro.png)"></div>
+  <div class="progress"><i class="on"></i><i class="on"></i><i></i><i></i></div>
+  <div class="num">2</div>
+  <h2>Proposta <em>sob medida.</em></h2>
+  <p class="sub">Nada de pacote pronto. Você paga pelo que o seu negócio precisa agora, e cresce quando fizer sentido.</p>
+  <div class="vis prop">
+    <div class="box off"><h4>Pacote pronto</h4><p>Itens que você não usa</p><p>Preço de tabela</p><p>Igual para todos</p></div>
+    <div class="box on"><h4>Na MIMA</h4><p>Só o que resolve</p><p>Escopo combinado</p><p>Feito para o seu caso</p></div>
+  </div>
+</section>
+
+<!-- 4. QUEM FAZ -->
+<section class="slide light point" id="s4">
+  <div class="logo" style="background-image:url(assets/logo_escuro.png)"></div>
+  <div class="progress"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+  <div class="num">3</div>
+  <h2>Você fala com <em>quem faz.</em></h2>
+  <p class="sub">Sem intermediário. Os dois sócios atendem, desenham e programam cada projeto.</p>
+  <div class="vis duo">
+    <div class="who"><div class="av">MI</div><b>Miguel Arthur</b><span>Sorriso – MT</span></div>
+    <div class="who"><div class="av">MA</div><b>Matheus Neves</b><span>Campo Grande – MS</span></div>
+  </div>
+</section>
+
+<!-- 5. SUPORTE -->
+<section class="slide dark point" id="s5">
+  <div class="logo" style="background-image:url(assets/logo_claro.png)"></div>
+  <div class="progress"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+  <div class="num">4</div>
+  <h2>Suporte <em>depois da entrega.</em></h2>
+  <p class="sub">O projeto não acaba quando vai ao ar. Ajustes, dúvidas e manutenção direto pelo WhatsApp.</p>
+  <div class="vis tl">
+    <div class="steps">
+      <div class="st"><div class="dot"></div><b>Entrega</b><span>Seu projeto no ar</span></div>
+      <div class="st"><div class="dot"></div><b>Ajustes</b><span>O que mudar, a gente muda</span></div>
+      <div class="st"><div class="dot"></div><b>Dúvidas</b><span>Resposta de quem fez</span></div>
+      <div class="st"><div class="dot"></div><b>Manutenção</b><span>Tudo funcionando</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. FECHO -->
+<section class="slide lime end" id="s6">
+  <div class="logo" style="background-image:url(assets/logo_verde.png)"></div>
+  <h1>Vamos falar do <em>seu negócio?</em></h1>
+  <p class="sub">Conte o que você precisa. A gente analisa e monta uma proposta para o seu caso.</p>
+  <div class="cta">
+    <div>Chame no direct <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+    <div class="alt">@creative.mima <svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></div>
+  </div>
+</section>
+
+</div>
+<script>
+var q=new URLSearchParams(location.search).get('slide');
+if(q){document.body.classList.add('solo');document.querySelectorAll('.slide').forEach(function(s){if(s.id!=='s'+q)s.remove()})}
+</script>
+</body>
+</html>

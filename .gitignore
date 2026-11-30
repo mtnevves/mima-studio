@@ -1,0 +1,10 @@
+# Não vai para o GitHub
+*.zip
+__pycache__/
+*.pyc
+node_modules/
+.env*
+.vercel/
+.claude/settings.local.json
+.DS_Store
+tmp*.html

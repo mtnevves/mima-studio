@@ -1,0 +1,29 @@
+import subprocess,pathlib
+v=pathlib.Path(__file__).resolve().parent.parent; U=v.as_uri()
+ff="".join(f"@font-face{{font-family:U;font-weight:{w};src:url({U}/marca/fontes/unbounded-latin-{w}-normal.woff2)}}" for w in(700,800))
+def pdf(out,css,body):
+    h=v/"docs"/"_t.html"; h.write_text(f"<!doctype html><meta charset=utf-8><style>{ff}*{{box-sizing:border-box;margin:0}}body{{font-family:Inter;-webkit-print-color-adjust:exact}}{css}</style>{body}")
+    subprocess.run(["google-chrome","--headless=new","--disable-gpu","--no-sandbox","--allow-file-access-from-files","--no-pdf-header-footer","--virtual-time-budget=5000",f"--print-to-pdf={out}",h.as_uri()],check=True,capture_output=True); h.unlink()
+# ---- perguntas
+Q=[("Para começar agora",["Podemos usar o nome “VK” ou “VK Store”, sem “Apple Store”? O @ do Instagram também muda?","Qual número de WhatsApp vai nos posts? Continua (66) 9 9262-7559, de segunda a sábado, das 9h às 19h?","Quais aparelhos tem hoje, com preço, cor e memória? Quais quer vender mais?","Tem promoção de Black Friday? Produto, preço antigo, preço novo, validade e quantidade.","Quem aprova os posts, e até que horas no sábado ou no domingo?"]),
+("Produtos e procedência",["De onde vêm os aparelhos novos (Brasil, Paraguai, Estados Unidos)?","Todos vêm com nota fiscal? Em nome de quem?","A garantia dos novos é da Apple? Quem atende o cliente e por quanto tempo?","Os modelos importados têm chip físico ou só eSIM? São homologados pela Anatel?","Como avalia o seminovo: bateria mínima, peças e testes?","Aceita aparelho usado na troca? Como funciona?","Vende também acessórios, Apple Watch e Starlink?"]),
+("Pagamento, entrega e trocas",["Parcela em até 12x ou 18x? Quais cartões e quais juros?","O preço divulgado é no Pix? Tem desconto à vista?","Entrega em Sinop? Em quanto tempo e por qual valor?","Envia para outras cidades? Como?","O que os 90 dias de garantia do seminovo cobrem?","Como funciona a devolução em 7 dias nas vendas pelo WhatsApp?"]),
+("Campanhas e conteúdo",["Indique e ganhe: o que ganha quem indica? Só vale quando a pessoa compra?","Quem são os concorrentes e o que a VK faz melhor?","O que os clientes mais perguntam no WhatsApp?","Pode mandar fotos dos aparelhos, das entregas e da embalagem?","Tem depoimentos que os clientes autorizam publicar?","Topa aparecer em fotos?","Algum assunto que não quer ver no perfil?","Tem CNPJ e endereço que podemos divulgar?"])]
+n=0;P=""
+for t,qs in Q:
+    P+=f'<div class=p><div class=k>vk</div><h1>{t}</h1>'
+    for q in qs: n+=1;P+=f'<div class=q><b>{n}</b><div><p>{q}</p><div class=l></div></div></div>'
+    P+=f'<div class=f>Responda por mensagem com o número da pergunta. Pode ser por áudio.</div></div>'
+pdf(v/"docs/VK-perguntas.pdf","@page{size:210mm 270mm;margin:0}.p{width:210mm;height:270mm;padding:14mm 18mm;position:relative;break-after:page;overflow:hidden;background:#F4F4F5;color:#18181B}.p:last-child{break-after:auto}.k{font:800 30px U;color:#0B0B0C}h1{font:700 27px U;letter-spacing:-.03em;margin:14px 0 24px}.q{display:flex;gap:16px;margin-bottom:20px}.q b{font:700 18px U;color:#C2410C;width:34px;flex-shrink:0}.q>div{flex:1}p{font-size:20px;line-height:1.35}.l{border-bottom:1px solid #A1A1AA;height:38px}.f{position:absolute;bottom:11mm;font-size:17px;color:#52525B}",P)
+print(n,"perguntas")
+# ---- identidade
+im=lambda p,s="":f'<img src="{U}/{p}" style="{s}">'
+w="instagram/semanas/2026-11-25/png/"
+pg=lambda c,b:f'<div class="p {c}">{b}</div>'
+posts=lambda L:'<div class=g>'+"".join(f'<figure>{im(f,"width:100%;border-radius:10px")}<figcaption>{t}</figcaption></figure>' for f,t in L)+'</div>'
+B=pg("d",f'<div style="display:flex;align-items:center;height:100%;gap:80px">{im("marca/logo/vk-simbolo-laranja.svg","width:380px")}<div><h1>Identidade visual</h1><p>Guia para o Instagram</p></div></div>')
+B+=pg("l",f'<h1>Logo</h1><div class=g style="margin-top:40px;align-items:start">'+"".join(f'<figure>{im("marca/logo/"+f,"height:270px")}<figcaption>{t}</figcaption></figure>' for f,t in [("vk-perfil.svg","Principal, foto de perfil"),("vk-invertida.svg","Invertida, para destaques"),("vk-simbolo-preto.svg","Só as letras, fundos claros")])+'</div><p style="margin-top:50px;max-width:900px">Nos posts, “vk” fica sempre no canto superior esquerdo: laranja no preto, preto no branco e no laranja. Não usar a maçã, nem “Apple Store” como nome.</p>')
+sw=lambda h,t,c="#fff":f'<div style="background:{h};color:{c};border-radius:18px;padding:22px;height:240px;border:1px solid #D4D4D8"><b>{h}</b><br>{t}</div>'
+B+=pg("l",'<h1>Cores e letras</h1><div class=g4>'+sw("#FF7A1A","Marca, preços no preto","#0B0B0C")+sw("#0B0B0C","Fundo de produto")+sw("#F4F4F5","Fundo de seminovo e novidade","#18181B")+sw("#C2410C","Preço no fundo claro")+'</div><div style="display:flex;gap:90px;margin-top:50px"><div><div style="font:700 64px U">Unbounded</div><p>Títulos, preços e números</p></div><div><div style="font-size:64px;font-weight:600">Inter</div><p>Textos e botões</p></div></div><p style="margin-top:34px">Formato 1080 × 1350. Margem lateral de 60 px, que resiste ao corte da grade.</p>')
+B+=pg("d","<h1>Padrão dos posts</h1>"+posts([(w+"qua-visual-novo-vk-mima.png","Preto: marca, produto e promoção"),(w+"sex-curiosidade-da-vk.png","Claro: loja, novidade e seminovo")]))
+pdf(v/"marca/VK-identidade-visual.pdf","@page{size:1280px 720px;margin:0}.p{width:1280px;height:720px;padding:56px 72px;overflow:hidden;break-after:page}.p:last-child{break-after:auto}.d{background:#0B0B0C;color:#fff}.l{background:#F4F4F5;color:#18181B}h1{font:700 40px U;letter-spacing:-.03em}p{font-size:20px;line-height:1.5;margin-top:10px}.g{display:grid;grid-template-columns:repeat(3,360px);gap:28px;margin-top:24px}.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:30px;font-size:18px}figure{margin:0}figcaption{font-size:17px;margin-top:10px}.p figure img{max-height:450px;max-width:100%;width:auto!important}",B)

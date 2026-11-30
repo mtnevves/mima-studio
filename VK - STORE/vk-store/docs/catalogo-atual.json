@@ -1,0 +1,35 @@
+{
+  "fonte": "https://vkapplestore.lovable.app/catalogo e /informacoes (site antigo, lido em 24/11/2026)",
+  "observacao": "O site antigo mostra 12 de 16 produtos; os outros 4 ficam atrás de 'Carregar mais' e não foram lidos. Nenhum dos 12 aparece como seminovo. Confirmar estoque, cores e preços com o cliente antes de publicar.",
+  "contato": {
+    "whatsapp": "(66) 9 9262-7559",
+    "whatsapp_link": "https://wa.me/5566992627559",
+    "instagram": "@vk.applestore",
+    "horario": "Segunda a sábado, 9h às 19h",
+    "cidade": "Sinop-MT"
+  },
+  "politicas_no_site_antigo": {
+    "pagamento_pagina_informacoes": "Aceitamos Pix, cartões de crédito em até 12x e dinheiro. Consulte condições pelo WhatsApp.",
+    "pagamento_paginas_de_produto": "Parcelamos em até 18x nos cartões de crédito, com acréscimo.",
+    "contradicao": "12x numa página e 18x na outra: perguntar ao cliente qual vale.",
+    "garantia": "Produtos novos possuem garantia oficial. Seminovos contam com garantia da loja de 90 dias.",
+    "trocas": "Trocas em até 7 dias após a compra, mediante análise do aparelho.",
+    "precos": "Preços e disponibilidade podem mudar sem aviso prévio.",
+    "entrega": null,
+    "nota_fiscal": null
+  },
+  "produtos": [
+    {"nome": "iPhone 18 Pro Max", "categoria": "iPhone", "condicao": "novo", "armazenamento": "256 GB", "cor": null, "preco": 9649.90, "preco_de": 10299.90},
+    {"nome": "iPhone 18 Pro", "categoria": "iPhone", "condicao": "novo", "armazenamento": "256 GB", "cor": "Black", "preco": 8899.90},
+    {"nome": "iPhone 18 Pro", "categoria": "iPhone", "condicao": "novo", "armazenamento": "256 GB", "cor": "Glacial", "preco": 8899.90},
+    {"nome": "iPhone 18 Pro", "categoria": "iPhone", "condicao": "novo", "armazenamento": "256 GB", "cor": "Burgundy", "preco": 8899.90},
+    {"nome": "iPhone 17 Pro", "categoria": "iPhone", "condicao": "novo", "armazenamento": "256 GB", "cor": null, "preco": 7599.90},
+    {"nome": "iPhone 15", "categoria": "iPhone", "condicao": "novo", "armazenamento": "128 GB", "cor": null, "preco": 4699.90},
+    {"nome": "MacBook Air M5 13,6\"", "categoria": "Mac", "condicao": "novo", "armazenamento": "512 GB", "memoria": "16 GB", "cor": null, "preco": 8999.90},
+    {"nome": "MacBook NEO 13,3\"", "categoria": "Mac", "condicao": "novo", "armazenamento": "256 GB", "memoria": "8 GB", "cor": null, "preco": 5549.90},
+    {"nome": "iPad 11", "categoria": "iPad", "condicao": "novo", "armazenamento": "256 GB", "cor": null, "preco": 4299.90},
+    {"nome": "iPad 11", "categoria": "iPad", "condicao": "novo", "armazenamento": "128 GB", "cor": null, "preco": 3299.90},
+    {"nome": "AirPods Pro 3", "categoria": "AirPods", "condicao": "novo", "cor": null, "preco": 2249.90},
+    {"nome": "AirPods 4 com Cancelamento Ativo de Ruído", "categoria": "AirPods", "condicao": "novo", "cor": null, "preco": 1899.90}
+  ]
+}

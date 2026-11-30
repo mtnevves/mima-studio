@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Movi Auto Center | Mecânica em Campo Grande-MS</title>
+<meta name="description" content="Movi Auto Center: mecânica em geral, alinhamento, balanceamento, troca de óleo, freios, suspensão e diagnóstico completo em Campo Grande-MS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --orange:#F7821B;
+  --orange-dk:#D96A08;
+  --black:#0C0C0C;
+  --ink:#161616;
+  --graphite:#1E1E1E;
+  --line:#2A2A2A;
+  --paper:#F6F5F2;
+  --white:#FFFFFF;
+  --muted:#8B8B8B;
+  --muted-dk:#5E5E5E;
+  --radius:18px;
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--black);color:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(var(--max),100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;line-height:.98;text-transform:uppercase;letter-spacing:-.005em}
+h1{font-size:clamp(3.2rem,9vw,7rem);font-weight:800;font-style:italic}
+h2{font-size:clamp(2.4rem,5.5vw,4rem);font-weight:800;font-style:italic}
+h3{font-size:1.55rem;font-weight:700}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--orange)}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--orange)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:.95rem;border:1.5px solid transparent;transition:.25s;cursor:pointer}
+.btn svg{width:18px;height:18px}
+.btn-primary{background:var(--orange);color:var(--black)}
+.btn-primary:hover{background:var(--white);transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.28);color:var(--white)}
+.btn-ghost:hover{border-color:var(--orange);color:var(--orange)}
+.btn-dark{background:var(--black);color:var(--white)}
+.btn-dark:hover{background:var(--orange);color:var(--black)}
+
+/* HEADER */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s}
+header.scrolled{background:rgba(12,12,12,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+.logo{display:flex;align-items:center}
+.logo svg{height:46px;width:auto;shape-rendering:geometricPrecision}
+footer .logo svg{height:52px}
+.menu{display:flex;align-items:center;gap:34px;font-size:.92rem;color:#cfcfcf}
+.menu a{white-space:nowrap}
+@media (max-width:1140px){.menu{gap:20px;font-size:.86rem}}
+.menu a:not(.btn):hover{color:var(--orange)}
+.menu .btn{padding:11px 20px;font-size:.88rem}
+.burger{display:none;background:none;border:0;color:var(--white);width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:currentColor;margin:6px auto;transition:.3s}
+
+/* HERO */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:130px 0 80px;overflow:hidden;background:
+  radial-gradient(900px 500px at 85% 10%,rgba(247,130,27,.22),transparent 60%),var(--black)}
+.hero-bg{position:absolute;right:-6%;top:50%;transform:translateY(-50%);width:min(760px,68vw);opacity:.07;pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:60px;align-items:center}
+.hero h1 span{color:var(--orange)}
+.hero p.lead{max-width:520px;margin:28px 0 38px;font-size:1.12rem;color:#b9b9b9}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px}
+.stats{display:flex;flex-wrap:wrap;gap:44px;margin-top:64px;padding-top:30px;border-top:1px solid var(--line)}
+.stat b{display:block;font-family:'Barlow Condensed';font-size:2.5rem;font-weight:700;line-height:1}
+.stat b i{font-style:normal;color:var(--orange)}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-card{background:linear-gradient(160deg,#1b1b1b,#111);border:1px solid var(--line);border-radius:26px;padding:34px;position:relative}
+.hero-card .tag{position:absolute;top:-14px;left:28px;background:var(--orange);color:var(--black);font-weight:700;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:6px 14px;border-radius:999px}
+.hero-card h3{font-size:2.3rem;font-style:italic;font-weight:800;margin:8px 0 18px}
+.hero-card ul{list-style:none;display:grid;gap:11px;font-size:.93rem;color:#cfcfcf;margin-bottom:26px}
+.hero-card li{display:flex;gap:10px;align-items:flex-start}
+.hero-card li::before{content:"";flex:none;width:7px;height:7px;margin-top:9px;border-radius:50%;background:var(--orange)}
+.price{display:flex;align-items:flex-end;justify-content:space-between;padding-top:22px;border-top:1px dashed var(--line)}
+.price small{display:block;font-size:.74rem;color:var(--muted);text-transform:uppercase;letter-spacing:.12em}
+.price b{font-family:'Barlow Condensed';font-size:3.3rem;line-height:1;color:var(--orange);font-weight:800}
+.price b sup{font-size:1.3rem;margin-right:3px;vertical-align:top;position:relative;top:.55rem}
+
+/* SECTIONS */
+section{padding:120px 0}
+.light{background:var(--paper);color:var(--ink)}
+.light .eyebrow{color:var(--orange-dk)}
+.light .eyebrow::before{background:var(--orange-dk)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:60px}
+.sec-head h2{margin-top:16px;max-width:680px}
+.sec-head p{max-width:380px;color:var(--muted-dk)}
+
+/* SERVICES */
+.grid-srv{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.srv{background:var(--white);border:1px solid #e6e4df;border-radius:var(--radius);padding:30px 26px 28px;transition:.3s;position:relative;overflow:hidden}
+.srv::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--orange);transition:.4s}
+.srv:hover{transform:translateY(-6px);box-shadow:0 22px 40px -22px rgba(0,0,0,.25)}
+.srv:hover::after{width:100%}
+.srv .ico{width:50px;height:50px;border-radius:14px;background:var(--black);display:grid;place-items:center;margin-bottom:56px}
+.srv .ico svg{width:26px;height:26px;stroke:var(--orange);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.srv h3{margin-bottom:8px;font-size:1.45rem}
+.srv p{font-size:.9rem;color:var(--muted-dk);line-height:1.55}
+
+/* COMBO */
+.combo{background:var(--orange);color:var(--black);position:relative;overflow:hidden}
+.combo .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.combo::before{content:"";position:absolute;right:-120px;top:-120px;width:520px;height:520px;border-radius:50%;border:70px solid rgba(0,0,0,.07)}
+.combo .eyebrow{color:var(--black)}
+.combo .eyebrow::before{background:var(--black)}
+.combo h2{margin:16px 0 22px}
+.combo p{max-width:460px;margin-bottom:30px;font-weight:500}
+.combo-card{background:var(--black);color:var(--white);border-radius:26px;padding:38px}
+.combo-card ul{list-style:none}
+.combo-card li{display:flex;align-items:center;gap:14px;padding:15px 0;border-bottom:1px solid var(--line);font-size:.97rem}
+.combo-card li svg{flex:none;width:20px;height:20px;stroke:var(--orange);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.combo-card .price{border:0;padding-top:28px}
+
+/* GALERIA (ilustrações fictícias) */
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:270px;gap:16px}
+.shot{position:relative;margin:0;border-radius:var(--radius);overflow:hidden;background:#141414;border:1px solid var(--line);transition:.35s}
+.shot:hover{border-color:var(--orange)}
+.shot.big{grid-row:span 2}
+.shot svg{width:100%;height:100%;transition:transform .8s}
+.shot:hover svg{transform:scale(1.04)}
+.shot figcaption{position:absolute;left:18px;bottom:16px;font-family:'Barlow Condensed';font-weight:700;font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.shot figcaption::before{content:"";width:18px;height:2px;background:var(--orange)}
+.note{margin-top:18px;font-size:.78rem;color:var(--muted)}
+
+/* WHY */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid #d9d7d1}
+.why{padding:38px 34px 10px 0}
+.why + .why{padding-left:34px;border-left:1px solid #d9d7d1}
+.why .n{font-family:'Barlow Condensed';font-style:italic;font-weight:800;font-size:4.4rem;line-height:1;color:var(--orange);display:block;margin-bottom:16px}
+.why h3{margin-bottom:10px}
+.why p{color:var(--muted-dk);font-size:.95rem}
+
+/* STEPS */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.step{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--graphite);counter-increment:s;transition:.3s}
+.step:hover{border-color:var(--orange)}
+.step::before{content:"0" counter(s);font-family:'Barlow Condensed';font-weight:700;font-size:1rem;color:var(--orange);letter-spacing:.1em}
+.step h3{margin:50px 0 8px;font-size:1.5rem}
+.step p{font-size:.9rem;color:var(--muted)}
+
+/* RATING */
+.rating{display:grid;grid-template-columns:auto 1fr;gap:60px;align-items:center}
+.rating .big{font-family:'Barlow Condensed';font-style:italic;font-weight:800;font-size:9rem;line-height:.85;color:var(--ink)}
+.stars{display:flex;gap:4px;margin:14px 0 6px}
+.stars svg{width:24px;height:24px;fill:var(--orange)}
+.stars svg.half{fill:url(#half)}
+.rating p{color:var(--muted-dk);max-width:520px}
+.rating .btn{margin-top:22px}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:stretch}
+.info{display:grid;gap:0;margin-top:40px}
+.row{display:flex;gap:18px;padding:22px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row svg{flex:none;width:22px;height:22px;stroke:var(--orange);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-top:3px}
+.row small{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.row span,.row a{font-size:1.02rem}
+.row a:hover{color:var(--orange)}
+.map{border-radius:26px;overflow:hidden;border:1px solid var(--line);min-height:420px;background:var(--graphite)}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;filter:grayscale(1) invert(.92) contrast(.9)}
+
+/* FOOTER */
+footer{background:#080808;padding:44px 0;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--orange);display:grid;place-items:center;box-shadow:0 10px 30px rgba(247,130,27,.45);transition:.25s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:28px;height:28px;fill:var(--black)}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* RESPONSIVE */
+@media (max-width:1020px){
+  .grid-srv{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:1fr 1fr}
+  .shot.big{grid-column:span 2;grid-row:span 1;grid-row:auto;height:340px}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid,.combo .wrap,.contact-grid{grid-template-columns:1fr}
+  .hero-card{max-width:480px}
+}
+@media (max-width:760px){
+  section{padding:84px 0}
+  .wrap{width:min(var(--max),100% - 32px)}
+  .burger{display:block}
+  .menu{position:fixed;inset:78px 0 auto 0;background:rgba(12,12,12,.97);flex-direction:column;align-items:flex-start;gap:0;padding:8px 16px 24px;border-bottom:1px solid var(--line);transform:translateY(-130%);transition:.35s;visibility:hidden}
+  .menu.open{transform:none;visibility:visible}
+  .menu a:not(.btn){width:100%;padding:16px 0;border-bottom:1px solid var(--line);font-size:1.05rem}
+  .menu .btn{margin-top:18px}
+  header.menu-open{background:var(--black)}
+  .grid-srv,.steps,.why-grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr;grid-auto-rows:240px}
+  .shot.big{grid-column:auto;height:auto}
+  .why{padding:30px 0 6px}
+  .why + .why{padding-left:0;border-left:0;border-top:1px solid #d9d7d1}
+  .rating{grid-template-columns:1fr;gap:20px}
+  .rating .big{font-size:7rem}
+  .stats{gap:28px}
+  .hero{padding-top:110px}
+  .srv .ico{margin-bottom:30px}
+}
+</style>
+</head>
+<body>
+
+<!-- Símbolos reutilizáveis -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="half" x1="0" x2="1"><stop offset="60%" stop-color="#F7821B"/><stop offset="60%" stop-color="#d9d7d1"/></linearGradient>
+    <!-- Logo Movi Auto Center, redesenhada em vetor (sem fontes) -->
+    <symbol id="logo" viewBox="0 0 216 68">
+      <rect x="1" y="1" width="214" height="66" rx="14" fill="#0C0C0C" stroke="#2A2A2A" stroke-width="2"/>
+      <!-- marca V -->
+      <g transform="translate(15 14)">
+        <polygon points="0,0 15,0 23,19 31,0 46,0 30,40 16,40" fill="#F7821B"/>
+        <polyline points="7.6,0 23,33.5 38.4,0" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="miter"/>
+      </g>
+      <!-- MOVI -->
+      <g transform="translate(75 12) scale(.833) skewX(-8)" fill="#fff">
+        <path d="M0 36V0h9l10 17L29 0h9v36h-9V16L19 33 9 16v20z"/>
+        <rect x="47.5" y="4.5" width="29" height="27" rx="12" fill="none" stroke="#fff" stroke-width="9"/>
+        <path d="M86 0h10l9 22 9-22h10l-14 36H100z"/>
+        <rect x="129" y="0" width="9" height="36"/>
+      </g>
+      <!-- AUTO CENTER -->
+      <text x="79" y="58" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="9" fill="#fff" textLength="113" lengthAdjust="spacing">AUTO CENTER</text>
+    </symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12.04 2a9.9 9.9 0 0 0-8.45 15.06L2 22l5.07-1.55A9.9 9.9 0 1 0 12.04 2zm0 1.8a8.1 8.1 0 1 1-4.3 14.96l-.3-.19-3 .92.95-2.93-.2-.31A8.1 8.1 0 0 1 12.04 3.8zm-3 3.6c-.2 0-.5.07-.75.35-.26.28-1 1-1 2.4s1.03 2.8 1.18 3c.14.2 2 3.2 4.95 4.35 2.45.97 2.95.78 3.48.73.53-.05 1.7-.7 1.94-1.37.24-.67.24-1.25.17-1.37-.07-.12-.26-.2-.55-.34-.28-.15-1.7-.84-1.96-.94-.26-.1-.45-.14-.64.14-.19.29-.74.94-.9 1.13-.17.2-.33.22-.62.07-.28-.14-1.2-.44-2.28-1.4-.84-.75-1.4-1.68-1.57-1.96-.16-.29-.02-.44.12-.58.13-.13.29-.34.43-.5.14-.17.19-.29.28-.48.1-.2.05-.36-.02-.5-.07-.15-.64-1.55-.88-2.12-.23-.55-.47-.48-.64-.49z"/></symbol>
+  </defs>
+</svg>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="Movi Auto Center"><svg viewBox="0 0 216 68" role="img" aria-label="Movi Auto Center"><use href="#logo"/></svg></a>
+    <button class="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="menu" id="menu">
+      <a href="#servicos">Serviços</a>
+      <a href="#combo">Combo</a>
+      <a href="#oficina">Oficina</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#contato">Contato</a>
+      <a class="btn btn-primary" href="https://wa.me/556798942089" target="_blank" rel="noopener">Orçamento no WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <svg class="hero-bg" viewBox="0 0 46 40" aria-hidden="true"><polygon points="0,0 15,0 23,19 31,0 46,0 30,40 16,40" fill="#F7821B"/></svg>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow rv">Campo Grande · MS</span>
+      <h1 class="rv" style="margin-top:20px">Seu carro<br>merece andar<br><span>alinhado.</span></h1>
+      <p class="lead rv">Movidos pela excelência em serviços automotivos. Mecânica em geral com diagnóstico completo, equipamentos de última geração e entrega rápida.</p>
+      <div class="cta-row rv">
+        <a class="btn btn-primary" href="https://wa.me/556798942089" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Fazer orçamento</a>
+        <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
+      </div>
+      <div class="stats rv">
+        <div class="stat"><b>4,4 <i>★</i></b><span>65 avaliações no Google</span></div>
+        <div class="stat"><b>40+</b><span>itens no check-up</span></div>
+        <div class="stat"><b>1 dia</b><span>serviços rápidos e eficientes</span></div>
+      </div>
+    </div>
+
+    <aside class="hero-card rv" aria-label="Oferta">
+      <span class="tag">Preço especial</span>
+      <h3>Combo Revisão<br>Completa</h3>
+      <ul>
+        <li>Alinhamento e balanceamento</li>
+        <li>Troca de óleo e filtro</li>
+        <li>Check-up de mais de 40 itens</li>
+        <li>Suspensão, freio e motor</li>
+      </ul>
+      <div class="price">
+        <div><small>Por apenas</small><b><sup>R$</sup>149,90</b></div>
+        <a class="btn btn-primary" href="https://wa.me/556798942089?text=Ol%C3%A1!%20Quero%20o%20Combo%20Revis%C3%A3o%20Completa." target="_blank" rel="noopener">Quero</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="light" id="servicos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><span class="eyebrow">Serviços</span><h2>Tudo para seu carro rodar com segurança</h2></div>
+      <p class="rv">Do preventivo ao corretivo, identificamos o problema antes que ele piore.</p>
+    </div>
+    <div class="grid-srv">
+      <article class="srv rv"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg></div><h3>Alinhamento e balanceamento</h3><p>Mais estabilidade, conforto ao dirigir e maior vida útil dos pneus.</p></article>
+      <article class="srv rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14.5a2.7 2.7 0 0 0 2.5 2"/></svg></div><h3>Troca de óleo e filtro</h3><p>Óleo novo, filtros em dia e motor protegido por mais tempo.</p></article>
+      <article class="srv rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M7 3c3 0 3 3 0 3s-3 3 0 3-3 3 0 3-3 3 0 3-3 3 0 3"/><path d="M17 3v18"/><path d="M14 7h6M14 17h6"/></svg></div><h3>Suspensão</h3><p>Barulho na roda? Verificamos amortecedores, molas e buchas.</p></article>
+      <article class="srv rv"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3a9 9 0 0 1 0 3M12 18a9 9 0 0 1 0 3"/></svg></div><h3>Freios</h3><p>Pastilhas, discos e fluido revisados para frear com segurança.</p></article>
+      <article class="srv rv"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg></div><h3>Correia dentada</h3><p>Correia quebrada pode destruir o motor. Troque na hora certa.</p></article>
+      <article class="srv rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 9h3l1-2h6l1 2h3v8H4z"/><path d="M2 12v3M22 12v3M9 5h3"/></svg></div><h3>Motor e mecânica geral</h3><p>Manutenção corretiva e preventiva para todo tipo de veículo.</p></article>
+      <article class="srv rv"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 10l2.5 2.5L14 8"/></svg></div><h3>Diagnóstico completo</h3><p>Equipamentos de última geração para achar a causa exata.</p></article>
+      <article class="srv rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M9 11l2 2 4-4"/><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 17h8"/></svg></div><h3>Check-up de 40+ itens</h3><p>Uma revisão minuciosa que mostra o estado real do seu carro.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- COMBO -->
+<section class="combo" id="combo">
+  <div class="wrap">
+    <div class="rv">
+      <span class="eyebrow">Oferta</span>
+      <h2>Revisão completa por um preço que cabe no bolso</h2>
+      <p>Entre em contato e aproveite essa oferta. Traga seu carro para a Movi Auto Center e dirija com segurança novamente.</p>
+      <a class="btn btn-dark" href="https://wa.me/556798942089?text=Ol%C3%A1!%20Quero%20o%20Combo%20Revis%C3%A3o%20Completa." target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
+    </div>
+    <div class="combo-card rv">
+      <ul>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Alinhamento + balanceamento</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Troca de óleo + filtro</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Preventiva / corretiva</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Check-up de mais de 40 itens</li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Suspensão, freio e motor</li>
+      </ul>
+      <div class="price"><div><small>Com preço especial</small><b><sup>R$</sup>149,90</b></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section id="oficina">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><span class="eyebrow">A oficina</span><h2>Estrutura pronta para cuidar do seu carro</h2></div>
+      <p class="rv" style="color:var(--muted)">Equipamentos modernos e profissionais atentos a cada detalhe.</p>
+    </div>
+    <div class="gallery">
+
+      <!-- Carro no elevador -->
+      <figure class="shot big rv">
+        <svg viewBox="0 0 800 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração de carro no elevador">
+          <defs>
+            <radialGradient id="g1" cx="70%" cy="20%" r="70%"><stop offset="0" stop-color="#F7821B" stop-opacity=".28"/><stop offset="1" stop-color="#F7821B" stop-opacity="0"/></radialGradient>
+            <linearGradient id="body" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2c2c2c"/><stop offset="1" stop-color="#1a1a1a"/></linearGradient>
+          </defs>
+          <rect width="800" height="560" fill="#121212"/><rect width="800" height="560" fill="url(#g1)"/>
+          <g stroke="#1f1f1f" stroke-width="2"><path d="M0 120H800M0 200H800M0 280H800"/></g>
+          <rect y="470" width="800" height="90" fill="#0c0c0c"/><path d="M0 470H800" stroke="#2a2a2a" stroke-width="2"/>
+          <!-- elevador -->
+          <rect x="250" y="360" width="16" height="110" fill="#F7821B"/><rect x="560" y="360" width="16" height="110" fill="#F7821B"/>
+          <rect x="190" y="352" width="440" height="14" rx="3" fill="#3a3a3a"/>
+          <rect x="230" y="466" width="56" height="8" rx="3" fill="#3a3a3a"/><rect x="540" y="466" width="56" height="8" rx="3" fill="#3a3a3a"/>
+          <!-- carro -->
+          <g transform="translate(0 -6)">
+            <path d="M110 340C110 312 130 302 162 297L250 270C286 238 330 220 382 218H500C548 218 586 240 618 270L676 282C702 288 712 304 712 340Z" fill="url(#body)" stroke="#3b3b3b" stroke-width="2"/>
+            <path d="M282 270C304 247 336 234 376 233H424V270Z" fill="#0b0b0b" stroke="#333" stroke-width="2"/>
+            <path d="M440 233H500C526 235 552 250 574 270H440Z" fill="#0b0b0b" stroke="#333" stroke-width="2"/>
+            <path d="M120 322H702" stroke="#F7821B" stroke-width="4"/>
+            <rect x="690" y="298" width="22" height="10" rx="4" fill="#F7821B"/>
+            <circle cx="236" cy="340" r="56" fill="#121212"/><circle cx="586" cy="340" r="56" fill="#121212"/>
+            <g><circle cx="236" cy="340" r="46" fill="#171717" stroke="#333" stroke-width="3"/><circle cx="236" cy="340" r="26" fill="none" stroke="#F7821B" stroke-width="5"/><circle cx="236" cy="340" r="7" fill="#F7821B"/></g>
+            <g><circle cx="586" cy="340" r="46" fill="#171717" stroke="#333" stroke-width="3"/><circle cx="586" cy="340" r="26" fill="none" stroke="#F7821B" stroke-width="5"/><circle cx="586" cy="340" r="7" fill="#F7821B"/></g>
+          </g>
+          <!-- luz de oficina -->
+          <path d="M520 0L590 0L640 70H470z" fill="#F7821B" opacity=".06"/>
+        </svg>
+        <figcaption>Elevador e diagnóstico</figcaption>
+      </figure>
+
+      <!-- Alinhamento -->
+      <figure class="shot rv">
+        <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração de alinhamento">
+          <rect width="400" height="400" fill="#141414"/>
+          <circle cx="190" cy="215" r="150" fill="#1c1c1c" stroke="#2c2c2c" stroke-width="28"/>
+          <circle cx="190" cy="215" r="104" fill="#0e0e0e" stroke="#F7821B" stroke-width="6"/>
+          <g stroke="#F7821B" stroke-width="14" stroke-linecap="round" transform="translate(190 215)">
+            <path d="M0 0V-82"/><path d="M0 0V-82" transform="rotate(72)"/><path d="M0 0V-82" transform="rotate(144)"/><path d="M0 0V-82" transform="rotate(216)"/><path d="M0 0V-82" transform="rotate(288)"/>
+          </g>
+          <circle cx="190" cy="215" r="26" fill="#F7821B"/><circle cx="190" cy="215" r="10" fill="#0e0e0e"/>
+          <rect x="296" y="62" width="78" height="46" rx="9" fill="#fff"/><circle cx="316" cy="85" r="7" fill="#F7821B"/><rect x="332" y="78" width="30" height="14" rx="4" fill="#0c0c0c"/>
+          <path d="M296 85H20" stroke="#F7821B" stroke-width="2" stroke-dasharray="6 7" opacity=".8"/>
+        </svg>
+        <figcaption>Alinhamento</figcaption>
+      </figure>
+
+      <!-- Freios -->
+      <figure class="shot rv">
+        <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração de disco de freio">
+          <rect width="400" height="400" fill="#141414"/>
+          <circle cx="200" cy="200" r="140" fill="#222" stroke="#383838" stroke-width="4"/>
+          <circle cx="200" cy="200" r="92" fill="none" stroke="#141414" stroke-width="20" stroke-dasharray="0.1 47.9" stroke-linecap="round" transform="rotate(8 200 200)"/>
+          <circle cx="200" cy="200" r="52" fill="#111" stroke="#444" stroke-width="3"/>
+          <circle cx="200" cy="200" r="8" fill="#444"/>
+          <g fill="#555"><circle cx="200" cy="168" r="6"/><circle cx="230" cy="190" r="6"/><circle cx="218" cy="226" r="6"/><circle cx="182" cy="226" r="6"/><circle cx="170" cy="190" r="6"/></g>
+          <circle cx="200" cy="200" r="158" fill="none" stroke="#F7821B" stroke-width="34" stroke-dasharray="190 1200" transform="rotate(-36 200 200)"/>
+        </svg>
+        <figcaption>Freios</figcaption>
+      </figure>
+
+      <!-- Motor / correia -->
+      <figure class="shot rv">
+        <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração de engrenagens do motor">
+          <rect width="400" height="400" fill="#141414"/>
+          <circle cx="150" cy="150" r="80" fill="none" stroke="#F7821B" stroke-width="22" stroke-dasharray="13 12.13"/>
+          <circle cx="150" cy="150" r="62" fill="#1d1d1d" stroke="#2f2f2f" stroke-width="3"/>
+          <circle cx="150" cy="150" r="22" fill="#0e0e0e" stroke="#F7821B" stroke-width="5"/>
+          <circle cx="262" cy="262" r="56" fill="none" stroke="#e8e8e8" stroke-width="20" stroke-dasharray="13 12.13" transform="rotate(9 262 262)"/>
+          <circle cx="262" cy="262" r="42" fill="#1d1d1d" stroke="#2f2f2f" stroke-width="3"/>
+          <circle cx="262" cy="262" r="14" fill="#0e0e0e" stroke="#e8e8e8" stroke-width="4"/>
+        </svg>
+        <figcaption>Motor e correia</figcaption>
+      </figure>
+
+      <!-- Óleo -->
+      <figure class="shot rv">
+        <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustração de troca de óleo">
+          <rect width="400" height="400" fill="#141414"/>
+          <path d="M200 60C200 60 116 166 116 238a84 84 0 0 0 168 0C284 166 200 60 200 60z" fill="#F7821B"/>
+          <path d="M156 236a44 44 0 0 0 40 44" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".85"/>
+          <rect x="130" y="340" width="140" height="8" rx="4" fill="#2a2a2a"/>
+        </svg>
+        <figcaption>Óleo e filtro</figcaption>
+      </figure>
+    </div>
+    <p class="note">Ilustrações fictícias do protótipo. Serão substituídas por fotos reais da oficina.</p>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section class="light" id="diferenciais">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><span class="eyebrow">Por que a Movi</span><h2>Precisão, rapidez e transparência</h2></div>
+    </div>
+    <div class="why-grid">
+      <div class="why rv"><span class="n">01</span><h3>Equipamentos de última geração</h3><p>Diagnóstico completo e preciso, sem achismo e sem troca de peça desnecessária.</p></div>
+      <div class="why rv"><span class="n">02</span><h3>Serviços rápidos e eficientes</h3><p>Seu tempo importa. Fazemos o serviço com agilidade e sem abrir mão da qualidade.</p></div>
+      <div class="why rv"><span class="n">03</span><h3>Orçamento claro pelo WhatsApp</h3><p>Fale direto com a equipe, tire dúvidas e receba o orçamento antes de começar.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como-funciona">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><span class="eyebrow">Como funciona</span><h2>Do primeiro contato à entrega</h2></div>
+    </div>
+    <div class="steps">
+      <div class="step rv"><h3>Orçamento</h3><p>Chame no WhatsApp e conte o que está acontecendo com seu carro.</p></div>
+      <div class="step rv"><h3>Diagnóstico</h3><p>Check-up completo com equipamentos modernos na nossa oficina.</p></div>
+      <div class="step rv"><h3>Aprovação</h3><p>Você recebe o que precisa ser feito e aprova antes de qualquer serviço.</p></div>
+      <div class="step rv"><h3>Entrega</h3><p>Serviço rápido e eficiente, e seu carro pronto para a estrada.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- AVALIAÇÃO -->
+<section class="light" style="padding:90px 0">
+  <div class="wrap rating">
+    <div class="big rv">4,4</div>
+    <div class="rv">
+      <div class="stars" aria-label="Nota 4,4 de 5">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18l-6.5 4 1.7-7.4-5.7-5 7.5-.7z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18l-6.5 4 1.7-7.4-5.7-5 7.5-.7z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18l-6.5 4 1.7-7.4-5.7-5 7.5-.7z"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18l-6.5 4 1.7-7.4-5.7-5 7.5-.7z"/></svg>
+        <svg class="half" viewBox="0 0 24 24"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18l-6.5 4 1.7-7.4-5.7-5 7.5-.7z"/></svg>
+      </div>
+      <h3 style="font-size:2rem">65 avaliações no Google</h3>
+      <p>Clientes de Campo Grande avaliam a Movi Auto Center. Veja o que estão dizendo e conte também como foi a sua experiência.</p>
+      <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query=Movi+Auto+Center+Av.+Tamandar%C3%A9+704+Campo+Grande+MS" target="_blank" rel="noopener">Ver avaliações</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+  <div class="wrap contact-grid">
+    <div class="rv">
+      <span class="eyebrow">Contato</span>
+      <h2 style="margin-top:16px">Venha conhecer a oficina</h2>
+      <div class="info">
+        <div class="row"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><div><small>Endereço</small><span>Av. Tamandaré, 704 · Vila Planalto<br>Campo Grande - MS, 79009-790</span></div></div>
+        <div class="row"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><div><small>WhatsApp</small><a href="https://wa.me/556798942089" target="_blank" rel="noopener">(67) 9894-2089</a></div></div>
+        <div class="row"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><div><small>Telefone</small><a href="tel:+556732016914">(67) 3201-6914</a></div></div>
+        <!-- PLACEHOLDER: confirmar horário real com o cliente (Google mostra "Fecha 17:30") -->
+        <div class="row"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><small>Horário</small><span>Seg a Sex · até 17:30 <em style="color:var(--muted);font-style:normal">(confirmar)</em></span></div></div>
+        <div class="row"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg><div><small>Instagram</small><a href="https://instagram.com/moviautocenteer" target="_blank" rel="noopener">@moviautocenteer</a></div></div>
+      </div>
+    </div>
+    <div class="map rv">
+      <iframe title="Mapa da Movi Auto Center" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://maps.google.com/maps?q=Av.%20Tamandar%C3%A9%2C%20704%2C%20Vila%20Planalto%2C%20Campo%20Grande%20MS&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Movi Auto Center"><svg viewBox="0 0 216 68" role="img" aria-label="Movi Auto Center"><use href="#logo"/></svg></a>
+    <span>© 2026 Movi Auto Center · Campo Grande-MS · Protótipo de site</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/556798942089" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<script>
+const header=document.getElementById('top'),burger=document.querySelector('.burger'),menu=document.getElementById('menu');
+const onScroll=()=>header.classList.toggle('scrolled',scrollY>30);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+function setMenu(open){menu.classList.toggle('open',open);header.classList.toggle('menu-open',open);burger.setAttribute('aria-expanded',open)}
+burger.addEventListener('click',()=>setMenu(!menu.classList.contains('open')));
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+</script>
+</body>
+</html>

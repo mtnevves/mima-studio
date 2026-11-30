@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>MIMA — Carrossel 5 sinais de redesign</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@1,8..60,500;1,8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#111315; --paper:#f4f4f0; --lime:#b7f34a;
+    --serif:"Source Serif 4", Georgia, serif; --sans:"Inter", system-ui, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#2a2d30;font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  .stage{display:flex;flex-direction:column;gap:40px;align-items:center;padding:40px 0}
+
+  /* ===== SLIDE 1080x1350 ===== */
+  .slide{position:relative;width:1080px;height:1350px;overflow:hidden;flex:none;padding:0 96px}
+  .dark{background:var(--ink);color:var(--paper);--muted:#a9adb1;--accent:var(--lime);--line:rgba(244,244,240,.18)}
+  .light{background:var(--paper);color:var(--ink);--muted:#4a4e52;--accent:var(--ink);--line:rgba(17,19,21,.2)}
+  .lime{background:var(--lime);color:var(--ink);--muted:#111315;--accent:var(--ink);--line:rgba(17,19,21,.25)}
+
+  .logo{position:absolute;left:88px;top:56px;width:348px;height:90px;background-size:contain;background-repeat:no-repeat}
+
+  /* progresso (substitui o "1/5" pequeno) */
+  .progress{position:absolute;right:96px;top:84px;display:flex;gap:10px;align-items:center}
+  .progress i{display:block;width:34px;height:6px;border-radius:3px;background:var(--line)}
+  .progress i.on{background:var(--accent)}
+  .dark .progress i.on{background:var(--lime)}
+
+  .num{position:absolute;top:196px;font-family:var(--serif);font-style:italic;font-weight:600;
+       font-size:210px;line-height:1;color:var(--accent)}
+  .num.l{left:96px}.num.r{right:96px}
+  .dark .num{color:var(--lime)}
+  .light .num{color:var(--ink)}
+
+  h1,h2{font-weight:800;letter-spacing:-.035em;line-height:1.02}
+  h2{position:absolute;left:96px;right:96px;top:452px;font-size:112px}
+  h2 em,h1 em{font-family:var(--serif);font-weight:600;font-style:italic;letter-spacing:-.02em}
+  .dark h2 em,.dark h1 em{color:var(--lime)}
+  .sub{position:absolute;left:96px;right:96px;top:598px;font-size:42px;line-height:1.25;font-weight:500;color:var(--muted)}
+
+  /* ===== foto real ===== */
+  .photo{position:absolute;left:96px;right:96px;background:transparent}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .photo.ph-off{background:repeating-linear-gradient(135deg,rgba(128,128,128,.14) 0 18px,rgba(128,128,128,.06) 18px 36px),var(--paper)}
+  .dark .photo.ph-off{background:repeating-linear-gradient(135deg,rgba(255,255,255,.07) 0 18px,rgba(255,255,255,.03) 18px 36px),#1d2023}
+  .lime .photo.ph-off{background:repeating-linear-gradient(135deg,rgba(17,19,21,.1) 0 18px,rgba(17,19,21,.04) 18px 36px),#c9f77a}
+  .ph-label{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:0 80px}
+  .ph-label b{font-size:30px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+  .ph-label span{font-size:28px;line-height:1.3;opacity:.75}
+  .ph-label code{font-size:24px;opacity:.6}
+
+  /* capa */
+  h1{position:absolute;left:96px;right:60px;top:228px;font-size:110px}
+  .cover-q{position:absolute;left:96px;top:628px;font-size:44px;font-weight:500}
+
+  /* fecho */
+  .lime h1{top:216px;font-size:128px}
+  .lime .sub{top:520px;color:var(--ink);font-weight:600}
+  .save{position:absolute;left:96px;bottom:70px;font-size:32px;font-weight:600;display:flex;align-items:center;gap:14px}
+  .save svg{width:34px;height:34px;fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linejoin:round}
+
+  /* modo exportação: ?slide=N mostra só aquele slide */
+  body.solo{background:none}
+  body.solo .stage{padding:0;gap:0;display:block}
+</style>
+</head>
+<body>
+<div class="stage" id="stage"></div>
+
+<script>
+/* ============ CONTEÚDO — edite aqui ============ */
+const FOTOS  = "fotos/";                // pasta das fotos reais (slide_01.jpg ... slide_07.jpg)
+
+const ICONS = {
+  foto:  '<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17" stroke-dasharray="3 7"/><circle class="dot" cx="24" cy="24" r="5"/></svg>',
+  bio:   '<svg viewBox="0 0 48 48"><path d="M8 12h32M8 24h32M8 36h14"/><circle class="dot" cx="38" cy="36" r="4"/></svg>',
+  feed:  '<svg viewBox="0 0 48 48"><rect x="6" y="6" width="16" height="16" rx="3"/><rect x="26" y="6" width="16" height="10" rx="3"/><rect x="26" y="20" width="16" height="22" rx="3"/><rect x="6" y="26" width="16" height="16" rx="8"/></svg>',
+  link:  '<svg viewBox="0 0 48 48"><path d="M20 28l8-8M18 20l-4 4a7 7 0 0010 10l4-4M30 28l4-4a7 7 0 00-10-10l-4 4M8 8l32 32"/></svg>',
+  clock: '<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l8 5"/><circle class="dot" cx="24" cy="24" r="2.5"/></svg>'
+};
+
+const SLIDES = [
+  { id:1, tema:"dark", tipo:"capa",
+    titulo:'5 sinais de que seu perfil precisa de um <em>redesign.</em>',
+    pergunta:"Quantos você reconhece?",
+    foto:{ dica:"Antes × depois de um perfil real da MIMA (print do Instagram)", ratio:"888×454" } },
+
+  { id:2, tema:"light", n:1, lado:"l", icone:"foto",
+    titulo:'Foto <em>ilegível</em>', sub:"Pequena, a imagem some.",
+    foto:{ dica:"Print do perfil com a foto de perfil minúscula/escura no celular", ratio:"888×580" } },
+
+  { id:3, tema:"dark", n:2, lado:"r", icone:"bio",
+    titulo:'Bio <em>confusa</em>', sub:"Ninguém entende o que você faz.",
+    foto:{ dica:"Print de uma bio longa e sem clareza (apague o @ de quem não autorizou)", ratio:"888×580" } },
+
+  { id:4, tema:"light", n:3, lado:"l", icone:"feed",
+    titulo:'Feed sem <em>padrão</em>', sub:"Cada post parece de uma marca.",
+    foto:{ dica:"Print do grid do feed com cores/estilos misturados", ratio:"888×580" } },
+
+  { id:5, tema:"dark", n:4, lado:"r", icone:"link",
+    titulo:'Link <em>perdido</em>', sub:"Muitas opções, nenhum clique.",
+    foto:{ dica:"Print de um link da bio confuso / lista de links sem destaque", ratio:"888×580" } },
+
+  { id:6, tema:"light", n:5, lado:"l", icone:"clock",
+    titulo:'Visual <em>antigo</em>', sub:"O mercado mudou. O seu perfil, não.",
+    foto:{ dica:"Print de um perfil com visual datado ao lado de um atual", ratio:"888×580" } },
+
+  { id:7, tema:"lime", tipo:"fecho",
+    titulo:'Reconheceu 3 <em>ou mais?</em>', sub:"Está na hora de renovar o seu perfil.",
+    foto:{ dica:"Foto real da equipe MIMA ou um projeto entregue (perfil renovado)", ratio:"888×480" } }
+];
+/* ================================================ */
+
+const EXTS = ["jpg","jpeg","png","webp"];
+const pad = n => String(n).padStart(2,"0");
+
+function photoHTML(s, top, height){
+  const base = FOTOS + "slide_" + pad(s.id);
+  return `<div class="photo ph" style="top:${top}px;height:${height}px" data-base="${base}">
+    <div class="ph-label"><b>Foto ${s.id} — encaixar aqui</b><span>${s.foto.dica}</span><code>${base}.jpg · ${s.foto.ratio}</code></div>
+    </div>`;
+}
+
+const LOGO = {dark:"logo_claro", light:"logo_escuro", lime:"logo_verde"};
+
+function slideHTML(s){
+  const prog = `<div class="progress">${[1,2,3,4,5].map(i=>`<i class="${s.n && i<=s.n ? "on":""}"></i>`).join("")}</div>`;
+  let body = "";
+  if(s.tipo==="capa"){
+    body = `<h1>${s.titulo}</h1>
+      <div class="cover-q">${s.pergunta}</div>
+      ${photoHTML(s,800,454)}`;
+  } else if(s.tipo==="fecho"){
+    body = `${`<div class="progress">${[1,2,3,4,5].map(()=>`<i class="on"></i>`).join("")}</div>`}
+      <h1>${s.titulo}</h1><div class="sub">${s.sub}</div>
+      ${photoHTML(s,650,480)}
+      <div class="save"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Salve este post para conferir depois.</div>`;
+  } else {
+    body = `${prog}<div class="num ${s.lado}">${s.n}</div><h2>${s.titulo}</h2><div class="sub">${s.sub}</div>${photoHTML(s,690,564)}`;
+  }
+  return `<section class="slide ${s.tema}" id="s${s.id}">
+    <div class="logo" style="background-image:url(assets/${LOGO[s.tema]}.png)"></div>${body}</section>`;
+}
+
+const q = new URLSearchParams(location.search).get("slide");
+const list = q ? SLIDES.filter(s=>String(s.id)===q) : SLIDES;
+if(q) document.body.classList.add("solo");
+document.getElementById("stage").innerHTML = list.map(slideHTML).join("");
+
+/* carrega a foto real se existir (tenta jpg, jpeg, png, webp) */
+document.querySelectorAll(".photo[data-base]").forEach(el=>{
+  const base = el.dataset.base; let i = 0;
+  const tryNext = () => {
+    if(i>=EXTS.length) return;
+    const img = new Image();
+    img.onload  = () => { el.classList.remove("ph"); el.querySelector(".ph-label").remove(); el.prepend(img); document.body.dataset.ready = (+document.body.dataset.ready||0)+1; };
+    img.onerror = () => { i++; tryNext(); };
+    img.src = base + "." + EXTS[i];
+  };
+  tryNext();
+});
+</script>
+</body>
+</html>
