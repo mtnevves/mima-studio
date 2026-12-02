@@ -1,0 +1,3 @@
+Origem: https://github.com/Nutlope/hallmark.git
+Versão (commit): 04977e1
+Copiado em 02/12/2026, só os textos (.md) e a licença. Sem alterações.

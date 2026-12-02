@@ -109,3 +109,10 @@ Kit do Instagram (perfil, bio, 6 capas de destaque, guia) em zip; post de estrei
 **Deu errado e foi corrigido na conferência:** site no navegador estourava o rodapé (recorte com `height` + `overflow:hidden` no fim de uma linha de cartões); dois celulares sobrepostos escondiam informação (lado a lado com deslocamento vertical); rótulos de status sobre o título dos blocos da agenda (bolinha colorida + legenda); botões escondidos atrás do botão fixo do celular; texto solto virando item de grid; agenda pulando 12h; KPI que não batia com os blocos; duas frases que afirmavam mais do que foi medido.
 
 **Pendente / confirmar:** qual WhatsApp é o de agendamento; tratamentos da unidade (lista veio da rede + "facial" do nome no Google); equipe, durações, horários e números do painel são exemplo; regras da franqueadora para site de unidade; o que o sistema atual faz e se aceita integração; custo da API oficial do WhatsApp; sem fotos da unidade (blocos "em breve").
+
+
+## 02/12/2026 — Estudo de repositórios de design (11 repos enviados pelo Matheus)
+Lidos: Jakub's Skills, Hallmark, Taste Skill, UI/UX Pro Max, Frontend Slides, Diagram Design, Archify, Liquid Glass, Scroll World, AI Website Cloner e Google Stitch Skills. Resumo prático em `REFERENCIAS-DESIGN.md`; textos originais (MIT) com licença e origem em `referencias-design/`.
+**Liquid Glass:** o Matheus pediu para incluir. Kit verdadeiro em projeto React; em HTML puro, versão própria em CSS (`REFERENCIAS-DESIGN.md` seção 9).
+**Ficou de fora e por quê:** Scroll World (vídeos pagos por clipe, só serve a marca de tecnologia), Archify (técnico demais), Cloner (só para refazer site do próprio cliente).
+**Decisão registrada:** maiúsculas espaçadas só quando a marca pede (ex.: Triana, luxo masculino); Inter ok em painel, título com fonte de caráter; `DESIGN.md` por cliente novo.

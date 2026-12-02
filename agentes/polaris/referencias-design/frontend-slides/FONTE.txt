@@ -1,0 +1,3 @@
+Origem: https://github.com/zarazhangrui/frontend-slides.git
+Versão (commit): 9906a34
+Copiado em 02/12/2026, só os textos (.md) e a licença. Sem alterações.

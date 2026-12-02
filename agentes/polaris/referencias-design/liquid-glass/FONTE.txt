@@ -1,0 +1,4 @@
+Origem: https://github.com/bilalgursen/liquid-glass.git
+Site com demonstração: https://liquidglass.onemorethink.dev
+Versão (commit): c0ba7e6
+Copiado em 02/12/2026, só os textos (.md) e a licença. Sem alterações. Os componentes em si não foram copiados: instalam-se pelo comando do SKILL.md.

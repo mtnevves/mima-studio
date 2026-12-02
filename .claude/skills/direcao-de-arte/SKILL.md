@@ -18,7 +18,7 @@ Complementa `agentes/polaris/POLARIS_SYSTEM.md` (§3 a §4), `POLARIS_KNOWLEDGE.
 1. **Leitura da marca** (`MIMA_Briefing_v3.md`, briefing da Astrid, prints, site/Instagram do cliente). Anote: segmento, público, posicionamento, o que já existe de identidade, o que o cliente **não** é.
 2. **Conceito próprio, não template.** Escreva **3 direções** (nome de 2 palavras + 1 frase + cor/tipografia/forma/atmosfera + por que combina). Recomende uma e justifique. Em projeto novo, mostre ao Matheus antes de construir (uma prancha simples de cada, se ele quiser ver).
 3. **Sistema visual** (vira variáveis `:root`): 1 cor de assinatura + 1 apoio + neutros; 1 serifa/display com personalidade + 1 sans de leitura; raio de canto e espessura de linha únicos; escala tipográfica (ex.: 12/14/16/20/32/56/96); espaçamento em múltiplos de 8.
-4. **Construa** seguindo o tipo de peça (abaixo).
+4. **Construa** seguindo o tipo de peça (abaixo) e as regras de `agentes/polaris/REFERENCIAS-DESIGN.md` (tipo de negócio, piso, valores exatos de tipografia/cor/movimento). Antes de mostrar, passe o checklist anti-"cara de IA" desse arquivo.
 5. **Renderize e olhe** (obrigatório): desktop 1440×900, tablet 768×1024 e celular 390×844. Corrija e repita.
 6. **Entregue** dizendo: conceito, o que veio de referência, o que é provisório, o que não consegui verificar.
 
@@ -57,6 +57,7 @@ São **ponto de partida**, não receita: se a combinação virou hábito, troque
 Mesma combinação de fonte/cor em todo cliente · gradiente roxo-azul · cartões arredondados com sombra em tudo · emoji · ícones de estilos misturados · hero genérico "Transforme seu negócio" · tudo centralizado · seção de 3 colunas iguais repetida · foto de banco de imagens.
 
 ## Referências
+Guia técnico da dupla (resumo de Hallmark, Taste, Jakub e outros, com originais em `agentes/polaris/referencias-design/`): `agentes/polaris/REFERENCIAS-DESIGN.md`. Em cliente novo, crie `<cliente>/DESIGN.md` com o sistema visual dele.
 Awwwards, Behance, Dribbble, Pinterest e sites de marcas do segmento servem para **entender qualidade, composição e linguagem**. Pergunte ao Matheus o que ele quer aproveitar de uma referência (estrutura, atmosfera, cor, tipografia, animação). Nunca copiar layout, texto ou identidade protegidos. Recursos livres (diagramas, ícones, fontes, skills): `~/.claude/skills/design-profissional/references/recursos-gratuitos.md`; instalar algo externo só com o OK dele.
 
 ## Para a Astrid: leitura visual de cliente e concorrente

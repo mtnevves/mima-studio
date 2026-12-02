@@ -2,7 +2,9 @@
 
 Padrões técnicos e lições que se confirmaram na prática. Reutilize conhecimento técnico, não identidade visual. Registro por projeto fica em `POLARIS_LEARNING_LOG.md`.
 
-Última atualização: 28/11/2026 (inclui PDF de protótipo com mockups de telas).
+Última atualização: 02/12/2026 (guia de design a partir de 11 repositórios).
+
+**Antes de qualquer peça visual, leia `REFERENCIAS-DESIGN.md`** (nesta pasta): tipo de negócio decide a página, regras que nunca quebram, valores exatos de tipografia/cor/layout/movimento e checklist anti-"cara de IA". Originais com licença em `referencias-design/`.
 
 ## Ambiente e conferência
 
