@@ -173,11 +173,15 @@ def sombra(h_,c="#0B0B0C",lado="bottom"):
     return A(f"left:0;right:0;{lado}:0;height:{h_}px;background:linear-gradient(to {para},{rgb(c,.97)} 0%,{rgb(c,.9)} 30%,{rgb(c,.6)} 60%,{rgb(c,.2)} 82%,{rgb(c,0)} 100%)")
 def colunas(its):
     return '<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:32px">'+"".join(f'<div><div style="font-family:U6,Unbounded;font-weight:600;font-size:32px;line-height:40px;color:{L}">0{n}</div>{P_(i,"#E4E4E7",30,16,500)}</div>' for n,i in enumerate(its,1))+'</div>'
+def caminho(its,rot="Passo a passo"):
+    """05/12 (Matheus): passo a passo com seta entre as etapas, uma por linha; a última em laranja."""
+    k="".join(f'<div style="font-family:U6,Unbounded;font-weight:600;font-size:48px;line-height:72px;letter-spacing:-.03em;color:{L if n==len(its)-1 else "#fff"};white-space:nowrap">{"<span style=\'color:"+L+";margin-right:24px\'>→</span>" if n else ""}{e(i)}</div>' for n,i in enumerate(its))
+    return P_(rot.upper(),"#A1A1AA",24,0,600).replace("font-weight:600","font-weight:600;letter-spacing:.2em",1)+f'<div style="margin-top:16px">{k}</div>'
 def estudio(d):
     m=d["modelo"][2:]; r=d["rotulo"]; bg,tx=P,"#fff"
     topo_=lambda x: A("left:72px;right:72px;top:200px",x); base_=lambda x: A("left:72px;right:72px;bottom:72px",x)
     if m=="dica":
-        x=obj(d,*d.get("quadro",[-270,330,1440,960,0,16]))+luz(88,30,.18)+sombra(380)+sombra(640,P,"top")+marca(r,"laranja",tx)+topo_(H1(d["titulo"],80)+P_(d.get("apoio"),"#E4E4E7",36,24))+base_(colunas(d["itens"]))
+        x=obj(d,*d.get("quadro",[-270,330,1440,960,0,16]))+luz(88,30,.18)+sombra(620 if d.get("setas") else 380)+sombra(640,P,"top")+marca(r,"laranja",tx)+topo_(H1(d["titulo"],80)+P_(d.get("apoio"),"#E4E4E7",36,24))+base_(caminho(d["itens"]) if d.get("setas") else colunas(d["itens"]))
     elif m=="oferta":
         x=obj(d,*d.get("quadro",[0,-20,1080,1620,0,6]))+luz(62,56,.26,52)+sombra(d.get("sombra",640))+sombra(520,P,"top")+marca(r,"laranja",tx)
         x+=topo_(H1(d["titulo"],128,tx,800))+base_(P_(d.get("apoio"),"#E4E4E7",36,0,500)+f'<div style="margin-top:8px">{H1(d["preco"],96,L,800)}</div>'+P_(d.get("validade"),"#E4E4E7",30,8)+P_(d["acao"]+" →",tx,34,32,600))
@@ -199,7 +203,12 @@ def estudio(d):
         bg,tx=C,P
         x=obj(d,*d.get("quadro",[0,400,1080,720,0,10]))+marca(r,"preto",tx)+topo_(H1(d["titulo"],96,P))+base_(P_(d["apoio"],"#3F3F46",36,0,500)+P_(d["acao"]+" →","#C2410C",34,24,600))
     elif m=="par":
-        x=obj(d,-170,390,1420,947,6,14)+luz(80,64,.22,54)+sombra(360)+marca(r,"laranja",tx)+topo_(H1(d["titulo"],104))+base_(P_(d["apoio"],"#E4E4E7",36,0,500)+P_(d["acao"]+" →",L,34,24,600))
+        x=obj(d,*d.get("quadro",[-170,390,1420,947,6,14]))+luz(80,64,.22,54)+sombra(d.get("sombra",360))+(sombra(560,P,"top") if "quadro" in d else "")+marca(r,"laranja",tx)+topo_(H1(d["titulo"],104))+base_(P_(d["apoio"],"#E4E4E7",36,0,500)+P_(d["acao"]+" →",L,34,24,600))
+    elif m=="alem":
+        # 05/12: lista de categorias como protagonista tipográfico, foto à direita
+        k="".join(H1(i,72,L if n==len(d["itens"])-1 else "#fff") for n,i in enumerate(d["itens"]))
+        x=obj(d,*d.get("quadro",[440,140,760,1140,16,10]))+luz(80,50,.2,46)+A(f"left:0;top:0;width:640px;height:1350px;background:linear-gradient(to right,{P} 0%,{P} 55%,{rgb(P,.6)} 80%,{rgb(P,0)})")+sombra(300)+marca(r,"laranja",tx)
+        x+=topo_(H1(d["titulo"],56,"#A1A1AA"))+A("left:72px;top:376px",k)+base_(P_(d.get("apoio"),"#E4E4E7",34,0,500)+P_(d["acao"]+" →",L,34,16,600))
     elif m=="historia":
         x=obj(d,*d.get("quadro",[240,-40,1080,1620,22,6]))+luz(74,58,.17,42)+sombra(340)+marca(r,"laranja",tx)+A("left:72px;top:344px;width:640px",H1(d["titulo"],80))+base_(P_(d["apoio"],"#E4E4E7",40,0,500)+P_(d.get("acao") and d["acao"]+" →",L,34,24,600))
     return bg,tx,f'<style>@font-face{{font-family:U6;font-weight:600;src:url({FONTE600})}}@font-face{{font-family:U6;font-weight:800;src:url({FONTE600.replace("600","800")})}}</style>'+x
@@ -224,7 +233,7 @@ usadas=[v for d in L_ for k,v in d.items() if k.startswith("foto")]
 SERIE={"marca-17pro-laranja":"34624326","34624327":"34624326","claro-pro-branco":"31059294","airpods-preto":"9204671","iphone-airpods-preto":"13387311","ipad-preto":"13570174",
  "iphone-preto-brilho":"14660026","macbook-preto":"129208","airpods-estojo-preto":"10885667","iphone-preto":"13469799","iphone-dupla-preto":"36267875","watch-claro":"9142237",
  "watch-milanes-claro":"12307366","airpods-claro":"4812934","iphone-teclado-claro":"37889435","36503099":"36503100","36503100-azul":"36503100","38504699":"38504700"}
-def serie(f): n=pathlib.Path(f).stem; return SERIE.get(n,n)
+def serie(f): n=pathlib.Path(f).stem.removesuffix("-hd"); return SERIE.get(n,n)  # -hd = mesma foto, tratada
 if p.parent.name=="semanas" and p.name[:4].isdigit():
     antes={}
     for o in sorted(p.parent.glob("*/posts.json")):

@@ -18,6 +18,8 @@
 
 **25/11: número trocado.** Aviso do cliente repassado pelo Matheus: "NÚMERO NOVO PARA CLIENTES (66) 99215-8231". Vale este em tudo; o (66) 99262-7559 não usar mais. Não informado se o antigo continua ativo.
 
+**07/12: número trocado de novo.** O Matheus pediu para usar (66) 99262-7559 (volta ao número anterior a 25/11). Vale este em tudo; o (66) 99215-8231 não usar mais.
+
 Sem resposta: nome VK ou VK Store e @; quem aprova e até que horas; quem trabalha na VK; blocos 3 e 4 de perguntas-whatsapp.md.
 
 ## Perfil atual no Instagram (print enviado em 25/11/2026)

@@ -39,5 +39,5 @@ Matheus e Miguel usam esta pasta pelo GitHub (repositório privado `mima-studio`
 - Se houver conflito entre as versões dos dois, mostrar a diferença em linguagem simples e perguntar qual vale.
 - Explicar em linguagem simples e rodar os comandos pela pessoa.
 - Registrar nos arquivos do projeto (APRENDIZADOS, LEARNING_LOG) o que o outro precisa saber: a memória do Claude é só de cada computador.
-- VK Store: Instagram @vkstore.sinop, WhatsApp (66) 99215-8231, R$ 380/mês, 6 posts por semana (2 em seg/qua/sex, imagem única, o cliente publica). Detalhes em `VK - STORE/vk-store/instagram/CONTRATO-E-ROTINA.md` e `APRENDIZADOS.md`.
+- VK Store: Instagram @vkstore.sinop, WhatsApp (66) 99262-7559, R$ 380/mês, 6 posts por semana (2 em seg/qua/sex, imagem única, o cliente publica). Detalhes em `VK - STORE/vk-store/instagram/CONTRATO-E-ROTINA.md` e `APRENDIZADOS.md`.
 

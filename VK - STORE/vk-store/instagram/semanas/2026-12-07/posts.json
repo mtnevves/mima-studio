@@ -1,0 +1,114 @@
+[
+ {
+  "id": "1-seg-carga-80",
+  "modelo": "e_dica",
+  "rotulo": "Dica",
+  "foto": "36267875-hd.jpg",
+  "titulo": "Bateria\ndurando mais.",
+  "apoio": "Limite a carga em 80%.",
+  "itens": [
+   "Ajustes",
+   "Bateria",
+   "Carregamento",
+   "80%"
+  ],
+  "setas": 1,
+  "quadro": [
+   -40,
+   290,
+   1440,
+   960,
+   0,
+   16
+  ]
+ },
+ {
+  "id": "2-seg-airpods-pro-3",
+  "modelo": "e_oferta",
+  "rotulo": "Presente",
+  "foto": "9204671-hd.jpg",
+  "titulo": "Presente\nde Natal",
+  "apoio": "AirPods Pro 3",
+  "preco": "R$ 2.200,00",
+  "acao": "Chame no WhatsApp",
+  "quadro": [
+   10,
+   300,
+   1060,
+   707,
+   6,
+   12
+  ],
+  "sombra": 520
+ },
+ {
+  "id": "3-qua-seminovo",
+  "modelo": "e_lista",
+  "rotulo": "Seminovo",
+  "foto": "37889435-hd.jpg",
+  "titulo": "O que a VK\nconfere no\nseminovo.",
+  "apoio": "Bateria, tela, câmeras e Face ID.",
+  "acao": "Pergunte no WhatsApp",
+  "quadro": [
+   -43,
+   224,
+   955,
+   1273,
+   8,
+   10
+  ]
+ },
+ {
+  "id": "4-qua-presente-cedo",
+  "modelo": "e_par",
+  "rotulo": "Natal",
+  "foto": "40595639.jpg",
+  "titulo": "Presente\nse escolhe\ncedo.",
+  "apoio": "Garanta modelo e cor antes do Natal.",
+  "acao": "Chame no WhatsApp",
+  "quadro": [
+   0,
+   40,
+   1080,
+   1620,
+   0,
+   8
+  ],
+  "sombra": 460
+ },
+ {
+  "id": "5-sex-combo-AGUARDANDO",
+  "modelo": "e_oferta",
+  "rotulo": "Combo",
+  "foto": "40057913.jpg",
+  "titulo": "Combo\nde Natal",
+  "apoio": "[Produto 1] + [Produto 2]",
+  "preco": "R$ [preço]",
+  "validade": "Válido até [data]",
+  "acao": "Chame no WhatsApp",
+  "quadro": [
+   0,
+   120,
+   1080,
+   1620,
+   0,
+   6
+  ]
+ },
+ {
+  "id": "6-sex-alem-iphone",
+  "modelo": "e_alem",
+  "rotulo": "Na VK",
+  "foto": "13570174-hd.jpg",
+  "titulo": "Além do iPhone,\na VK tem:",
+  "apoio": "Pergunte o que você procura.",
+  "acao": "Chame no WhatsApp",
+  "itens": [
+   "Mac",
+   "iPad",
+   "AirPods",
+   "Acessórios",
+   "Starlink"
+  ]
+ }
+]

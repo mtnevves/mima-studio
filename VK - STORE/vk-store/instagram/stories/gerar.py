@@ -27,7 +27,7 @@ for d in json.loads((b/"stories.json").read_text()):
 <div style="position:static;margin-top:24px;font-size:44px;line-height:64px;font-weight:500;color:{sub};max-width:860px">{e(d["apoio"])}</div></div>
 <div style="left:80px;right:80px;bottom:176px">
 <div style="position:static;font-size:30px;font-weight:600;letter-spacing:.2em;color:{sub}">WHATSAPP →</div>
-<div class=u style="position:static;margin-top:16px;font-weight:800;font-size:76px;line-height:88px;color:{ac};white-space:nowrap">(66) 99215-8231</div>
+<div class=u style="position:static;margin-top:16px;font-weight:800;font-size:76px;line-height:88px;color:{ac};white-space:nowrap">(66) 99262-7559</div>
 <div style="position:static;margin-top:24px;font-size:38px;line-height:56px;font-weight:600">Segunda a sábado, das 9h às 19h</div>
 <div style="position:static;font-size:36px;line-height:56px;font-weight:500;color:{sub}">@vkstore.sinop</div></div>'''
     with tempfile.NamedTemporaryFile("w",suffix=".html",delete=False,dir=b) as tmp: tmp.write(pag)

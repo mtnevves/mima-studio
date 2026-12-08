@@ -47,3 +47,4 @@ Cada arquivo: https://www.pexels.com/photo/<número>/
 
 ## Editadas por nós
 - 36503100-azul.jpg: a 36503100 (aparelho prata) com o corpo colorido em azul claro, para a oferta de 30/11. Trocar por foto real do aparelho quando o cliente mandar.
+- 40595639.jpg (iPhone sobre presentes embaixo da árvore; usada em 09/12, presente se escolhe cedo) · https://www.pexels.com/photo/40595639/ · licença Pexels

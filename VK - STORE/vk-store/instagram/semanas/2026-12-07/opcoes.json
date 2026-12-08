@@ -1,0 +1,157 @@
+[
+ {
+  "id": "1a-seg-carga-80",
+  "modelo": "e_dica",
+  "rotulo": "Dica",
+  "foto": "36267875.jpg",
+  "titulo": "Bateria\ndurando mais.",
+  "apoio": "Limite a carga em 80%.",
+  "itens": [
+   "Ajustes",
+   "Bateria",
+   "Carregamento",
+   "80%"
+  ],
+  "setas": 1,
+  "quadro": [
+   -200,
+   330,
+   1440,
+   960,
+   0,
+   16
+  ]
+ },
+ {
+  "id": "1b-seg-saude-bateria",
+  "modelo": "e_dica",
+  "rotulo": "Dica",
+  "foto": "13469799.jpg",
+  "titulo": "Como está a\nsua bateria?",
+  "apoio": "Veja em três toques.",
+  "itens": [
+   "Abra Ajustes",
+   "Toque em Bateria",
+   "Veja Saúde e Carregamento"
+  ]
+ },
+ {
+  "id": "2a-seg-airpods-oferta",
+  "modelo": "e_oferta",
+  "rotulo": "Presente",
+  "foto": "9204671.jpg",
+  "titulo": "Presente\nde Natal",
+  "apoio": "AirPods [modelo] · [novo ou seminovo]",
+  "preco": "R$ [preço]",
+  "acao": "Chame no WhatsApp"
+ },
+ {
+  "id": "2b-seg-airpods-enquete",
+  "modelo": "e_lista",
+  "rotulo": "Enquete",
+  "foto": "4812934.jpg",
+  "titulo": "De presente,\no que você\nprefere?",
+  "apoio": "AirPods, iPhone ou iPad?",
+  "acao": "Responda nos comentários"
+ },
+ {
+  "id": "3a-qua-mito-noite",
+  "modelo": "e_historia",
+  "rotulo": "Mito ou verdade",
+  "foto": "21008949.jpg",
+  "titulo": "Carregar\nà noite\nestraga a\nbateria?",
+  "apoio": "Mito. O iPhone segura em 80%\ne completa perto da hora\nem que você acorda."
+ },
+ {
+  "id": "3b-qua-guardar-50",
+  "modelo": "e_dica",
+  "rotulo": "Dica",
+  "foto": "13570174.jpg",
+  "titulo": "Vai guardar um\naparelho parado?",
+  "apoio": "Deixe a bateria pela metade.",
+  "itens": [
+   "Carregue até uns 50%",
+   "Desligue o aparelho",
+   "Guarde em lugar fresco"
+  ]
+ },
+ {
+  "id": "4a-qua-seminovo-confere",
+  "modelo": "e_lista",
+  "rotulo": "Seminovo",
+  "foto": "37889435.jpg",
+  "titulo": "O que a VK\nconfere no\nseminovo.",
+  "apoio": "[Bateria, tela, câmeras e Face ID]",
+  "acao": "Pergunte no WhatsApp",
+  "quadro": [
+   0,
+   600,
+   1080,
+   600,
+   0,
+   10
+  ]
+ },
+ {
+  "id": "4b-qua-presente-cedo",
+  "modelo": "e_par",
+  "rotulo": "Natal",
+  "foto": "129208.jpg",
+  "titulo": "Presente\nse escolhe\ncedo.",
+  "apoio": "Garanta modelo e cor antes do Natal.",
+  "acao": "Chame no WhatsApp"
+ },
+ {
+  "id": "5a-sex-combo",
+  "modelo": "e_oferta",
+  "rotulo": "Combo",
+  "foto": "40057913.jpg",
+  "titulo": "Combo\nde Natal",
+  "apoio": "[Produto 1] + [Produto 2]",
+  "preco": "R$ [preço]",
+  "validade": "Válido até [data]",
+  "acao": "Chame no WhatsApp",
+  "quadro": [
+   0,
+   120,
+   1080,
+   1620,
+   0,
+   6
+  ]
+ },
+ {
+  "id": "5b-sex-horario",
+  "modelo": "e_par",
+  "rotulo": "Atendimento",
+  "foto": "10885667.jpg",
+  "titulo": "Das 9h\nàs 19h.",
+  "apoio": "De segunda a sábado, no WhatsApp.",
+  "acao": "Chame agora"
+ },
+ {
+  "id": "6a-sex-alem-iphone",
+  "modelo": "e_alem",
+  "rotulo": "Na VK",
+  "foto": "13570174.jpg",
+  "titulo": "Além do iPhone,\na VK tem:",
+  "apoio": "Pergunte o que você procura.",
+  "acao": "Chame no WhatsApp",
+  "itens": [
+   "Mac",
+   "iPad",
+   "AirPods",
+   "Acessórios",
+   "Starlink"
+  ]
+ },
+ {
+  "id": "6b-sex-cor",
+  "modelo": "e_lista",
+  "rotulo": "Enquete",
+  "foto": "14979033.jpg",
+  "titulo": "Qual cor\nvocê daria?",
+  "apoio": "Roxo, verde, azul ou preto?",
+  "acao": "Responda nos comentários"
+ }
+]

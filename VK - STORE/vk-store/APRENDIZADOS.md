@@ -17,7 +17,7 @@
 - [ ] Legenda curta, sem emoji, com uma ação só no fim?
 - [ ] Texto para o cliente é mensagem de WhatsApp, não PDF?
 - [ ] Sem linhas, sem faixa, sem caixa e sem canto arredondado? Degradê integrado? Espaços em múltiplos de 8 px?
-- [ ] @vkstore.sinop e (66) 99215-8231? Nenhuma foto repetida entre posts e stories?
+- [ ] @vkstore.sinop e (66) 99262-7559? Nenhuma foto repetida entre posts e stories?
 - [ ] Usei um modelo de `instagram/modelos/`, sem texto em cima do produto e sem [campo] vazio?
 - [ ] Olhei a imagem final em tamanho real?
 - [ ] Não repeti alerta legal, que é assunto do cliente?
@@ -71,3 +71,11 @@
 | 29/11 | Foto do comparativo repetida em um story (REPETIDO: foto repetida) | Conferir repetição também entre stories e posts da semana antes de entregar |
 | 30/11 | Cliente pediu story de um aparelho com foto real dele (iPhone 17 verde) | `instagram/stories/produto.py` + um JSON em `stories/produtos/`; foto em `fotos/cliente/`. Só os dados que ele mandou; sem preço, usar "Valor no WhatsApp" |
 | 30/11 | No story do aparelho: tirar o número do WhatsApp, sem preço; chamar atenção de peça única que sai hoje; é seminovo | Story de produto: dizer "Seminovo", fechar com urgência grande ("Peça única. Sai hoje."), sem número e sem preço |
+| 05/12 | Prefere receber a semana numa página (artefato) com as imagens, opções bem detalhadas (A/B por post, motivo, legenda, o que falta pedir) para comentar e mandar ao cliente | Montar `semanas/AAAA-MM-DD/revisao/index.html` e publicar como artefato; enviar o link |
+| 05/12 | Passo a passo só com 01, 02, 03 ficou pouco estruturado; quer seta | Passo a passo: uma etapa por linha, com seta laranja entre elas e a última em laranja (`setas: 1` no e_dica) |
+| 05/12 | Sexta 2: foto de escritório e enquete de cor pareceram artificiais; gostou do conteúdo "Além do iPhone" | Evitar foto de cena montada (mesa de escritório, flat lay); lista de produtos como protagonista (`e_alem`) |
+| 05/12 | Aprovou 1A (carga 80%), 3A (mito carregar à noite); gostou da foto e da cor dos AirPods (2A e 2B) | Repetir: dica útil com caminho no Ajustes; mito ou verdade; foto de produto isolado e nítido |
+| 07/12 | Cliente escolheu: bateria 80%, oferta AirPods Pro 3 (R$ 2.200,00), seminovo (falta a lista), presente se escolhe cedo, combo (vai mandar os produtos depois) e Além do iPhone. Não quis o mito nem as enquetes. Matheus pediu para aprimorar as fotos | Oferta com preço e produto isolado vence enquete para este cliente. Fotos tratadas (`-hd`: contraste e nitidez leves) e produto inteiro no quadro, sem encostar no texto |
+| 07/12 | Matheus autorizou preencher a lista do seminovo sem esperar o cliente | Itens usados: bateria, tela, câmeras e Face ID (autorização do Matheus, não confirmado pelo cliente) |
+| 07/12 | "Presente se escolhe cedo" com só um MacBook ficou com pouca coisa | Post de tema (Natal, presente) pede foto com contexto: produto + presente/árvore (ex.: 40595639). Foto de produto isolado fica para oferta |
+| 07/12 | Matheus mandou trocar o WhatsApp para (66) 99262-7559 (é o número que tinha saído em 25/11) | Vale (66) 99262-7559 em artes, legendas, stories e links (wa.me/5566992627559). O 99215-8231 não usar mais. Arquivos de semanas já entregues ficaram como estavam |

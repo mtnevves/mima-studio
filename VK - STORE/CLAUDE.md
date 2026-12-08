@@ -54,7 +54,7 @@ Todos os SVGs estão em curvas e não dependem de fonte instalada.
 4. **Garantia, pagamento e trocas:** as perguntas de `docs/perguntas-ao-cliente.md`, respondidas.
 5. **Sobre / contato:** quem é a VK, CNPJ, cidade, horário e WhatsApp.
 
-**WhatsApp:** `https://wa.me/5566992158231?text=` + mensagem codificada, por exemplo: "Olá! Tenho interesse no iPhone 18 Pro 256 GB Burgundy, novo. Ainda está disponível?"
+**WhatsApp:** `https://wa.me/5566992627559?text=` + mensagem codificada, por exemplo: "Olá! Tenho interesse no iPhone 18 Pro 256 GB Burgundy, novo. Ainda está disponível?"
 
 **Dados:** os produtos devem ficar num arquivo de dados (JSON ou similar), para trocar preço e estoque sem mexer no layout. O ponto de partida está em `docs/catalogo-atual.json`, com os 12 produtos lidos do site antigo.
 
