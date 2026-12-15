@@ -4,7 +4,7 @@ Pasta de trabalho da MIMA Studio (Matheus Neves e Miguel Arthur, Campo Grande �
 
 ## Onde fica cada coisa (reorganizado em 15/12/2026)
 - `projetos/<cliente>/`: arquivos do cliente, com `antes/` e `depois/` para o portfólio. Situação e autorização de cada um em `projetos/README.md`. Cliente novo entra aqui.
-- `mima/`: `briefings/`, `site/` e `carrosseis/` da própria MIMA.
+- `mima/`: identidade visual, briefings, carrosséis, vídeos, portfólio e site da própria MIMA. Índice em `mima/README.md`; ler antes de criar peça da MIMA.
 - `agentes/`: arquivos da Astrid e do Polaris.
 - Caminhos antigos em textos (`triana-multimarcas/`, `movi-auto-center/`…) agora ficam dentro de `projetos/`. `VK - STORE/vk-store` virou `projetos/vk-store`; no computador do Matheus, `VK - STORE` é só um atalho usado pela tarefa de sábado (não apagar, não usar no git).
 

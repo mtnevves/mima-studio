@@ -1,0 +1,3 @@
+# Créditos das imagens (carrossel 03 · v3)
+- Capa: foto de Akshar Dave no Unsplash, https://unsplash.com/photos/sgNc8aY6Z7E (Licença Unsplash, uso comercial livre). Arquivo original: /marca/fotos/akshar-dave-sgNc8aY6Z7E-unsplash.jpg
+- Os demais elementos visuais (barras de dados, feed no celular, ficha de aluguel, busca e janela de navegador, fluxo, caixas de seleção) são composições gráficas originais feitas em HTML.

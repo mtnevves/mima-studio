@@ -1,0 +1,4 @@
+# Créditos de imagens · carrossel 06
+- Caneca (slides 1, 2, 4 e 6): foto de Photostock Editor (@photostockphoto) no Unsplash, https://unsplash.com/photos/t9SSd2AJhTI (Licença Unsplash, uso comercial livre). Vista no navegador antes de usar. Original em assets/caneca-original.png.
+- O recorte, o fundo liso (camada-fundo.png) e a caneca verde (caneca-limao.png) foram feitos por nós com script (sem IA), para simular o que a ferramenta faz. Por isso os slides animados levam o selo SIMULAÇÃO: não são telas nem resultados reais do Nano Banana 3.
+- Ícones, campo de comentário e camadas 3D: desenho original em HTML/CSS. Logos oficiais da MIMA (símbolo verde, símbolo preto, assinatura fundo escuro). Fontes: Poppins (provisória) e Instrument Serif itálico (OFL).

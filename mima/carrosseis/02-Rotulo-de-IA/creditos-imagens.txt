@@ -1,0 +1,3 @@
+# Créditos das imagens (carrossel 02)
+- Slide 6: foto de Vitaly Gariev no Unsplash, https://unsplash.com/photos/dU3KJqyYlO0 (Licença Unsplash, uso comercial livre). Arquivo original: /marca/fotos/vitaly-gariev-dU3KJqyYlO0-unsplash.jpg
+- Os demais elementos visuais (post, interruptor, aviso, barras de alcance) são composições gráficas originais feitas em HTML, e não capturas do app.

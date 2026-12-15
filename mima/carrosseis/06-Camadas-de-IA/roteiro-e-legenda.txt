@@ -1,0 +1,97 @@
+# Carrossel 06 v4 (banana) · A IA agora separa sua foto em camadas (para revisão)
+
+Versão 4, pedida pelo Miguel em 09/12 (trocar a imagem do objeto de novo): banana sobre fundo amarelo, que conversa com o nome da ferramenta (Nano Banana). Na troca de cor a banana fica roxa (#7B5CFF), para o exagero ficar óbvio. O texto é o mesmo das versões anteriores, exceto onde citava o objeto.
+
+Pauta de **prioridade alta** do Radar Criativo de 09/12/2026 (Nano Banana 3). Formato novo pedido pelo Miguel: **intercalado**, com slides estáticos (PNG) alternando com slides animados (MP4 1080x1350, 30 fps, sem áudio). Feito com as skills design-carrosseis-instagram e animacao-instagram. Nada foi publicado nem agendado.
+
+Observação: a skill de animação pede um roteiro do Miguel antes de animar. Como o próprio pedido dele foi um carrossel com animação, eu escrevi o roteiro abaixo e animei a partir dele. Se quiser mudar algum texto, os vídeos são refeitos em minutos.
+
+## Checagem (pesquisa em 09/12/2026)
+- Google, blog oficial, "Nano Banana 3 comes to Google Pics", 08/12/2026: edição por camadas, remover fundo, remover ou trocar objetos com um clique. No Google Pics, só em inglês e para assinantes AI Pro/Ultra e alguns planos Workspace. https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/
+- 9to5Google, 08/12/2026: separa a imagem em camadas, isola objetos com um toque, troca cor por código hex e fonte pelo nome, fundo transparente; chega ao app Gemini, à Busca e a outros apps. https://9to5google.com/2026/12/08/nano-banana-3-launch/
+- Mix Vale, 08/12/2026 (imprensa BR): diz que vale para usuários do Gemini com 18+ inclusive na conta grátis e que as imagens levam marca d'água invisível SynthID. https://www.mixvale.com.br/2026/12/08/google-lanca-nano-banana-3-com-edicao-por-objeto-camadas-e-nova-interface-de-imagens-no-gemini/
+- Instagram, blog para criadores, 02/12/2026: rótulo obrigatório quando alguém pode confundir o conteúdo feito com IA com uma foto, vídeo ou áudio real; ajustes leves e conteúdo claramente estilizado ficam de fora. O post **não lista** quais ajustes contam como leves. https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content
+- Em aberto: não confirmei se o recurso de camadas já aparece em português no Brasil. Por isso o carrossel não ensina passo a passo e o slide 3 pede para conferir na conta. A disponibilidade no Gemini e na Busca vem da imprensa, não do post oficial (está dito no slide).
+- Slide 7 é **critério da MIMA**, não regra do Instagram (sugestão de texto, confirmar).
+
+## Objetivo e público
+- Objetivo: mostrar na prática o que a edição por camadas faz numa foto de produto e deixar um critério simples de quando a edição engana. Gerar salvamentos (slide 7) e fechar com a marca MIMA (slide 8).
+- Público: pequenos negócios que fotografam os próprios produtos e quem cuida das redes deles. Continua o carrossel 02 (rótulo de IA).
+- Tipo: tendência recente (lançamento de 08/12) + tema duradouro (honestidade na foto de produto).
+
+## Sequência e fundos
+1 PNG claro · 2 MP4 escuro · 3 PNG limão · 4 MP4 escuro · 5 PNG claro · 6 MP4 escuro · 7 PNG limão · 8 MP4 escuro.
+Diferente do 05 (escuro, claro, escuro, limão, escuro, claro, limão): começa claro e termina escuro. Só 2 slides claros.
+
+## Texto e direção por slide
+
+**1 · Gancho · PNG · claro (capa reforçada em 09/12, pedido do Miguel: "mais chamativa")**
+- Selo: NOVO NO GOOGLE. Título: "A IA agora separa sua foto em **camadas**".
+- Apoio: "O que isso muda na foto do seu produto, e quando a edição precisa de aviso."
+- Visual: círculo verde-limão grande atrás da banana, com um anel tracejado em volta; a palavra "camadas" gigante com dois contornos deslocados atrás dela (efeito de camadas no próprio título); banana recortada e levemente girada na frente; etiquetas "texto", "fundo" (tracejadas) e "produto" (preta com texto limão); adesivo preto "LANÇOU 08/12 · NANO BANANA 3". Rodapé: "arraste".
+
+**2 · Contexto · MP4 8 s · escuro**
+- "O Google lançou o **Nano Banana 3**." → "Cada parte da foto vira uma camada que você edita sozinha."
+- Animação: o post da banana (foto + título "Banana fresca") entra com overshoot, flash, gira em perspectiva e se separa em 3 camadas; pílulas "fundo", "produto", "texto" entram em sequência. Selo SIMULAÇÃO.
+
+**3 · O que faz · PNG · limão**
+- "O que ele faz numa foto, **com um toque**": separa a imagem em camadas / isola um objeto só / deixa o fundo transparente / troca a cor por código hex / muda a fonte de um texto.
+- Nota: "No app Gemini e na Busca, segundo a imprensa. Confira se já aparece na sua conta. Fontes: Google e 9to5Google, 08/12/2026."
+
+**4 · Edição 1 · MP4 7,5 s · escuro**
+- "Trocar o fundo." → "O produto continua **o mesmo**."
+- Animação: cursor toca o fundo amarelo, ele se recolhe num círculo e vira xadrez ("fundo transparente"); flash; um fundo claro de estúdio entra como cortina com sombra suave. Selo SIMULAÇÃO.
+
+**5 · Virada · PNG · claro**
+- Selo: A REGRA DO INSTAGRAM. "Parece foto real? **Precisa de rótulo.**"
+- Cartão: "O teste é um só: alguém pode *confundir* isso com uma foto real?" (Instagram, 02/12/2026). Colunas: Pede rótulo (conteúdo feito com IA que passa por foto real) / Não pede (ajustes leves com IA; desenho e animação). Nota: "O Instagram não lista quais ajustes contam como leves."
+
+**6 · Edição 2 · MP4 8,5 s · escuro**
+- "Trocar a cor." → "Ficou linda. Mas essa banana *existe?*" → "Se você não vende essa cor, a foto promete um produto que o cliente não vai receber."
+- Animação: campo "COR" digita #7B5CFF letra a letra; a cor sobe pela banana de baixo para cima; flash e linhas radiais; a banana encolhe e a pergunta entra palavra por palavra. Selo SIMULAÇÃO.
+
+**7 · Salvável · PNG · limão** (critério MIMA, confirmar)
+- SALVE ESTE. "Editou a foto com IA? Responda antes de postar."
+- 1 O cliente vai receber o que aparece na foto? Se não, refaça a edição. Cor, tamanho e detalhe do produto não se mexem.
+- 2 Alguém pode achar que é uma foto real? Se a IA criou a cena, use o rótulo de IA.
+- 3 Ficou na dúvida? Rotule. Avisar custa menos que perder a confiança.
+
+**8 · Encerramento MIMA · MP4 6,5 s · escuro** (pedido do Miguel em 09/12, no lugar do CTA "Comenta CAMADAS")
+- Animação: o símbolo da MIMA entra girando com overshoot, flash e linhas radiais, anel e órbita em volta; sobe, e a assinatura "mima creative digital studio" aparece embaixo. Depois entram as pílulas "Websites", "Branding" e "Social Media" (as mesmas da bio) e, por fim, "@creative.mima" com a pílula "Chama a gente" (também da bio).
+- O CTA do checklist saiu do carrossel. O rodapé do slide 7 agora diz "Siga a MIMA".
+- A versão antiga do slide 8 ficou guardada como slide-08-cta-camadas-antigo.mp4.
+
+## Legenda
+Em 8 de dezembro, o Google lançou o Nano Banana 3, um modelo de imagem que separa a foto em camadas: fundo, produto e texto viram partes que você edita sozinhas.
+
+Para quem fotografa o próprio produto, isso facilita muito. Mas tem um limite: trocar o fundo é uma coisa, mudar o produto é outra. Se a foto mostra uma cor ou um detalhe que você não vende, ela promete algo que o cliente não vai receber.
+
+E lembra da regra nova do Instagram: se alguém pode confundir uma imagem feita com IA com uma foto real, ela precisa de rótulo.
+
+Os vídeos deste post são uma simulação feita por nós, com uma foto de banco de imagens. Ainda não dá para garantir que o recurso já esteja em português na sua conta.
+
+Salva para lembrar antes de postar. E se quiser ajuda com as fotos e as redes do seu negócio, chama a gente.
+
+Fontes: blog do Google e 9to5Google (08/12/2026); blog do Instagram para criadores (02/12/2026).
+
+#inteligenciaartificial #fotodeproduto #pequenosnegocios
+
+## Texto alternativo
+1. Fundo claro com um grande círculo verde-limão. Texto: "A IA agora separa sua foto em camadas", com a palavra "camadas" em letras pretas enormes e dois contornos atrás, como camadas. Uma banana recortada aparece na frente do círculo, com etiquetas "texto", "fundo" e "produto" e um adesivo "Lançou 08/12, Nano Banana 3". Abaixo: "O que isso muda na foto do seu produto, e quando a edição precisa de aviso."
+2. Vídeo, fundo escuro. Texto: "O Google lançou o Nano Banana 3." A foto de uma banana sobre fundo amarelo, com o título "Banana fresca", gira e se separa em três camadas empilhadas, marcadas como fundo, produto e texto. No fim: "Cada parte da foto vira uma camada que você edita sozinha." Selo "simulação".
+3. Fundo verde-limão. Título: "O que ele faz numa foto, com um toque". Lista com ícones: separa a imagem em camadas; isola um objeto só; deixa o fundo transparente; troca a cor por código hex; muda a fonte de um texto. Nota sobre disponibilidade e fontes.
+4. Vídeo, fundo escuro. Título: "Trocar o fundo." Um cursor toca o fundo amarelo da foto da banana, o fundo some e fica transparente, e um fundo claro de estúdio entra. Texto final: "O produto continua o mesmo." Selo "simulação".
+5. Fundo claro. Texto: "Parece foto real? Precisa de rótulo." Cartão: "O teste é um só: alguém pode confundir isso com uma foto real?", fonte Instagram, 02/12/2026. Duas colunas: pede rótulo, conteúdo feito com IA que passa por foto real; não pede, ajustes leves com IA, desenho e animação. Nota: o Instagram não lista quais ajustes contam como leves.
+6. Vídeo, fundo escuro. Título: "Trocar a cor." Um campo digita o código #7B5CFF e a banana fica roxa de baixo para cima. Texto final: "Ficou linda. Mas essa banana existe? Se você não vende essa cor, a foto promete um produto que o cliente não vai receber." Selo "simulação".
+7. Fundo verde-limão, selo "Salve este". Texto: "Editou a foto com IA? Responda antes de postar." Três perguntas numeradas: o cliente vai receber o que aparece na foto?; alguém pode achar que é uma foto real?; ficou na dúvida? Cada uma com o que fazer.
+8. Vídeo, fundo escuro. O símbolo da MIMA, um círculo verde-limão com a letra M, entra girando, cercado por um anel e uma órbita. Abaixo aparece a assinatura "mima creative digital studio", depois as etiquetas Websites, Branding e Social Media e, por fim, "@creative.mima" com o botão "Chama a gente".
+
+## Som (vídeos sem áudio)
+Se quiser trilha, use uma do próprio Instagram ou com licença comercial. Pontos de efeito: slide 2 impacto no flash (2,45 s) e pops nas pílulas (3,7 a 4,4 s); slide 4 clique (2,2 s), whoosh na cortina (4,2 s); slide 6 teclado (1,5 a 2,7 s), impacto (3,85 s); slide 8 impacto no flash (0,8 s), pops nas pílulas (2,6 a 3,1 s) e no final (3,5 s).
+
+## Checklist (skills)
+- Aprovados: uma ideia por slide; sem numeração de slides; texto mínimo 24 px só em notas de fonte; paleta e logos oficiais; foto real com licença, vista antes e literal (foto de produto); selo SIMULAÇÃO nos vídeos; dados com fonte e data; fundos diferentes do 05; nada publicado.
+- Pendentes: Miguel validar o critério do slide 7 e a frase do slide 6; conferir se o recurso aparece em português antes de postar; trilha (opcional).
+
+## Arquivos
+slide-01.png, slide-02.mp4, slide-03.png, slide-04.mp4, slide-05.png, slide-06.mp4, slide-07.png, slide-08.mp4, carrossel-06-v4-banana.zip, visao-geral.png, fonte-carrossel.html (+ assets/), creditos-imagens.md.

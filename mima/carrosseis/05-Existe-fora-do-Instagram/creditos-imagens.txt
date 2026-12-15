@@ -1,0 +1,4 @@
+# Créditos de imagens · carrossel 05
+Nenhuma foto de banco de imagens. Todos os elementos (perfil, busca, bio, perfil fora do ar, gráfico de 100 quadrados, campo de comentário) são desenhos originais em HTML/CSS. Não reproduzem a interface do Google nem a do Instagram.
+Slides 3, 4 e 5 têm o selo "EXEMPLO": são ilustrações, não prints. Se o Miguel quiser prova real, troque por prints dele (nomes de terceiros borrados).
+Logos: arquivos oficiais da MIMA (/marca/logos/): símbolo verde (fundos escuros), símbolo preto (claro e limão), assinatura fundo verde (CTA). Fonte: Poppins (provisória).

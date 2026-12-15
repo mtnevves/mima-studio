@@ -1,0 +1,21 @@
+MIMA STUDIO - ARQUIVOS (organizado em 15/12/2026)
+
+01-Identidade-Visual
+   Logos (símbolo, assinatura e versão horizontal, cada um com instrução de uso),
+   Cores (paleta em imagem + códigos), Fonte Poppins (.ttf para instalar),
+   Briefing da marca (PDF) e as fotos originais do Unsplash com créditos.
+
+02-Carrosseis
+   Uma pasta por carrossel, só com a versão final: slides em PNG (e MP4 no 06),
+   _visao-geral.png com todos os slides lado a lado, créditos das imagens e,
+   quando existe, o roteiro com a legenda.
+   versoes-anteriores/ guarda as versões que não foram escolhidas.
+
+03-Animacoes-e-Reels
+   Vídeo de apresentação da MIMA, Reels "Camadas de IA" (versão com voz, 1080p 60fps)
+   e Story VK "como comprar" (v13, 60fps). versoes-anteriores/ com as anteriores.
+
+04-Portfolio
+   portfolio-mima.html: abre no navegador (duplo clique), tudo embutido, funciona offline.
+
+Nada aqui foi publicado ou agendado no Instagram.

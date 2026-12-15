@@ -1,0 +1,14 @@
+# Narração do Reels "camadas" (texto exato da tela, por cena)
+
+Voz pedida: pt-BR-ThalitaMultilingualNeural, velocidade +6%. Gere uma frase por arquivo, se der (cena1.mp3, cena2.mp3...), ou um arquivo só com uma pausa curta entre as cenas.
+
+1. A IA agora separa sua foto em camadas. O que isso muda na foto do seu produto, e quando a edição precisa de aviso.
+2. O Google lançou o Nano Banana 3. Cada parte da foto vira uma camada que você edita sozinha.
+3. O que ele faz numa foto, com um toque: separa a imagem em camadas, isola um objeto só, deixa o fundo transparente, troca a cor por código hex e muda a fonte de um texto. Segundo a imprensa, está no app Gemini e na Busca. Confira se já aparece na sua conta.
+4. Trocar o fundo. O produto continua o mesmo.
+5. A regra do Instagram: parece foto real? Precisa de rótulo. O teste é um só: alguém pode confundir isso com uma foto real?
+6. Trocar a cor. Ficou linda. Mas essa banana existe? Se você não vende essa cor, a foto promete um produto que o cliente não vai receber.
+7. Editou a foto com IA? Responda antes de postar. O cliente vai receber o que aparece na foto? Se não, refaça a edição. Alguém pode achar que é uma foto real? Se a IA criou a cena, use o rótulo de IA. Ficou na dúvida? Rotule. Avisar custa menos que perder a confiança.
+8. Mima, creative digital studio. Chama a gente: arroba creative ponto mima.
+
+Pronúncia para conferir: "Nano Banana 3", "Gemini", "hex", "creative ponto mima".

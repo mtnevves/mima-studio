@@ -1,0 +1,3 @@
+Fonte usada nas peças da MIMA: Poppins (pesos 400, 500, 600, 700 e 800).
+Para instalar no Windows: clique com o botão direito em cada .ttf > Instalar.
+Licença livre (SIL Open Font License, arquivo OFL.txt). Baixada do repositório oficial do Google Fonts.

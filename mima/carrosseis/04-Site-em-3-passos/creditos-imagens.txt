@@ -1,0 +1,3 @@
+# Créditos de imagens · carrossel 04
+Nenhuma foto de banco de imagens. Todas as ilustrações (cartões, busca, direct, rascunho de página) são desenhos originais em HTML/CSS e não reproduzem a interface do Google nem a do Instagram. Os slides 3 e 4 têm o selo "EXEMPLO" até entrarem os prints reais do Miguel.
+Logos: arquivos oficiais da MIMA (/marca/logos/). Fonte: Poppins (provisória).

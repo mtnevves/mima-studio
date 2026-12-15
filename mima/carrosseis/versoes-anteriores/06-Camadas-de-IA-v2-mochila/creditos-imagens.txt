@@ -1,0 +1,4 @@
+# Créditos de imagens · carrossel 06 v2 (mochila)
+- Mochila (slides 1, 2, 4 e 6): foto de Marina Zaharkina (@minton) no Unsplash, https://unsplash.com/photos/iFelMiWMuO4 (Licença Unsplash, uso comercial livre). Vista no navegador e escolhida a partir das opções mostradas ao Miguel. Original em assets/mochila-original.png.
+- Recorte, fundo liso (mochila-fundo.png) e mochila verde (mochila-limao.png) feitos por nós com script (sem IA) para simular a ferramenta: por isso o selo SIMULAÇÃO nos vídeos. O título "Mochila preta · nova coleção" é um post fictício de exemplo.
+- Ícones, campo de comentário e camadas 3D: desenho original em HTML/CSS. Logos oficiais da MIMA. Fontes: Poppins (provisória) e Instrument Serif itálico (OFL).

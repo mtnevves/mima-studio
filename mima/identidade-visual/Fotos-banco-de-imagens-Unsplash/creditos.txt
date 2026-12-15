@@ -1,0 +1,8 @@
+Fotos originais do Unsplash usadas nos carrosséis (licença Unsplash, uso comercial liberado).
+O nome do arquivo traz o autor e o código da foto: unsplash.com/photos/<código>
+
+akshar-dave-sgNc8aY6Z7E             https://unsplash.com/photos/sgNc8aY6Z7E
+henry-perks-BJXAxQ1L7dI             https://unsplash.com/photos/BJXAxQ1L7dI
+lesia-and-serhii-artymovych-gx3CR7UabgM  https://unsplash.com/photos/gx3CR7UabgM
+solen-feyissa-UWVJaDvXW_c           https://unsplash.com/photos/UWVJaDvXW_c
+vitaly-gariev-dU3KJqyYlO0           https://unsplash.com/photos/dU3KJqyYlO0

@@ -1,0 +1,4 @@
+# Créditos de imagens · carrossel 06 v4 (banana)
+- Banana (slides 1, 2, 4 e 6): foto de Giordano Rossoni (@giordanorossoni) no Unsplash, https://unsplash.com/pt-br/fotografias/fruta-amarela-da-banana-na-superficie-amarela-2Vua0Z79raQ (Licença Unsplash, uso comercial livre). Recorte da área central em assets/banana-original.png.
+- Recorte (contorno traçado à mão), fundo liso (banana-fundo.png) e banana roxa (banana-cor.png) feitos por nós com script, sem IA, para simular a ferramenta: por isso o selo SIMULAÇÃO nos vídeos. "Banana fresca · produto da semana" é um post fictício de exemplo.
+- Ícones, campo de comentário e camadas 3D: desenho original em HTML/CSS. Logos oficiais da MIMA. Fontes: Poppins (provisória) e Instrument Serif itálico (OFL).

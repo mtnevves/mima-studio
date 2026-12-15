@@ -1,0 +1,100 @@
+# Carrossel 04 · Seu primeiro site em 3 passos (roteiro para revisão)
+
+Feito em 08/12/2026 a partir do briefing de roteirista do Miguel (gancho, contexto, 3 passos, CTA "Comenta [PALAVRA]"). Tema: site próprio x Instagram, agora em formato de passo a passo. Só roteiro: nada foi diagramado, publicado ou agendado.
+
+## O que eu tirei das referências (vistas no navegador em 08/12/2026, sem login)
+- brotherdsgn (C3TSQ8-riG9): foto grande de fundo e texto longo por slide. Aproveitei só o contraste de uma palavra destacada; o volume de texto é o oposto do que o formato pede.
+- laschuk (DZavVUFkTiM): o slide 2 prova com números em cartões e o 3 mostra prints reais do resultado. O CTA aparece no rodapé de todos os slides. Aproveitei a ideia de "o print prova", não o visual.
+- socialmediadeelite (DgIh8xEEURR): cada passo tem um rótulo curto, um print dentro de moldura e uma seta. Aproveitei a lógica "passo + print + 2 linhas".
+- osandercley (DeIEmoiidV8): fundo escuro com brilho, cartões de interface (chips com a fonte) e título de 2 linhas com uma parte em cor. Aproveitei os cartões de interface na capa.
+- Ritmo comum aos quatro: título de 1 a 2 linhas, apoio de 1 frase, uma imagem que mostra a coisa em vez de descrever.
+
+## Dados (já conferidos no carrossel 03, em 08/12/2026)
+- Cetic.br/NIC.br, TIC Empresas 2025 (livro publicado em 31/08/2026): https://cetic.br/media/docs/publicacoes/2/pt-br/20260831091311/TIC_EMPRESAS_2025_PT_LIVRO.pdf
+- Apresentação de lançamento (15/06/2026), gráfico B8: https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf
+- 76% das empresas estão em Instagram, TikTok ou redes parecidas; 56% têm site. Base: empresas com 10 ou mais pessoas ocupadas e com internet (MEIs ficam fora).
+- Os 3 passos são método da MIMA, não dado de pesquisa.
+
+## Objetivo e público
+- Objetivo: ensinar a montar a primeira página de site em 3 passos e gerar comentários com a palavra SITE (lista de interessados no serviço de sites).
+- Público: pequenos negócios e profissionais liberais que vendem só pelo Instagram e pelo WhatsApp.
+
+## Sequência de cores (diferente do 01 e do 03 v5; só 2 claros)
+1 limão · 2 escuro · 3 escuro · 4 claro · 5 escuro · 6 claro · 7 escuro
+
+## Slides
+
+### Slide 1 · Gancho (fundo limão)
+- Título: **Seu primeiro site em 3 passos.** (6 palavras)
+- Apoio: "Sem código. Começa no seu celular." Rodapé: "arraste".
+- Imagem: três cartões empilhados e levemente girados, no estilo de interface: uma barra de busca ("seu serviço + sua cidade"), um balão de direct ("Quanto custa?") e uma página simples de site. Desenho original em preto e off-white sobre o limão, símbolo preto da MIMA no rodapé.
+- Puxa o próximo: "Antes, um número."
+
+### Slide 2 · Contexto (escuro)
+- Título: **76% estão nas redes. 56% têm site.**
+- Apoio: "Quem procura você no Google cai no site de outra empresa. E as regras do Instagram mudam sem aviso: a última foi em 02/12."
+- Imagem: duas barras horizontais, 76 em limão e 56 em off-white, com o vão entre elas marcado. Selo pequeno: "TIC Empresas 2025, Cetic.br. Empresas com 10+ pessoas."
+- Puxa o próximo: "Passo 1: veja o que o cliente vê."
+
+### Slide 3 · Passo 1 (escuro)
+- Rótulo: PASSO 1
+- Título: **Pesquise você no Google.**
+- Apoio: "Digite o seu serviço + a sua cidade. Anote os 3 primeiros resultados. Se não é você, é o concorrente."
+- Imagem (print que prova): captura real de uma busca feita pelo Miguel no celular, por exemplo "estúdio de design + cidade", com os nomes das outras empresas borrados e um círculo limão onde o negócio deveria aparecer. Precisa ser print de verdade, não montagem.
+- Puxa o próximo: "Agora abra o seu direct."
+
+### Slide 4 · Passo 2 (claro)
+- Rótulo: PASSO 2
+- Título: **Copie as 5 perguntas do direct.**
+- Apoio: "Preço, horário, endereço, prazo, forma de pagamento. Cada pergunta vira um bloco do site."
+- Imagem (print que prova): print de conversas reais do direct da MIMA, com nomes e fotos borrados e as perguntas grifadas em limão. Se ainda não houver conversas suficientes, usar uma ilustração com o selo "exemplo", sem fingir que é print.
+- Puxa o próximo: "Com as respostas, a página se escreve."
+
+### Slide 5 · Passo 3 (escuro)
+- Rótulo: PASSO 3
+- Título: **Monte 1 página com 4 blocos.**
+- Apoio: "Quem você é. O que faz e quanto custa. 3 trabalhos ou avaliações. Botão de WhatsApp."
+- Imagem: rascunho (wireframe) de uma página de celular com os 4 blocos numerados por ícone, ligados por setas finas às perguntas do slide anterior. Desenho original, sem reproduzir site real.
+- Puxa o próximo: "Falta 1 coisa: o link."
+
+### Slide 6 · Resumo para salvar (claro)
+- Título: **Pesquise. Copie. Monte.**
+- Apoio: "Depois, troque o link da bio pelo seu site. Seu cliente para de esperar resposta no direct."
+- Imagem: as 3 etapas em linha (lupa, balão, página) com uma seta até um celular com a bio mostrando o link do site. Selo pequeno "SALVE ESTE".
+- Puxa o próximo: "Quer o modelo dos 4 blocos?"
+
+### Slide 7 · CTA (escuro)
+- Título: **Comenta SITE que eu te mando.**
+- Apoio: "O modelo da página em 4 blocos, com o que escrever em cada um."
+- Imagem: miniatura do modelo (página de celular com os 4 blocos) e um balão de comentário com a palavra SITE em limão. Assinatura MIMA para fundo escuro.
+
+## Legenda
+Seu cliente procura você no Google e encontra outra empresa.
+
+Segundo a TIC Empresas 2025, do Cetic.br, 76% das empresas brasileiras estão no Instagram, TikTok ou redes parecidas. Só 56% têm site.
+
+Dá para começar com 1 página, em 3 passos:
+1. Pesquise o seu serviço + a sua cidade no Google.
+2. Copie as 5 perguntas que mais chegam no seu direct.
+3. Monte 1 página com 4 blocos: quem você é, o que faz e quanto custa, 3 trabalhos ou avaliações e um botão de WhatsApp.
+
+Comenta SITE que eu te mando o modelo dos 4 blocos.
+
+Fonte: TIC Empresas 2025, Cetic.br/NIC.br (empresas com 10 ou mais pessoas ocupadas e acesso à internet).
+
+#pequenosnegocios #presencadigital #sitesprofissionais
+
+## Texto alternativo
+1. Fundo verde-limão. Texto: "Seu primeiro site em 3 passos. Sem código. Começa no seu celular." Três cartões ilustrados: uma busca, um balão de mensagem e uma página de site.
+2. Fundo escuro. Texto: "76% estão nas redes. 56% têm site." Duas barras comparam os números. Fonte: TIC Empresas 2025, Cetic.br.
+3. Texto: "Passo 1. Pesquise você no Google." Print de uma busca no celular com os resultados borrados e um círculo onde o negócio deveria aparecer.
+4. Fundo claro. Texto: "Passo 2. Copie as 5 perguntas do direct." Print de conversas com as perguntas grifadas e os nomes borrados.
+5. Texto: "Passo 3. Monte 1 página com 4 blocos: quem você é, o que faz e quanto custa, trabalhos ou avaliações e botão de WhatsApp." Rascunho de uma página de celular.
+6. Fundo claro. Texto: "Pesquise. Copie. Monte. Depois, troque o link da bio pelo seu site."
+7. Fundo escuro. Texto: "Comenta SITE que eu te mando o modelo da página em 4 blocos." Assinatura da MIMA.
+
+## Pendências antes de diagramar
+- Prints dos slides 3 e 4: precisam ser do Miguel (busca real e direct real, com nomes borrados). Eu não invento print.
+- O modelo dos 4 blocos que vai para quem comentar SITE ainda não existe. Posso montar, se ele quiser.
+- Quem comentar recebe o material pelo Miguel: eu não respondo comentários nem mensagens.
+- Opção de capa mais dolorida, se ele preferir: "Se o Instagram cair, seu negócio some." (8 palavras).

@@ -1,0 +1,71 @@
+# Carrossel 03 · Site próprio x Instagram (rascunho para revisão)
+
+Pauta de prioridade alta do Radar Criativo Diário de 08/12/2026 ("Mais empresas estão no Instagram do que têm site próprio"), pedida pelo Miguel em 08/12/2026. Montado com a skill design-carrosseis-instagram, no padrão do carrossel 02. Nada foi publicado nem agendado.
+
+## Checagem da informação (feita em 08/12/2026)
+- Fonte oficial: Cetic.br/NIC.br, TIC Empresas 2025 (coleta de fev/2025 a jan/2026).
+  - Apresentação de lançamento (15/06/2026): https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf . Gráfico B8: 56% das empresas têm website (pequenas 53%, médias 76%, grandes 87%).
+  - Livro completo (publicado em 31/08/2026): https://cetic.br/media/docs/publicacoes/2/pt-br/20260831091311/TIC_EMPRESAS_2025_PT_LIVRO.pdf . Texto: presença em "Instagram, Snapchat, TikTok ou Flickr" foi de 22% em 2017 para 76% em 2025; WhatsApp e Telegram foram de 74% (2024) para 79% (2025).
+  - Base dos gráficos: empresas com 10 ou mais pessoas ocupadas e com acesso à internet. MEIs e microempresas menores ficam fora da pesquisa. O slide 2 diz isso.
+- Ponto de atenção: o texto do livro também diz "53% das empresas brasileiras possuíam um site", sem deixar clara a base; o gráfico de lançamento mostra 56% sobre empresas com internet (53% é o número das pequenas). Usei 56% porque está na mesma base do 76%. Se preferir o número mais conservador, dá para trocar por "pouco mais da metade".
+- Os percentuais foram lidos pela extração de texto dos PDFs oficiais, não diretamente na imagem dos gráficos. Vale abrir o gráfico B8 e o B15A antes de publicar.
+- Apoio: HomeHost (29/09/2026) confirma 56% / 76% / 79%: https://www.homehost.com.br/blog/hospedagem-de-sites/empresas-com-site-no-brasil/
+- Contexto (não usado nos slides): Agência Sebrae, maturidade digital dos pequenos negócios subiu de 35 para 39 pontos (escala 0 a 80) entre 2024 e 2026, publicado em 23/10/2026 e atualizado em 02/12/2026: https://agenciasebrae.com.br/dados/maturidade-digital-dos-pequenos-negocios-brasileiros-cresce-10-em-dois-anos/
+- Slide 4 cita a mudança de 02/12 do Instagram sobre IA (já confirmada no blog oficial para criadores, ver carrossel 02).
+
+## Objetivo e público
+- Objetivo: responder "preciso de site se já tenho Instagram?" com dado e sem desmerecer as redes; gerar salvamentos (slide 7) e DMs para o serviço de sites da MIMA.
+- Público: pequenos negócios e profissionais liberais que vendem só pelo Instagram e pelo WhatsApp.
+- Tipo: tema duradouro com dado novo.
+
+## Texto por slide
+1. Capa (gancho, foto). "Seu negócio mora no Instagram?" / **Lá você é inquilino.** / "O que os números dizem sobre site e rede social." Rodapé com "arraste".
+2. Dado. "Nas empresas brasileiras:" **76%** estão no Instagram, TikTok ou parecidas / **56%** têm site próprio. Barras proporcionais. Selo: Fonte: TIC Empresas 2025, Cetic.br. Empresas com 10 ou mais pessoas ocupadas e acesso à internet.
+3. Virada (fundo claro). "E faz sentido. A rede social é" / **a vitrine.** "É onde as pessoas descobrem o seu negócio, olham o seu trabalho e chamam você para conversar."
+4. Problema. **Só que essa vitrine é alugada.** O algoritmo decide quem vê o seu post. / As regras mudam quando a plataforma quer (Em 02/12, o Instagram mudou a regra para conteúdo feito com IA). / Se a conta cair, a vitrine some junto.
+5. Solução. **O site é o seu endereço próprio.** Janela de navegador "seunegocio.com.br" com Serviços, Preços, Contato. Aparece quando procuram você no Google. / Reúne tudo em um lugar, do jeito que você decidiu.
+6. Síntese. **Um não substitui o outro.** Rede social atrai → Site dá endereço → WhatsApp fecha a conversa.
+7. Salvável. Selo SALVE ESTE. **Seu negócio já pede um site se:** Você responde as mesmas perguntas todo dia no direct. / Quer ser encontrado por quem ainda não te segue. / O seu trabalho não cabe só em posts. / Todo o seu negócio depende de uma única plataforma.
+8. CTA (limão). **Rede social para ser visto. Site para ser encontrado.** "Quer saber se o seu negócio já precisa de um site? Chama a gente na DM." Botões Salvar e Mandar DM + assinatura MIMA.
+
+Slides 3 a 8 são a perspectiva da MIMA, não dados da pesquisa (sugestão de texto, confirmar).
+
+## Direção visual
+- 1080×1350, margem de 96 px, eixo à esquerda, Poppins 800/600/500 (provisória), sem numeração de slides.
+- Paleta: #111315, #F4F4F0, limão #B7F34A só em números, palavras-chave, selos e marcadores.
+- Ritmo: capa com foto real escura (luz do celular); 2 com grade e barras de dado; 3 claro na virada; 4 lista; 5 janela de site ilustrada; 6 fluxo com o site em destaque; 7 checklist com grade; 8 limão.
+- A janela de navegador é desenho original e não reproduz nenhum site real.
+
+## Legenda
+Tem muito negócio que vive só no Instagram. E faz sentido: é lá que as pessoas descobrem, olham e chamam para conversar.
+
+Os números mostram isso. Segundo a TIC Empresas 2025, do Cetic.br, 76% das empresas brasileiras estão no Instagram, TikTok ou redes parecidas. Só 56% têm site próprio.
+
+O problema é que o perfil é uma vitrine alugada: o algoritmo decide quem vê, as regras mudam sem você escolher e, se a conta cair, tudo some junto.
+
+O site é o endereço do seu negócio. É ele que aparece quando alguém procura você no Google, e ele fica do jeito que você decidiu.
+
+Rede social para ser visto. Site para ser encontrado. Um não substitui o outro.
+
+Salve para revisar o checklist e mande para quem está pensando em ter um site.
+
+Fonte: TIC Empresas 2025, Cetic.br/NIC.br (empresas com 10 ou mais pessoas ocupadas e acesso à internet).
+
+#sitesprofissionais #pequenosnegocios #marketingdigital #presencadigital #empreendedorismo
+
+## CTA
+Salvar o checklist e mandar DM para saber se o negócio precisa de site.
+
+## Texto alternativo
+1. Foto escura de uma mão segurando um celular, iluminada só pela tela. Texto: "Seu negócio mora no Instagram? Lá você é inquilino. O que os números dizem sobre site e rede social."
+2. Texto: "Nas empresas brasileiras: 76% estão no Instagram, TikTok ou parecidas. 56% têm site próprio." Duas barras mostram a diferença. Fonte: TIC Empresas 2025, Cetic.br, empresas com 10 ou mais pessoas ocupadas e acesso à internet.
+3. Fundo claro. Texto: "E faz sentido. A rede social é a vitrine. É onde as pessoas descobrem o seu negócio, olham o seu trabalho e chamam você para conversar."
+4. Texto: "Só que essa vitrine é alugada." Lista: o algoritmo decide quem vê o seu post; as regras mudam quando a plataforma quer, como a regra para conteúdo com IA de 02/12; se a conta cair, a vitrine some junto.
+5. Texto: "O site é o seu endereço próprio." Ilustração de uma janela de navegador com o endereço seunegocio.com.br e os botões Serviços, Preços e Contato. Lista: aparece quando procuram você no Google; reúne tudo em um lugar, do jeito que você decidiu.
+6. Texto: "Um não substitui o outro." Fluxo em três etapas: rede social atrai, site dá endereço, WhatsApp fecha a conversa.
+7. Selo "Salve este". Texto: "Seu negócio já pede um site se:", seguido de quatro caixas de seleção: responde as mesmas perguntas todo dia no direct; quer ser encontrado por quem ainda não te segue; o trabalho não cabe só em posts; o negócio depende de uma única plataforma.
+8. Fundo verde-limão. Texto: "Rede social para ser visto. Site para ser encontrado. Quer saber se o seu negócio já precisa de um site? Chama a gente na DM." Assinatura da MIMA.
+
+## Checklist (skill)
+- Aprovados: uma ideia por slide; texto mínimo de 26 px só na fonte do slide 2 e nas notas, o resto a partir de 32 px; contraste alto (avaliado visualmente, sem medição); margens e rodapé consistentes; logos oficiais sem distorção; foto com licença e crédito; sem numeração; CTA ligado ao serviço de sites; dado conferido na fonte oficial; nada foi publicado.
+- Pendentes: Miguel validar a frase da capa ("Lá você é inquilino"), o checklist do slide 7 e a escolha entre 56% e "pouco mais da metade". Fonte oficial da marca (Poppins segue provisória).

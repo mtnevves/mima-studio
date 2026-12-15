@@ -1,0 +1,10 @@
+# Capa em camadas · carrossel 03
+Pedido do Miguel em 08/12/2026, para a pauta do dia (site próprio x Instagram, prioridade alta do Radar).
+
+Camadas, de baixo para cima (pasta camadas/, 1080×1350; da 2 à 4 com fundo transparente):
+1. Fundo: #111315, a grade discreta e o brilho limão atrás do celular.
+2. Título de trás: "inquilino." em limão, Poppins 800.
+3. Recorte da foto: a mão com o celular, na frente do título. A borda do celular cruza o último "o".
+4. Frente: "Seu negócio mora no Instagram?", "Lá você é", o selo ALUGADO, o subtítulo e o rodapé com o logo.
+
+capa-final.png é a capa montada. Para editar no Canva ou no Figma, é só empilhar as 4 camadas na mesma posição. O capa.html é a fonte (?l=1..4 mostra cada camada).

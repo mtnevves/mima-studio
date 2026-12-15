@@ -1,0 +1,110 @@
+# Carrossel 05 · Seu negócio existe fora do Instagram? (para revisão)
+
+Feito em 08/12/2026 com a **versão nova** da skill design-carrosseis-instagram (a proposta no card de 08/12, com a seção 2A da MIMA, o elemento visual por tema, a ficha por slide e a revisão técnica). A skill salva na conta ainda estava na versão antiga quando foi chamada, então segui o texto da proposta. Nada foi publicado nem agendado.
+
+Tema: pauta de prioridade alta do Radar de 08/12 ("Mais empresas estão no Instagram do que têm site próprio"). É o mesmo tema dos carrosséis 03 e 04, refeito do zero com outro ângulo: um **autoteste** de 3 passos, em vez de "vitrine alugada" (03) ou "monte seu site" (04). Os carrosséis 03 e 04 não foram mexidos.
+
+## Dados
+- Cetic.br/NIC.br, TIC Empresas 2025. Apresentação de lançamento (15/06/2026), gráfico B8: https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf . Livro (31/08/2026): https://cetic.br/media/docs/publicacoes/2/pt-br/20260831091311/TIC_EMPRESAS_2025_PT_LIVRO.pdf
+- 76% das empresas estão em Instagram, TikTok ou redes parecidas; 56% têm site. Base: empresas com 10 ou mais pessoas ocupadas e acesso à internet (MEIs fora). Conferido em 08/12/2026 no carrossel 03.
+- "44% não têm site" é a conta 100 − 56, na mesma base. Não é um número publicado pela pesquisa com essa redação.
+- Os 3 testes e a tabela de resultado (slide 6) são método da MIMA, não dado de pesquisa (**sugestão de texto, confirmar**).
+
+## Objetivo e público
+- Objetivo: o leitor descobre sozinho se depende só do Instagram e comenta TESTE para receber o checklist (lista de interessados em site).
+- Público: pequenos negócios e profissionais liberais que vendem pelo Instagram e pelo WhatsApp.
+- Tipo: tema duradouro com dado recente.
+
+## Sequência de fundos
+1 escuro (brilho + triângulo translúcido) · 2 claro · 3 escuro (listras) · 4 limão (pontos) · 5 escuro (pontos) · 6 claro · 7 limão.
+Diferente do 04 (limão, escuro, escuro, claro, escuro, claro, escuro), do 03 v5 e do 01. Só 2 slides claros.
+
+## Princípios das referências usados (sem copiar)
+- Interface como linguagem: perfil, busca, bio, campo de comentário, todos desenhados com a paleta da MIMA.
+- Uma ênfase por título (limão no escuro, grifo limão no claro, tarja preta no limão).
+- Lista com item selecionado no slide 6 (escolha do resultado).
+- Sistema fixo (margem 96 px, rodapé com símbolo + @ e ponte à direita) e centro variável (bloco embaixo, no meio ou em cima).
+
+## Fichas por slide (canvas 1080 × 1350, margem 96 px, rodapé 144 px)
+
+**1 · Gancho** · fundo #111315 com brilho limão no topo e triângulo limão translúcido (5%) à direita
+- Título: "Seu negócio existe fora do Instagram?" · Poppins 800 124 px · 3 linhas · ênfase "fora do Instagram?" em limão
+- Apoio: "3 testes para fazer hoje, no seu celular." · Poppins 400 40 px · #C9CCC6
+- Elemento: cartão de perfil "Seu negócio · só no Instagram" (440 px, contorno limão) cercado por 3 cartões tracejados com "?": Google, Link da bio, Se a conta cair · topo, 600 px de altura · ilustração original
+- Fixos: símbolo verde + @creative.mima · Ponte: "arraste" com triângulo, à direita
+- Contraste: título 16,9:1 · limão 14,1:1 · apoio 11,5:1
+
+**2 · Contexto** · fundo #F4F4F0 liso
+- Título: "76% estão nas redes. 44% não têm site." · Poppins 700 84 px · 2 linhas · grifo limão em "44% não têm site."
+- Elemento: grade de 100 quadrados (10 × 10, 640 px): 56 pretos (têm site), 44 limão com contorno preto (não têm) + legenda à direita
+- Selo: "A cada 100 empresas. TIC Empresas 2025, Cetic.br. Empresas com 10 ou mais pessoas e acesso à internet." · 24 px #5B6067
+- Fixos: símbolo preto · Ponte: "Teste 1: o Google"
+- Contraste: título 16,9:1 · selo 5,7:1
+
+**3 · Teste 1** · fundo #111315 com listras diagonais
+- Selo "TESTE 1" · Título: "Busque seu negócio no Google." · 700 84 px · 2 linhas · "Google." em limão
+- Apoio: "Se só aparece o perfil, quem não usa o Instagram não acha você." · 400 38 px · #C9CCC6
+- Elemento: janela de busca ilustrada (888 px, topo) com "nome do seu negócio", 1 resultado do perfil marcado "só isso" e 2 vagas tracejadas (Seu site; Endereço, horário, avaliações) · selo EXEMPLO
+- Ponte: "Agora, a sua bio"
+
+**4 · Teste 2** · fundo limão #B7F34A com pontos
+- Selo "TESTE 2" (preto) · Título: "Toque no link da sua bio." · 700 100 px · 2 linhas · sem ênfase de cor (o fundo já é a ênfase)
+- Apoio: "Para onde ele leva quem quer saber mais?" · 400 38 px · #1D2410
+- Elemento: cartão de bio escuro (888 px) com o link contornado em limão e duas saídas: "passa no teste: uma página sua" (limão) e "não passa: só o WhatsApp, ou nada" (cinza) · selo EXEMPLO
+- Fixos: símbolo preto · Ponte: "O teste mais duro"
+
+**5 · Teste 3** · fundo #111315 com pontos e brilho leve · tudo centralizado (respiro)
+- Selo "TESTE 3" · Título: "Imagine sua conta fora do ar amanhã." · 700 84 px · 2 linhas · "amanhã." em limão
+- Apoio: "O cliente ainda encontra você e vê o seu trabalho?" · 400 38 px
+- Elemento: cartão "Perfil indisponível · 0 publicações · 0 contatos" com grade vazia tracejada (620 px, centro) · selo EXEMPLO
+- Ponte: "Veja o seu resultado"
+
+**6 · Resultado (salvável)** · fundo #F4F4F0
+- Selo "SALVE ESTE" · Título: "Falhou em 2 testes? Comece por 1 página." · 700 84 px · grifo em "1 página."
+- Elemento: 3 cartões de resultado: 0 falhas = você já existe fora do app; 1 falha (teste 2) = troque o link da bio por uma página sua; 2 ou 3 falhas = monte 1 página de site com o que você já posta (cartão preto selecionado, check limão)
+- Fixos: símbolo preto · Ponte: "Quer o checklist?"
+- Contraste: texto dos cartões 10,9:1
+
+**7 · CTA** · fundo limão liso
+- Elemento: campo de comentário escuro com "TESTE" em limão e botão "Publicar" (desenho genérico)
+- Título: "Comenta TESTE que eu te mando." · 800 100 px · tarja preta com "TESTE" em limão
+- Apoio: "O checklist dos 3 testes, com o que fazer em cada resultado." · 400 40 px · #1D2410 (12,1:1)
+- Fixo: assinatura "mima" para fundo verde, centralizada
+
+## Legenda
+Faz um teste rápido: busca o nome do seu negócio no Google. O que aparece?
+
+Segundo a TIC Empresas 2025, do Cetic.br, 76% das empresas brasileiras estão no Instagram, TikTok ou redes parecidas. Só 56% têm site.
+
+Se o seu negócio só existe dentro do app, 3 testes mostram isso:
+1. Busque o nome do seu negócio no Google.
+2. Toque no link da sua bio e veja para onde ele leva.
+3. Imagine sua conta fora do ar amanhã. O cliente ainda acha você?
+
+Falhou em 2? Comece por 1 página de site.
+
+Comenta TESTE que eu te mando o checklist dos 3 testes.
+
+Fonte: TIC Empresas 2025, Cetic.br/NIC.br (empresas com 10 ou mais pessoas ocupadas e acesso à internet).
+
+#pequenosnegocios #presencadigital #sitesprofissionais
+
+## Texto alternativo
+1. Fundo escuro. Texto: "Seu negócio existe fora do Instagram? 3 testes para fazer hoje, no seu celular." Ilustração de um perfil cercado por três cartões com ponto de interrogação: Google, link da bio e "se a conta cair".
+2. Fundo claro. Texto: "76% estão nas redes. 44% não têm site." Grade de 100 quadrados: 56 pretos e 44 verdes. Fonte: TIC Empresas 2025, Cetic.br.
+3. Fundo escuro. Texto: "Teste 1. Busque seu negócio no Google. Se só aparece o perfil, quem não usa o Instagram não acha você." Ilustração de busca com só um resultado, o perfil.
+4. Fundo verde. Texto: "Teste 2. Toque no link da sua bio. Para onde ele leva quem quer saber mais?" Ilustração de bio com duas saídas: uma página sua, ou só o WhatsApp.
+5. Fundo escuro. Texto: "Teste 3. Imagine sua conta fora do ar amanhã. O cliente ainda encontra você e vê o seu trabalho?" Ilustração de perfil indisponível.
+6. Fundo claro. Texto: "Falhou em 2 testes? Comece por 1 página." Três resultados: 0 falhas, 1 falha, 2 ou 3 falhas.
+7. Fundo verde. Texto: "Comenta TESTE que eu te mando. O checklist dos 3 testes, com o que fazer em cada resultado." Assinatura da MIMA.
+
+## Revisão técnica (feita em 08/12/2026)
+- Contraste medido com a fórmula WCAG nas cores usadas: menor valor 5,7:1 (selo do slide 2). Tudo acima de 4,5:1.
+- Sem numeração de slides; "arraste" só na capa; 2 slides claros; sequência de fundos nova.
+- Títulos sem palavra sozinha na última linha (ajustado nos slides 3 e 5); texto mínimo 22 px só em rótulos dentro das ilustrações.
+- Folha de contato vista: nenhuma composição repetida mais de 2 vezes seguidas (bloco embaixo, no meio, em cima alternados).
+
+## Pendências
+- O checklist que vai para quem comentar TESTE ainda não existe. Posso montar.
+- Quem comentar recebe pelo Miguel: eu não respondo comentários.
+- Se ele quiser prova real nos slides 3 e 4, precisa de prints dele (busca e bio).

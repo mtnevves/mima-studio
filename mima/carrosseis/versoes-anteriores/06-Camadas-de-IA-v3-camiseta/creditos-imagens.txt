@@ -1,0 +1,4 @@
+# Créditos de imagens · carrossel 06 v3 (camiseta)
+- Camiseta (slides 1, 2, 4 e 6): foto do Unsplash "Camiseta branca do pescoço da tripulação", https://unsplash.com/pt-br/fotografias/camiseta-branca-do-pescoco-da-tripulacao-acn5ERAeSb4 , de Haryo Setyadi (@uyk) (Licença Unsplash, uso comercial livre). Recorte da área central em assets/camiseta-original.png.
+- Recorte, fundo de concreto sem a camiseta (camiseta-fundo.png) e camiseta verde (camiseta-limao.png) feitos por nós com script, sem IA, para simular a ferramenta: por isso o selo SIMULAÇÃO nos vídeos. "Camiseta branca · nova coleção" é um post fictício de exemplo.
+- Ícones, campo de comentário e camadas 3D: desenho original em HTML/CSS. Logos oficiais da MIMA. Fontes: Poppins (provisória) e Instrument Serif itálico (OFL).

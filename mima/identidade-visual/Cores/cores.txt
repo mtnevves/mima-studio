@@ -1,0 +1,9 @@
+CORES DA MIMA STUDIO (medidas nos arquivos oficiais do logo)
+
+Preto        HEX #111315   RGB 17, 19, 21
+Off-white    HEX #F4F4F0   RGB 244, 244, 240
+Verde-limão  HEX #B7F34A   RGB 183, 243, 74
+
+Uso nos carrosséis: misturar fundos escuros, claros e limão
+(no máximo 2 slides off-white por carrossel). Em fundo claro, a palavra-chave
+fica preta com grifo limão, não em texto limão.

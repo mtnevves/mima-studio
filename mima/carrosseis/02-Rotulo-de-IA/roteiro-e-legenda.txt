@@ -1,0 +1,63 @@
+# Carrossel 02 · Rótulo de IA no Instagram (rascunho para revisão)
+
+Pauta aprovada pelo Miguel em 07/12/2026 (Radar Criativo Diário). Montado com a skill design-carrosseis-instagram, seguindo o estilo padrão da v2 do carrossel 01. Nada foi publicado nem agendado.
+
+## Checagem da informação
+- Confirmado na fonte oficial: Instagram, blog para criadores, "Evolving our approach to labeling AI-generated content", 02/12/2026. https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content
+- Cobertura de apoio: TechCrunch, 02/12/2026, https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/ ; PetaPixel, 03/12/2026, https://petapixel.com/2026/12/03/ai-generated-photos-that-look-real-now-require-a-label-on-instagram/
+- O que ainda está em aberto: o Instagram não diz em quais países a regra vale. Por isso o texto não afirma nada sobre o Brasil.
+- O caminho exato do botão no app não foi confirmado, então o carrossel não ensina o passo a passo.
+
+## Objetivo e público
+- Objetivo: explicar a regra em menos de um minuto e gerar salvamentos (checklist do slide 8). Posicionar a MIMA como quem usa IA com critério.
+- Público: donos de pequenos negócios, profissionais liberais e quem cuida das redes deles usando IA.
+
+## Texto por slide
+1. Capa (gancho). "Usou IA para criar uma foto realista?" / **Agora ela precisa de rótulo.** + ilustração de um post com o selo "Rótulo de IA" e o interruptor "Informar uso de IA". Rodapé com "arraste".
+2. Contexto. **A regra nova em uma frase.** "Se alguém pode confundir um conteúdo feito com IA com uma foto, um vídeo ou um áudio real, ele precisa de rótulo." Selo: Fonte: Instagram, blog para criadores, 02/12/2026.
+3. Virada (fundo claro). "Sem rótulo, o post" / **sai das recomendações.** "Ele continua no ar, mas deixa de ser recomendado para quem ainda não te segue, até você adicionar o rótulo." Barras: Seguidores (cheia) e Novas pessoas (bloqueada).
+4. Consequência. "E se isso virar costume?" / **O perfil inteiro pode deixar de ser recomendado.** "Vale para quem publica, repetidas vezes, conteúdo realista feito com IA sem o rótulo."
+5. Precisa. Selo PRECISA. **Quando parece real, rotule.** Foto de produto gerada por IA com cara de foto / Pessoa ou lugar que não existe, mas parece real / Vídeo ou áudio realista feito com IA. (Os exemplos aplicam a regra a um negócio; sugestão de texto, confirmar.)
+6. Não precisa. **Não precisa de rótulo.** Foto real + Ilustração, desenho e animação / Ajustes leves feitos com IA / Foto real da sua equipe, sem IA.
+7. Prova prática. **O app avisa antes.** "O Instagram e o Edits mostram um aviso quando o arquivo tem sinais de IA. Se a marcação estiver errada, dá para pedir revisão." + cartão de aviso ilustrativo.
+8. Salvável. Selo SALVE ESTE. **Antes de postar, pergunte:** Alguém pode achar que isso é uma foto ou um vídeo real? / A IA criou a imagem ou só fez um ajuste leve? / Ficou na dúvida? Rotule.
+9. CTA (fundo limão). **Transparência também é estratégia.** "Usa IA no conteúdo do seu negócio e ficou com dúvida? Chama a gente na DM." Botões Salvar e Mandar DM + assinatura MIMA.
+
+## Direção visual
+- 1080×1350, margem de 96 px, eixo à esquerda, Poppins 800/600/500 (provisória até a fonte oficial ser confirmada), sem numeração de slides.
+- Paleta da marca: #111315, #F4F4F0, limão #B7F34A só nas palavras-chave, selos e ícones.
+- Ritmo: capa escura com grade e ilustração; 2 e 4 escuros só com texto; 3 claro, que marca a virada; 5 e 8 com grade e lista; 6 com a única foto real; 7 com o cartão de aviso; 9 em limão.
+- Interface ilustrada (post, interruptor, aviso): é desenho original, não uma captura de tela do Instagram, e não reproduz a interface real.
+
+## Legenda
+O Instagram mudou a regra para imagens feitas com IA.
+
+Desde 2 de dezembro, conteúdo que alguém pode confundir com uma foto, um vídeo ou um áudio real precisa de rótulo de IA. Sem o rótulo, o post deixa de ser recomendado para quem ainda não segue você. Se isso se repetir, o perfil inteiro pode perder as recomendações.
+
+Ilustração, animação e ajustes leves feitos com IA não precisam de rótulo.
+
+A gente usa IA no dia a dia, e a nossa regra é simples: se parece real, a gente avisa.
+
+Salve para consultar antes de postar, e mande para quem cuida das redes do seu negócio.
+
+Fonte: blog do Instagram para criadores, 02/12/2026. O Instagram não informou se a regra vale da mesma forma em todos os países.
+
+#inteligenciaartificial #instagramparanegocios #marketingdigital #socialmedia #pequenosnegocios
+
+## CTA
+Salvar e mandar DM para tirar dúvidas sobre o uso de IA no conteúdo.
+
+## Texto alternativo
+1. Fundo escuro. Texto: "Usou IA para criar uma foto realista? Agora ela precisa de rótulo." Abaixo, a ilustração de um post com o selo verde "Rótulo de IA" e um interruptor ligado escrito "Informar uso de IA".
+2. Texto: "A regra nova em uma frase: se alguém pode confundir um conteúdo feito com IA com uma foto, um vídeo ou um áudio real, ele precisa de rótulo." Fonte: Instagram, 02/12/2026.
+3. Fundo claro. Texto: "Sem rótulo, o post sai das recomendações. Ele continua no ar, mas deixa de ser recomendado para quem ainda não te segue." Duas barras: a de seguidores está cheia e a de novas pessoas está bloqueada.
+4. Texto: "E se isso virar costume? O perfil inteiro pode deixar de ser recomendado."
+5. Selo "Precisa". Texto: "Quando parece real, rotule", seguido de três exemplos: foto de produto gerada por IA, pessoa ou lugar que não existe e vídeo ou áudio realista.
+6. Texto: "Não precisa de rótulo." Foto de duas pessoas sorrindo de avental em uma cafeteria. Lista: ilustração, desenho e animação; ajustes leves feitos com IA; foto real da sua equipe, sem IA.
+7. Texto: "O app avisa antes." Cartão de aviso ilustrativo: "Este arquivo tem sinais de IA", com os botões "Adicionar rótulo" e "Pedir revisão".
+8. Selo "Salve este". Texto: "Antes de postar, pergunte:", seguido de três caixas de seleção com as perguntas.
+9. Fundo verde-limão. Texto: "Transparência também é estratégia. Usa IA no conteúdo do seu negócio e ficou com dúvida? Chama a gente na DM." Assinatura da MIMA.
+
+## Checklist (skill)
+- Aprovados: uma ideia por slide; texto mínimo de 32 px (o rótulo do aviso usa 30 px); contraste alto (off-white ou preto sobre fundos sólidos, avaliado visualmente, sem medição); margens e rodapé consistentes; logos oficiais sem distorção; foto com licença e crédito; sem numeração; CTA ligado ao objetivo; dados conferidos na fonte oficial; nada foi publicado.
+- Pendentes: Miguel validar os exemplos do slide 5, a frase do slide 9 e a fonte oficial (Poppins segue provisória). Conferir no app como o rótulo aparece hoje antes de publicar.

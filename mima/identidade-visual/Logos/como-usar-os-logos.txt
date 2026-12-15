@@ -1,0 +1,11 @@
+COMO USAR OS LOGOS
+
+Simbolo/
+  simbolo-verde-para-fundo-escuro.png  -> círculo lima, fundo transparente. Para fundos escuros.
+  simbolo-preto-para-fundo-claro.png   -> círculo escuro, fundo transparente. Para fundos claros ou verdes.
+
+Assinatura/  (palavra "mima" + CREATIVE DIGITAL STUDIO, com fundo sólido)
+  Use a versão com a mesma cor do fundo da peça (claro, escuro ou verde).
+
+Simbolo-e-assinatura-horizontal/  (com fundo sólido)
+  Para capas, banners e apresentações. Mesma regra: escolha pela cor do fundo.
