@@ -4,7 +4,7 @@ Projeto de identidade visual, Instagram e site novo para a VK (hoje "VK Apple St
 
 **Antes de tudo, leia `vk-store/APRENDIZADOS.md`** e registre nele toda correção do Matheus ou retorno do cliente, na mesma hora, sem ele pedir.
 
-> **ATUALIZAÇÃO 24/11/2026 (vale sobre o resto deste arquivo):** o cliente fechou **só o Instagram** (R$ 380/mês, 6 posts por semana, 2 por dia em seg/qua/sex, imagem única, com fotos de produto real). Não fazer site. As perguntas estão em `docs/perguntas-whatsapp.md` e as respostas em `docs/respostas-do-cliente.md`. Em `vk-store/instagram/`, leia antes de qualquer trabalho: `CONTRATO-E-ROTINA.md`, `BANCO-DE-CONTEUDO.md`, `REFERENCIAS.md`. Artes: `semanas/`, `exportar.py`. Cronogramas: `cronogramas/`, `gerar.py`. Identidade: `marca/VK-identidade-visual.pdf`.
+> **ATUALIZAÇÃO 24/11/2026 (vale sobre o resto deste arquivo):** o cliente fechou **só o Instagram** (R$ 380/mês, 6 posts por semana, 2 por dia em seg/qua/sex, imagem única, com fotos de produto real). Não fazer site. As perguntas estão em `docs/perguntas-whatsapp.md` e as respostas em `docs/respostas-do-cliente.md`. Em `vk-store/instagram/`, leia antes de qualquer trabalho: `CONTRATO-E-ROTINA.md`, `BANCO-DE-CONTEUDO.md`, `REFERENCIAS.md`. Artes: `semanas/`, `exportar.py`. Cronogramas: `cronogramas/`, `gerar.py`. Identidade: `marca/VK-manual-da-marca.pdf` (e `.md`; o antigo `VK-identidade-visual.pdf` ficou só de histórico).
 
 > **29/11/2026:** o Instagram agora é **@vkstore.sinop**. Onde este arquivo cita @vk.applestore, é o perfil antigo.
 

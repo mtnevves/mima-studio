@@ -171,8 +171,10 @@ def luz(x,y,a=.22,r=62): return A(f"inset:0;mix-blend-mode:screen;background:rad
 def sombra(h_,c="#0B0B0C",lado="bottom"):
     para="top" if lado=="bottom" else "bottom"
     return A(f"left:0;right:0;{lado}:0;height:{h_}px;background:linear-gradient(to {para},{rgb(c,.97)} 0%,{rgb(c,.9)} 30%,{rgb(c,.6)} 60%,{rgb(c,.2)} 82%,{rgb(c,0)} 100%)")
-def colunas(its):
-    return '<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:32px">'+"".join(f'<div><div style="font-family:U6,Unbounded;font-weight:600;font-size:32px;line-height:40px;color:{L}">0{n}</div>{P_(i,"#E4E4E7",30,16,500)}</div>' for n,i in enumerate(its,1))+'</div>'
+def colunas(its,g=False):
+    """g=True (13/12, Matheus): número e texto maiores, mais espaço entre as colunas."""
+    n_,t_,m_,gap=(44,38,16,40) if g else (32,30,16,32)
+    return f'<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:{gap}px">'+"".join(f'<div><div style="font-family:U6,Unbounded;font-weight:600;font-size:{n_}px;line-height:{n_+8}px;color:{L}">0{n}</div>{P_(i,"#fff" if g else "#E4E4E7",t_,m_,500)}</div>' for n,i in enumerate(its,1))+'</div>'
 def caminho(its,rot="Passo a passo"):
     """05/12 (Matheus): passo a passo com seta entre as etapas, uma por linha; a última em laranja."""
     k="".join(f'<div style="font-family:U6,Unbounded;font-weight:600;font-size:48px;line-height:72px;letter-spacing:-.03em;color:{L if n==len(its)-1 else "#fff"};white-space:nowrap">{"<span style=\'color:"+L+";margin-right:24px\'>→</span>" if n else ""}{e(i)}</div>' for n,i in enumerate(its))
@@ -183,10 +185,19 @@ def estudio(d):
     if m=="dica":
         x=obj(d,*d.get("quadro",[-270,330,1440,960,0,16]))+luz(88,30,.18)+sombra(620 if d.get("setas") else 380)+sombra(640,P,"top")+marca(r,"laranja",tx)+topo_(H1(d["titulo"],80)+P_(d.get("apoio"),"#E4E4E7",36,24))+base_(caminho(d["itens"]) if d.get("setas") else colunas(d["itens"]))
     elif m=="oferta":
-        x=obj(d,*d.get("quadro",[0,-20,1080,1620,0,6]))+luz(62,56,.26,52)+sombra(d.get("sombra",640))+sombra(520,P,"top")+marca(r,"laranja",tx)
-        x+=topo_(H1(d["titulo"],128,tx,800))+base_(P_(d.get("apoio"),"#E4E4E7",36,0,500)+f'<div style="margin-top:8px">{H1(d["preco"],96,L,800)}</div>'+P_(d.get("validade"),"#E4E4E7",30,8)+P_(d["acao"]+" →",tx,34,32,600))
+        if d.get("recorte"):
+            # 15/12 (Matheus): aparelho real do cliente, recortado (sem a mão), em pé no centro e sem texto por cima
+            cx,cy,hh=d.get("aparelho",[540,704,580])
+            x=A(f"inset:0;background:radial-gradient(ellipse 70% 46% at 50% {cy/13.5:.0f}%,#3A3634 0%,#1E1C1C 48%,{P} 100%)")
+            x+=A(f"left:{cx-400}px;top:{cy-400}px;width:800px;height:800px;background:radial-gradient(circle,rgba(255,122,26,.42) 0%,rgba(255,122,26,.14) 42%,rgba(255,122,26,0) 70%)")
+            x+=A(f"left:{cx-230}px;top:{cy+hh//2-20}px;width:460px;height:48px;background:radial-gradient(ellipse,rgba(0,0,0,.8) 0%,rgba(0,0,0,0) 70%)")
+            x+=f'<img src="{F}{d["foto"]}" style="position:absolute;left:{cx}px;top:{cy}px;height:{hh}px;transform:translate(-50%,-50%);filter:drop-shadow(0 24px 40px rgba(0,0,0,.6))">'+marca(r,"laranja",tx)
+        else:
+            x=obj(d,*d.get("quadro",[0,-20,1080,1620,0,6]))+luz(62,56,.26,52)+sombra(d.get("sombra",640))+sombra(520,P,"top")+marca(r,"laranja",tx)
+        x+=topo_(H1(d["titulo"],d.get("corpo",128),tx,800))+base_(P_(d.get("apoio"),"#E4E4E7",d.get("corpo_apoio",36),0,500)+f'<div style="margin-top:8px">{H1(d["preco"],d.get("corpo_preco",96),L,800)}</div>'+P_(d.get("validade"),"#E4E4E7",30,8)+P_(d["acao"]+" →",tx,34,32,600))
     elif m=="passos":
-        x=obj(d,0,-64,960,1440,0,8)+A(f"left:760px;top:0;width:202px;height:1350px;background:linear-gradient(to right,{rgb(P,0)},{P})")+luz(8,78,.18)+sombra(420)+sombra(520,P,"top")+marca(r,"laranja",tx)+topo_(H1(d["titulo"],72))+base_(colunas(d["itens"]))
+        # 13/12: com "quadro", foto na largura toda (sem a faixa escura à direita)
+        x=(obj(d,*d["quadro"]) if "quadro" in d else obj(d,0,-64,960,1440,0,8)+A(f"left:760px;top:0;width:202px;height:1350px;background:linear-gradient(to right,{rgb(P,0)},{P})"))+luz(8,78,.18)+sombra(420)+sombra(520,P,"top")+marca(r,"laranja",tx)+topo_(H1(d["titulo"],72))+base_(colunas(d["itens"],True))
     elif m=="duelo":
         # 28/11: tudo centralizado, eixo no meio, um valor de cada lado
         x=obj(d,*d.get("quadro",[0,-180,1080,1440,0,0]))+A(f"left:0;right:0;top:360px;height:990px;background:linear-gradient(to bottom,{rgb(P,0)} 0%,{rgb(P,.7)} 11%,{P} 21%,{P} 100%)")+luz(50,22,.16,34)+sombra(200,P,"top")+marca(r,"laranja",tx)
@@ -196,7 +207,8 @@ def estudio(d):
             return cel(72,a,"#fff")+cel(608,b_,L)+meio
         (n1,t1,v1),(n2,t2,v2)=d["itens"]
         x+=A("left:0;right:0;top:512px;text-align:center",H1(d["titulo"],64))
-        x+=linha(712,48,n1,n2,36)+linha(776,176,t1,t2,120,"Tela")+linha(992,96,v1,v2,64,"Vídeo")
+        r1,r2=d.get("linhas",["Tela","Vídeo"]); s1,s2=d.get("tamanhos",[120,64])  # 13/12: linhas e tamanhos ajustáveis (ex.: Memória e Preço)
+        x+=linha(712,48,n1,n2,36)+linha(776,176,t1,t2,s1,r1)+linha(992,96,v1,v2,s2,r2)
         x+=A("left:72px;right:72px;top:1104px;text-align:center",P_(d.get("nota"),"#A1A1AA",28))
         x+=base_('<div style="text-align:center">'+P_(d["apoio"],"#fff",36,0,600)+'</div>')
     elif m=="lista":
@@ -209,6 +221,31 @@ def estudio(d):
         k="".join(H1(i,72,L if n==len(d["itens"])-1 else "#fff") for n,i in enumerate(d["itens"]))
         x=obj(d,*d.get("quadro",[440,140,760,1140,16,10]))+luz(80,50,.2,46)+A(f"left:0;top:0;width:640px;height:1350px;background:linear-gradient(to right,{P} 0%,{P} 55%,{rgb(P,.6)} 80%,{rgb(P,0)})")+sombra(300)+marca(r,"laranja",tx)
         x+=topo_(H1(d["titulo"],56,"#A1A1AA"))+A("left:72px;top:376px",k)+base_(P_(d.get("apoio"),"#E4E4E7",34,0,500)+P_(d["acao"]+" →",L,34,16,600))
+    elif m=="versus":
+        # 13/12 (Matheus): comparação clara, os dois aparelhos em destaque e os dados embaixo de cada um
+        bg,tx=C,P
+        x=obj(d,*d.get("quadro",[131,300,818,1090,0,8]))+sombra(420,C)+sombra(300,C,"top")+marca(r,"preto",tx)+topo_(H1(d["titulo"],72,P))
+        def col(nome,mem,preco,cor):
+            rot=lambda s: P_(s.upper(),"#52525B",22,24,600).replace("font-weight:600","font-weight:600;letter-spacing:.2em",1)
+            return f'<div>{H1(nome,44,cor)}{rot("Memória")}{H1(mem,48,P)}{rot("Preço")}{H1(preco,48,cor,800)}</div>'
+        (n1,m1,p1),(n2,m2,p2)=d["itens"]
+        x+=base_(f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:48px">{col(n1,m1,p1,P)}{col(n2,m2,p2,"#C2410C")}</div>'+P_(d["apoio"]+" →","#C2410C",34,40,600))
+    elif m=="natal":
+        # 13/12 (Matheus): fundo de Natal desfocado e o iPhone no centro
+        if d.get("recorte"):
+            # 13/12 (Matheus): versão limpa. Aparelho recortado, nítido e em pé no centro; Natal escuro e desfocado atrás; brilho laranja da marca
+            cx,cy,hh=d.get("aparelho",[540,730,520])
+            x=A(f"inset:-40px;background:url({F}{d['foto2']}) 50% 50%/cover no-repeat;filter:blur(5px) brightness(.68) saturate(1.3)")
+            x+=A(f"inset:0;background:radial-gradient(ellipse 75% 55% at 50% 54%,{rgb(P,0)} 0%,{rgb(P,.3)} 55%,{rgb(P,.9)} 100%)")
+            x+=A(f"left:{cx-340}px;top:{cy-340}px;width:680px;height:680px;background:radial-gradient(circle,rgba(255,122,26,.5) 0%,rgba(255,122,26,.16) 42%,rgba(255,122,26,0) 70%)")
+            x+=A(f"left:{cx-200}px;top:{cy+hh//2-24}px;width:400px;height:56px;background:radial-gradient(ellipse,rgba(0,0,0,.75) 0%,rgba(0,0,0,0) 70%)")
+            x+=f'<img src="{F}{d["foto"]}" style="position:absolute;left:{cx}px;top:{cy}px;height:{hh}px;transform:translate(-50%,-50%);filter:drop-shadow(0 32px 48px rgba(0,0,0,.7))">'
+            x+=sombra(d.get("sombra",440))+sombra(480,P,"top")+marca(r,"laranja",tx)
+        else:
+            x=A(f"inset:-40px;background:url({F}{d['foto2']}) 50% 50%/cover no-repeat;filter:blur(14px) brightness(.8)")
+            x+=A(f"left:{d.get('quadro',[0,-100,1080,1620])[0]}px;top:{d.get('quadro',[0,-100,1080,1620])[1]}px;width:{d.get('quadro',[0,-100,1080,1620])[2]}px;height:{d.get('quadro',[0,-100,1080,1620])[3]}px;background:url({F}{d['foto']}) 50% 50%/cover no-repeat;-webkit-mask-image:radial-gradient(ellipse {d.get('mascara','34% 30%')} at {d.get('centro','52% 52%')},#000 {d.get('nucleo',40)}%,transparent 100%)")
+            x+=luz(50,52,.18,40)+sombra(d.get("sombra",520))+sombra(560,P,"top")+marca(r,"laranja",tx)
+        x+=topo_(H1(d["titulo"],d.get("corpo",128),tx,800))+base_(P_(d.get("apoio"),"#E4E4E7",36,0,500)+f'<div style="margin-top:8px">{H1(d["preco"],d.get("corpo_preco",96),L,800)}</div>'+P_(d.get("validade"),"#E4E4E7",30,8)+P_(d["acao"]+" →",tx,34,32,600))
     elif m=="historia":
         x=obj(d,*d.get("quadro",[240,-40,1080,1620,22,6]))+luz(74,58,.17,42)+sombra(340)+marca(r,"laranja",tx)+A("left:72px;top:344px;width:640px",H1(d["titulo"],80))+base_(P_(d["apoio"],"#E4E4E7",40,0,500)+P_(d.get("acao") and d["acao"]+" →",L,34,24,600))
     return bg,tx,f'<style>@font-face{{font-family:U6;font-weight:600;src:url({FONTE600})}}@font-face{{font-family:U6;font-weight:800;src:url({FONTE600.replace("600","800")})}}</style>'+x
@@ -232,7 +269,7 @@ usadas=[v for d in L_ for k,v in d.items() if k.startswith("foto")]
 # Matheus (28/11): não repetir imagem entre semanas, nem foto muito parecida (mesma sessão)
 SERIE={"marca-17pro-laranja":"34624326","34624327":"34624326","claro-pro-branco":"31059294","airpods-preto":"9204671","iphone-airpods-preto":"13387311","ipad-preto":"13570174",
  "iphone-preto-brilho":"14660026","macbook-preto":"129208","airpods-estojo-preto":"10885667","iphone-preto":"13469799","iphone-dupla-preto":"36267875","watch-claro":"9142237",
- "watch-milanes-claro":"12307366","airpods-claro":"4812934","iphone-teclado-claro":"37889435","36503099":"36503100","36503100-azul":"36503100","38504699":"38504700"}
+ "watch-milanes-claro":"12307366","airpods-claro":"4812934","iphone-teclado-claro":"37889435","36503099":"36503100","36503100-azul":"36503100","38504699":"38504700","34797540-recorte":"34797540"}
 def serie(f): n=pathlib.Path(f).stem.removesuffix("-hd"); return SERIE.get(n,n)  # -hd = mesma foto, tratada
 if p.parent.name=="semanas" and p.name[:4].isdigit():
     antes={}

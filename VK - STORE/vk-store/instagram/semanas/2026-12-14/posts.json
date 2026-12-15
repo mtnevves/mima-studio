@@ -1,0 +1,131 @@
+[
+ {
+  "id": "1-seg-vender-antigo",
+  "modelo": "e_dica",
+  "rotulo": "Dica",
+  "foto": "11947605.jpg",
+  "setas": 1,
+  "titulo": "Vai vender\no antigo?",
+  "apoio": "Faça isto antes, nesta ordem.",
+  "itens": [
+   "Faça o backup",
+   "Saia da conta Apple",
+   "Apague tudo"
+  ],
+  "quadro": [
+   200,
+   400,
+   680,
+   1209,
+   8,
+   10
+  ]
+ },
+ {
+  "id": "2-seg-seminovo-semana",
+  "modelo": "e_oferta",
+  "rotulo": "Seminovo",
+  "foto": "../cliente/seminovo-17-pro-max-azul-recorte.png",
+  "titulo": "Seminovo\nda semana",
+  "apoio": "iPhone 17 Pro Max · 256 GB · bateria 92%",
+  "preco": "R$ 7.149,90",
+  "validade": "Conferido por completo",
+  "acao": "Chame no WhatsApp",
+  "recorte": 1,
+  "aparelho": [
+   540,
+   696,
+   548
+  ],
+  "corpo": 76,
+  "corpo_preco": 72,
+  "corpo_apoio": 32
+ },
+ {
+  "id": "3-qua-17-ou-18-pro-max",
+  "modelo": "e_versus",
+  "rotulo": "Comparação",
+  "foto": "41541866.jpg",
+  "titulo": "17 Pro Max ou\n18 Pro Max?",
+  "itens": [
+   [
+    "17 Pro Max",
+    "[GB]",
+    "R$ [preço]"
+   ],
+   [
+    "18 Pro Max",
+    "[GB]",
+    "R$ [preço]"
+   ]
+  ],
+  "apoio": "Compare e escolha pelo WhatsApp",
+  "quadro": [
+   210,
+   130,
+   660,
+   880,
+   8,
+   8
+  ]
+ },
+ {
+  "id": "4-qua-troca-usado",
+  "modelo": "e_passos",
+  "rotulo": "Troca",
+  "foto": "11013648.jpg",
+  "titulo": "Dê o seu usado\nna troca.",
+  "itens": [
+   "Mande o modelo e fotos",
+   "A VK avalia o aparelho",
+   "O valor entra no novo"
+  ],
+  "precisa": "confirmar com o cliente se a troca funciona assim",
+  "quadro": [
+   0,
+   -64,
+   1080,
+   1440,
+   0,
+   8
+  ]
+ },
+ {
+  "id": "5-sex-ofertas-natal",
+  "modelo": "e_natal",
+  "rotulo": "Natal",
+  "foto": "34797540-recorte.png",
+  "titulo": "Oferta de\nNatal",
+  "apoio": "[produto]",
+  "preco": "R$ [preço]",
+  "validade": "Válido até [data]",
+  "acao": "Chame no WhatsApp",
+  "foto2": "34689715.jpg",
+  "corpo": 96,
+  "corpo_preco": 88,
+  "recorte": 1,
+  "aparelho": [
+   540,
+   712,
+   500
+  ]
+ },
+ {
+  "id": "6-sex-faltam-7-dias",
+  "modelo": "e_par",
+  "rotulo": "Natal",
+  "foto": "8939114.jpg",
+  "titulo": "Faltam\n7 dias para\no Natal.",
+  "apoio": "Escolha o presente pelo WhatsApp.",
+  "acao": "Chame no WhatsApp",
+  "quadro": [
+   0,
+   140,
+   1080,
+   1620,
+   0,
+   0
+  ],
+  "sombra": 420
+ }
+]
