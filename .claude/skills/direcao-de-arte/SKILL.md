@@ -15,7 +15,7 @@ Complementa `agentes/polaris/POLARIS_SYSTEM.md` (§3 a §4), `POLARIS_KNOWLEDGE.
 - Nunca inventar dado, avaliação, preço, horário ou endereço. Provisório vem marcado "(confirmar)".
 
 ## Processo
-1. **Leitura da marca** (`MIMA_Briefing_v3.md`, briefing da Astrid, prints, site/Instagram do cliente). Anote: segmento, público, posicionamento, o que já existe de identidade, o que o cliente **não** é.
+1. **Leitura da marca** (`mima/briefings/MIMA_Briefing_v3.md`, briefing da Astrid, prints, site/Instagram do cliente). Anote: segmento, público, posicionamento, o que já existe de identidade, o que o cliente **não** é.
 2. **Conceito próprio, não template.** Escreva **3 direções** (nome de 2 palavras + 1 frase + cor/tipografia/forma/atmosfera + por que combina). Recomende uma e justifique. Em projeto novo, mostre ao Matheus antes de construir (uma prancha simples de cada, se ele quiser ver).
 3. **Sistema visual** (vira variáveis `:root`): 1 cor de assinatura + 1 apoio + neutros; 1 serifa/display com personalidade + 1 sans de leitura; raio de canto e espessura de linha únicos; escala tipográfica (ex.: 12/14/16/20/32/56/96); espaçamento em múltiplos de 8.
 4. **Construa** seguindo o tipo de peça (abaixo) e as regras de `agentes/polaris/REFERENCIAS-DESIGN.md` (tipo de negócio, piso, valores exatos de tipografia/cor/movimento). Antes de mostrar, passe o checklist anti-"cara de IA" desse arquivo.
@@ -35,7 +35,7 @@ Complementa `agentes/polaris/POLARIS_SYSTEM.md` (§3 a §4), `POLARIS_KNOWLEDGE.
 - Feed/carrossel **1080×1350**, quadrado 1080×1080, story/reel **1080×1920** (topo livre até ~270, base livre a partir de ~1540).
 - Slide 1 = gancho (uma frase forte + visual marcante); um ponto por slide; último = chamada para ação. Margem interna ≥ 64 px; mesmo grid em todos os slides.
 - Texto mínimo, fonte grande (título ≥ 64 px, apoio ≥ 32 px em 1080); consistência de cor, fonte e posição do número/logo.
-- Pipeline existente: `carrossel/exportar.sh` (Chrome headless → PNG). Conferir cada slide olhando o PNG.
+- Pipeline existente: `mima/carrosseis/apresentacao/exportar.sh` (Chrome headless → PNG). Conferir cada slide olhando o PNG.
 
 **Proposta em PDF (A4)**
 - `@page{size:A4;margin:0}`; conferir página a página (`pdftoppm -r 80 -png` e olhar). Sem páginas vazias pela metade; mockups com `zoom` para preencher.

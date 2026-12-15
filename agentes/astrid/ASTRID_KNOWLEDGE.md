@@ -8,8 +8,8 @@ Conhecimento acumulado e padrões observados nos projetos. Atualize ao fim de ca
 
 ## Processos internos
 
-- **Pasta de trabalho:** `/home/matheus/Documentos/MIMA`, com uma subpasta por cliente (`<cliente>/proposta.html`, `<cliente>/fotos/`, PDF final).
-- **Dados da MIMA:** `MIMA_Briefing_v3.md` (Instagram @creative.mima, site mimastudio.vercel.app).
+- **Pasta de trabalho:** `/home/matheus/Documentos/MIMA`, com uma subpasta por cliente em `projetos/` (`projetos/<cliente>/proposta.html`, `projetos/<cliente>/fotos/`, PDF final).
+- **Dados da MIMA:** `mima/briefings/MIMA_Briefing_v3.md` (Instagram @creative.mima, site mimastudio.vercel.app).
 - **Polaris:** outra sessão do Claude, que constrói sites e PDFs. O contexto dele está em `agentes/Polaris-contexto.md`. A comunicação entre sessões já funcionou (SendMessage para "Polaris"), mas só envie com autorização do Matheus.
 - **Publicação:** o Matheus sobe os sites na Vercel sozinho. Entregue a pasta e o `.zip`.
 - **Servidores locais de preview:** desligar logo depois de conferir. O Matheus não gosta de processos rodando à toa. (Feedback, 13/11/2026)

@@ -8,7 +8,7 @@ Um bloco por projeto: o que foi feito, o que funcionou, o que deu errado, o que 
 
 **Pedido do Matheus:** protótipo moderno e minimalista com a paleta da empresa (preto, laranja, branco), a partir de prints do Instagram e do Google.
 
-**Entregue:** `movi-auto-center/index.html` e `movi-auto-center.zip` (copiado em `MIMA/`). Seções: topo, abertura com Combo Revisão Completa, serviços, combo, oficina (galeria de ilustrações), diferenciais, como funciona, nota do Google, contato com mapa.
+**Entregue:** `projetos/movi-auto-center/index.html` e `projetos/movi-auto-center/movi-auto-center.zip` (copiado em `MIMA/`). Seções: topo, abertura com Combo Revisão Completa, serviços, combo, oficina (galeria de ilustrações), diferenciais, como funciona, nota do Google, contato com mapa.
 
 **Funcionou:** tipografia condensada em itálico lembrando a logo; logo refeita em SVG vetorial depois de o Matheus pedir mais nitidez; galeria de ilustrações SVG no lugar de fotos; menu mobile.
 
@@ -20,9 +20,9 @@ Um bloco por projeto: o que foi feito, o que funcionou, o que deu errado, o que 
 
 ## Triana Multimarcas — site de demonstração (13/11/2026)
 
-**Pedido:** via Astrid (`triana-multimarcas/PROMPT-site.md`).
+**Pedido:** via Astrid (`projetos/triana-multimarcas/PROMPT-site.md`).
 
-**Entregue:** `triana-multimarcas/index.html` e `triana-multimarcas.zip` (index.html + `fotos/` vazia). Verde-garrafa, creme e madeira, títulos em serifada, logo recriada em SVG, JSON-LD `ClothingStore`, WhatsApp com mensagem pronta por categoria, sem preços e sem marcas.
+**Entregue:** `projetos/triana-multimarcas/index.html` e `projetos/triana-multimarcas/triana-multimarcas.zip` (index.html + `fotos/` vazia). Verde-garrafa, creme e madeira, títulos em serifada, logo recriada em SVG, JSON-LD `ClothingStore`, WhatsApp com mensagem pronta por categoria, sem preços e sem marcas.
 
 **Funcionou:** blocos de cor com comentário no HTML indicando a foto de cada espaço; conferido em desktop e celular, sem rolagem horizontal.
 
@@ -36,7 +36,7 @@ Um bloco por projeto: o que foi feito, o que funcionou, o que deu errado, o que 
 
 **Pedido:** via Astrid.
 
-**Entregue:** `abrace-malwee/Abrace-Malwee-Proposta.pdf` (A4, 3 páginas) e `proposta.html`. Capa, situação atual (Google 4,6/172 e loja online; Instagram vazio e página sem a cara da loja), proposta com dois mockups de celular, próximo passo.
+**Entregue:** `projetos/abrace-malwee/Abrace-Malwee-Proposta.pdf` (A4, 3 páginas) e `proposta.html`. Capa, situação atual (Google 4,6/172 e loja online; Instagram vazio e página sem a cara da loja), proposta com dois mockups de celular, próximo passo.
 
 **Funcionou:** verde `#0B5430` lido do cabeçalho da loja online; "Abrace Malwee CG" em tipografia, sem o logo oficial; mockups em HTML/CSS; conferência página a página por imagem.
 
@@ -50,7 +50,7 @@ Um bloco por projeto: o que foi feito, o que funcionou, o que deu errado, o que 
 
 **Pedido do Matheus:** a Triana gostou do protótipo; evoluir para mostrar na segunda-feira como funcionaria: login do dono, subir/tirar fotos, preço, estoque e vendas ("tenho 3 camisas, vendi as 3, bate com o que calculei"), análise do Google, login que não pareça feito por IA, e explicar o que é preciso (banco, framework, Python).
 
-**Entregue:** `triana-multimarcas/` com `index.html` (vitrine com 22 peças, filtro, ficha da peça, tamanhos, WhatsApp com a peça), `admin/index.html` (login + painel: Resumo, Peças, Vendas, Visitas), `triana-store.js` (dados no navegador, trocável por banco) e `PLANO-TECNICO.md`. Zip atualizado (48 arquivos, 3,7 MB). Fotos novas (38 do Instagram) viraram 35 WebP 4:5 em `fotos/produtos/`.
+**Entregue:** `projetos/triana-multimarcas/` com `index.html` (vitrine com 22 peças, filtro, ficha da peça, tamanhos, WhatsApp com a peça), `admin/index.html` (login + painel: Resumo, Peças, Vendas, Visitas), `triana-store.js` (dados no navegador, trocável por banco) e `PLANO-TECNICO.md`. Zip atualizado (48 arquivos, 3,7 MB). Fotos novas (38 do Instagram) viraram 35 WebP 4:5 em `fotos/produtos/`.
 
 **Funcionou:** login em duas colunas (foto da loja + formulário com campos sublinhados, sem gradiente, sem botões sociais); painel mobile com abas inferiores; foto do celular reduzida no navegador antes de guardar; "Entraram / Vendidas / Previsto / Realizado" por peça respondendo à pergunta do dono; mesma origem (localStorage + IndexedDB) faz a peça nova aparecer no site na hora; vitrine põe peças esgotadas no fim.
 
@@ -81,7 +81,7 @@ Um bloco por projeto: o que foi feito, o que funcionou, o que deu errado, o que 
 
 
 ## VK Store (Sinop-MT) · 24/11/2026
-- Fechado só Instagram, R$ 380/mês; site da proposta ficou fora. Memória do cliente: `VK - STORE/vk-store/instagram/` (CONTRATO-E-ROTINA, BANCO-DE-CONTEUDO, REFERENCIAS).
+- Fechado só Instagram, R$ 380/mês; site da proposta ficou fora. Memória do cliente: `projetos/vk-store/instagram/` (CONTRATO-E-ROTINA, BANCO-DE-CONTEUDO, REFERENCIAS).
 - Rotina: cronograma sábado 6h (tarefa agendada), aprovação e artes no sábado, fechamento domingo, posts seg/qua/sex.
 - Primeiras artes: carrossel "iPhone usado" (25/11) e Black Friday ou novidade 18 Pro (27/11). Sem retorno do cliente ainda.
 - Técnico: PNG pelo Chrome headless com janela mais alta (1600) e corte em 1350; `exportar.py` reutiliza o CSS dos modelos.
@@ -90,7 +90,7 @@ Um bloco por projeto: o que foi feito, o que funcionou, o que deu errado, o que 
 ### VK · kit de perfil e post de visual novo (24/11/2026)
 Kit do Instagram (perfil, bio, 6 capas de destaque, guia) em zip; post de estreia com logo inteira e assinatura da MIMA. Semana reduzida a 2 posts a pedido do Matheus. Em post que apresenta a marca, não cortar a logo. Ainda sem retorno do cliente.
 
-- VK (24/11, noite): fotos de estúdio e posts minimalistas aprovados pelo Matheus. Cronograma passa a ser texto de WhatsApp. Ciclo de melhoria em `VK - STORE/vk-store/APRENDIZADOS.md`.
+- VK (24/11, noite): fotos de estúdio e posts minimalistas aprovados pelo Matheus. Cronograma passa a ser texto de WhatsApp. Ciclo de melhoria em `projetos/vk-store/APRENDIZADOS.md`.
 
 - VK (25/11): sem balões arredondados; degradê com desfoque integrado à foto; 36 modelos com código e montagem da semana por `modelos/novo.py`. Aguardando aprovação.
 
@@ -98,9 +98,9 @@ Kit do Instagram (perfil, bio, 6 capas de destaque, guia) em zip; post de estrei
 
 ## Emagrecentro Campo Grande — PDF de protótipo: site, agendamento e gestão (28/11/2026)
 
-**Pedido:** via Astrid (`emagrecentro/BRIEFING-astrid.md`), em sessão separada. PDF (não o site) com site, agendamento online, profissionais, fluxo de atendimento, serviços, sobre e gestão. Eles já têm sistema de gestão (resposta automática ao Matheus), então o foco é o agendamento.
+**Pedido:** via Astrid (`projetos/emagrecentro/BRIEFING-astrid.md`), em sessão separada. PDF (não o site) com site, agendamento online, profissionais, fluxo de atendimento, serviços, sobre e gestão. Eles já têm sistema de gestão (resposta automática ao Matheus), então o foco é o agendamento.
 
-**Entregue:** `emagrecentro/Emagrecentro-Prototipo.pdf` (A4, 7 páginas) e `prototipo.html`; `PESQUISA-polaris.md` (fontes e dados conferidos) e `CONCEITO.md` (3 direções e a escolhida). Páginas: capa, ponto de partida, o site (navegador), unidade e equipe (2 celulares), agendamento (3 celulares + lembrete), fluxo cliente × equipe, gestão (painel) + próximo passo.
+**Entregue:** `projetos/emagrecentro/Emagrecentro-Prototipo.pdf` (A4, 7 páginas) e `prototipo.html`; `PESQUISA-polaris.md` (fontes e dados conferidos) e `CONCEITO.md` (3 direções e a escolhida). Páginas: capa, ponto de partida, o site (navegador), unidade e equipe (2 celulares), agendamento (3 celulares + lembrete), fluxo cliente × equipe, gestão (painel) + próximo passo.
 
 **Conceito:** "Linha do cuidado": azul `#084482` lido do site da rede, papel quente, névoa azul, Instrument Serif (itálico numa palavra, conversa com os posts deles) + Manrope. Rosa descartado: é o laço da foto de perfil (provável Outubro Rosa); destaques e rede são azul-marinho.
 

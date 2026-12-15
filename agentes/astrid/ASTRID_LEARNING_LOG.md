@@ -50,7 +50,7 @@ Modelo:
 - **Correções:** servidor desligado; a regra de desligar depois de conferir foi registrada.
 - **Feedback do cliente (14/11, primeiro retorno real):** a Triana gostou do protótipo. O Matheus pediu ao Polaris a evolução: login, painel, estoque e vendas ("tenho 3 camisas, vendi as 3, bate com o que calculei?"). Reunião marcada para segunda.
 - **Aprendizado:** o site de demonstração com fotos reais abriu a conversa, e o cliente pediu mais do que a vitrine. A dor dele é controle, não só presença.
-- **Escopo e preço:** `triana-multimarcas/ESCOPO-PRECO-astrid.md`.
+- **Escopo e preço:** `projetos/triana-multimarcas/ESCOPO-PRECO-astrid.md`.
   - Primeira versão: R$ 3.200 + R$ 249 e R$ 5.400 + R$ 299. O Matheus recusou: não era realista para quem está começando.
   - Versão atual: Essencial R$ 1.200 + R$ 99/mês; Completa R$ 1.900 + R$ 119/mês. Infraestrutura gratuita; só o domínio custa (R$ 49,90/ano).
 - **Decisão do Matheus (14/11):** cliente fundador.
@@ -104,8 +104,14 @@ Modelo:
 - Nenhum projeto tem retorno de cliente registrado. Prioridade: registrar as respostas para calibrar diagnóstico e preço.
 
 ## VK Store (Sinop-MT) · 24/11/2026
-- Fechado só Instagram, R$ 380/mês; site da proposta ficou fora. Memória do cliente: `VK - STORE/vk-store/instagram/` (CONTRATO-E-ROTINA, BANCO-DE-CONTEUDO, REFERENCIAS).
+- Fechado só Instagram, R$ 380/mês; site da proposta ficou fora. Memória do cliente: `projetos/vk-store/instagram/` (CONTRATO-E-ROTINA, BANCO-DE-CONTEUDO, REFERENCIAS).
 - Rotina: cronograma sábado 6h (tarefa agendada), aprovação e artes no sábado, fechamento domingo, posts seg/qua/sex.
 - Primeiras artes: carrossel "iPhone usado" (25/11) e Black Friday ou novidade 18 Pro (27/11). Sem retorno do cliente ainda.
 - Técnico: PNG pelo Chrome headless com janela mais alta (1600) e corte em 1350; `exportar.py` reutiliza o CSS dos modelos.
 - Feedback do Matheus (24/11): 6 posts por semana (2 por dia), sem carrossel, produto real e não render; questões legais da loja são com o cliente. O carrossel de 25/11 foi descartado.
+
+## Organização da pasta e portfólio · 15/12/2026
+- Pedido do Matheus: organizar tudo no computador e no GitHub e juntar projetos com antes e depois, para um site de portfólio.
+- Feito: `projetos/` (um por cliente, com `antes/` e `depois/`), `mima/` e `agentes/`. Índice com situação e autorização em `projetos/README.md`.
+- Falta o "antes" de F. Lopes, Emagrecentro, Bistrô do Porto e Capi Burguer, e a autorização por escrito dos demais.
+- Aprendizado: guardar o print do "antes" na pasta do cliente já na primeira análise; desta vez foi preciso recuperar das conversas.

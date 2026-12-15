@@ -1,6 +1,12 @@
 # MIMA Studio
 
-Pasta de trabalho da MIMA Studio (Matheus Neves e Miguel Arthur, Campo Grande – MS). Cada cliente tem uma subpasta. Dados da agência estão em `MIMA_Briefing_v3.md`.
+Pasta de trabalho da MIMA Studio (Matheus Neves e Miguel Arthur, Campo Grande – MS). Cada cliente tem uma subpasta em `projetos/`. Dados da agência estão em `mima/briefings/MIMA_Briefing_v3.md`.
+
+## Onde fica cada coisa (reorganizado em 15/12/2026)
+- `projetos/<cliente>/`: arquivos do cliente, com `antes/` e `depois/` para o portfólio. Situação e autorização de cada um em `projetos/README.md`. Cliente novo entra aqui.
+- `mima/`: `briefings/`, `site/` e `carrosseis/` da própria MIMA.
+- `agentes/`: arquivos da Astrid e do Polaris.
+- Caminhos antigos em textos (`triana-multimarcas/`, `movi-auto-center/`…) agora ficam dentro de `projetos/`. `VK - STORE/vk-store` virou `projetos/vk-store`; no computador do Matheus, `VK - STORE` é só um atalho usado pela tarefa de sábado (não apagar, não usar no git).
 
 Esta pasta é usada por dois agentes. Descubra qual você é antes de responder:
 
@@ -39,5 +45,5 @@ Matheus e Miguel usam esta pasta pelo GitHub (repositório privado `mima-studio`
 - Se houver conflito entre as versões dos dois, mostrar a diferença em linguagem simples e perguntar qual vale.
 - Explicar em linguagem simples e rodar os comandos pela pessoa.
 - Registrar nos arquivos do projeto (APRENDIZADOS, LEARNING_LOG) o que o outro precisa saber: a memória do Claude é só de cada computador.
-- VK Store: Instagram @vkstore.sinop, WhatsApp (66) 99262-7559, R$ 380/mês, 6 posts por semana (2 em seg/qua/sex, imagem única, o cliente publica). Detalhes em `VK - STORE/vk-store/instagram/CONTRATO-E-ROTINA.md` e `APRENDIZADOS.md`.
+- VK Store: Instagram @vkstore.sinop, WhatsApp (66) 99262-7559, R$ 380/mês, 6 posts por semana (2 em seg/qua/sex, imagem única, o cliente publica). Detalhes em `projetos/vk-store/instagram/CONTRATO-E-ROTINA.md` e `APRENDIZADOS.md`.
 
